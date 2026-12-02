@@ -1,0 +1,103 @@
+<hw>CHIRONIA</hw> <i>Genus vitis, a Chirone inuentae.</i> Plin. 25, 4 s. 16.
+<i>et</i> 23, 1 s. 17.
+<hw>CHIRONŎMVS</hw>, i. m. [<gr>χειρονόμος</gr>] <i>Qui manibus certa lege</i>
+<i>motis gesticulatur et ludit.</i> Iuuen. Sat. 6, 63 Chironomon Ledam
+molli saltante Bathyllo, Tuccia vesicae non imperat. <i>i. Ledam blan-</i>
+<i>ditias Ioui gestu facientem.</i>
+<hw>CHIRONOMIA</hw>, ae. f. [<gr>χειρονομία</gr>] <i>Ars recte vtendi manuum,</i>
+<i>totiusque adeo corporis motu.</i> Quinctil. 1, 11, 17 <i>vbi suasit, vt futuri</i>
+<i>oratores etiam palaestricis operam dent, inter alia ait :</i> Cum praesertim
+haec Chironomia, quae est, vt nomine ipso declaratur, <i>lex gestus,</i> et
+ab illis temporibus Heroicis orta sit, et a summis Graeciae viris, atque
+ab ipso etiam Socrate probata, a Platone quoque in numero ciuilium
+posita virtutum, a Chrysippo in praeceptis de Liberorum educatione
+compositis non omissa, <i>etc. Sunt enim, et hic plura de illa</i> Chirono-
+mia, <i>et huc pertinet totum caput vndecimi libri tertium.</i>
+<hw>CHIRONOMON</hw>, ōntos, <i>totum Graecum Participium videtur a</i>
+<gr>χειρονομέω</gr>, <i>gesticulor.</i> Iuuen. Sat. 5, 121 Saltantem spectas, et chi-
+ronomonta volanti Cultello. <i>quod repetit</i> Sarisber. Policr. 1, 4.
+<i>Conf.</i> Sidon. Ep. 4, 7.
+<hw>CHIROTHĒCA</hw>, ae. f. [<gr>χειροθήκη</gr>] <i>Manuum tegmen. Eius vsum</i>
+<i>priscis ignotum fuisse, vult Casaubonus in Athen. 12, 2. Hic posui-</i>
+<i>mus propter nomen.</i>
+<hw>CHIROTHECATVS</hw>. Adi. Sarisb. 3, 3 Chirothecatus incessit.
+<hw><sic corr="CHIROTHECARIVS">CHRIROTHECARIVS</sic></hw>, i. m. Gloss. Qui chirothecas facit.
+<hw>CHIROTONĒTON</hw>, <i>vid.</i> CHIROCINETA.
+<hw>CHIRVRGVS</hw>, i. m. [<gr>χειρουργὸς</gr>] <i>Medicus vulnerarius, a ma-</i>
+<i>nuum operatione ita vocatur. Vtitur</i> Scribon. 201. 208. 209. Plin.
+7, 2 <i>appellat</i> Medicum vulnerum ; <i>et Romae legitur haec Inscriptio :</i>
+CHRESTAE. CONSERVAE. ET. CONIVGI. CELO-
+DVS. ANTINOVS. DRVSI. MEDICVS. CHIRVR-
+GVS. <i>Et</i> Grut. p. 400, 7 MEDICVS CLINICVS CHI-
+RVRGVS OCVLARIVS. Martial. 1, 31 Chirurgus fuerat,
+nunc est vespillo Diaulus. Celsus 7, 1 <i>post breue eius</i> medicinae,
+quae manu curat <i>elogium et historiam</i>, Esse autem, <i>inquit</i>, Chirurgus
+debet adolescens, aut certe adolescentiae propior : manu strenua, sta-
+bili, nec vnquam intremiscente, eaque non minus sinistra quam
+dextra promtus, acie oculorum acri claraque ; animo intrepidus, im-
+misericors, sic vt sanari velit eum, quem accepit, non vt clamore
+eius motus vel magis quam res desiderat properet, vel minus, quam
+necesse est, secet : sed perinde faciet omnia, ac si nullus ex vagitibus
+alterius affectus oriretur. <i>Caeterum fines chirurgi hos eo in loco facit.</i>
+Ipse huic parti ea reliqui, in quibus vulnus facit medicus, non acci-
+pit ; et in quibus vulneribus vlceribusque plus profici manu quam
+medicamento, credo : tum quidquid ad ossa pertinet.
+<hw>CHIRVRGIA</hw>, ae. f. [<gr>χειρουργία</gr>] <i>Ratio manu curandi aegros.</i>
+<i>Metaph.</i> Cic. Att. 4, 3 Sed ego diaeta curari incipio, chirurgiae tae-
+det. Scribon. Comp. 200 Neque chirurgia sine diaetetica, neque
+haec sine chirurgia perfici possunt. Veget. Mulom. 2, 13, 1 Chirur-
+gia appellatur, quodcunque (<i>s.</i> quandocunque) secatur ferro, vel
+cauteriis vritur : quae cum sit omnibus membris animalium, prae-
+cipue tamen capitis necessaria est medicina. <i>Cicero igitur l. c. vim</i>
+<i>et arma detestatur, blandiora malorum publicorum priuatorumque</i>
+<i>remedia requirit.</i>
+<hw>CHIRVRGICE</hw>, es. f. [<gr>χειρουργικὴ</gr>] <i>Pars illa medicinae, quae</i>
+<i>manu s.</i> chirurgia <i>curat.</i> Cels. praef. Iisdem temporibus in tres par-
+tes medicina diducta est, vt vna esset quae victu, altera quae medi-
+camentis, tertia quae manu mederetur. Primam <gr>διαιτητικὴν</gr>, secun-
+dam <gr>φαρμακευτικὴν</gr>, tertiam <gr>χειρουργικὴν</gr> Graeci nominauerunt.
+<hw>CHIRVRGĬCVS</hw>, a, um. Adi. Hygin. Fab. 274 Chiron Centaurus,
+Saturni filius artem medicinam Chirurgicam ex herbis primus
+instituit.
+<hw>CHLAMYS</hw>, y̆dis. f. [<gr>χλαμὺς</gr>] <i>Proprie Vestis militaris, quae et</i> Pa-
+ludamentum <i>dicitur, auctore</i> Nonio 14, 11. <i>Itaque quod est</i> Tac. An.
+12, 56 Aurata chlamys <i>qua Agrippinam in ludis Claudii vsam ait, ea</i>
+Plin. 13, 3 Paludamentum aureum textile — <i>vocatur. Vid. Ferrar.</i>
+<i>de Re Vest.</i> 2, 3, 1. Plaut. Pseud. 2, 4, 45 <i>Cum Sycophanta ornandus</i>
+<i>est militarem in modum,</i> Etiam opus est Chlamyde, et machaera, et
+petaso. Virg. Aen. 8, 588 — Ipse agmine Pallas In medio chla-
+myde et pictis conspectus in armis. Macrobius in Somn. Scip. 2, 9
+Veteres omnem habitabilem terram extentae chlamydi similem esse di-
+xerunt. <i>Praecesserat :</i> Quanto longior est tropicus circus Septen-
+trionali circo, tanto Zona (<i>temperata inter vtrumque circum inclusa</i>)
+verticibus quam lateribus angustior est : quia summitas eius in arctum
+extremi cinguli breuitate contrahitur ; deductio autem laterum cum
+longitudine tropici ab vtraque parte distenditur. Denique Veteres
+<i>etc.</i> Chlamys veri luminis Trebell. Claud. 17 <i>interprete Salmasio</i>
+<i>p. 403 sunt veri coloris, nempe purpurei.</i> Cic. pro Rabir. Posth. 27
+c. 10 L. vero Scipionis, qui bellum in Asia gessit, Antiochumque de-
+vicit, non solum cum chlamyde, sed etiam cum crepidis in Capitolio
+statuam videtis. <i>vt rem insolitam memorat, et a Romanis moribus ab-</i>
+<i>horrentem.</i> Aurata chlamys Virg. Aen. 5, 250. Id. ib. 11, 775
+Tum croceam chlamydemque, sinusque crepantes Carbaseos fuluo in
+nodum collegerat auro. Auct. ad Heren. 4, 60 <i>habitus citharoedi</i>
+<i>describitur,</i> Optime vestitus, palla inaurata indutus, cum chlamyde
+purpurea, coloribus variis intexta. Ouid. Met. 14, 393 <i>de Pico re-</i>
+<i>ge in auem mutato,</i> Purpureum chlamydis pennae traxere colorem, Fi-
+bula quod fuerat, vestemque momorderat aurum, Pluma fit. <i>Chla-</i>
+<i>mys igitur fibula constringebatur</i> sub collo. Virg. Aen. 3, 484 Fert
+picturatas auri subtemine vestes Et Phrygiam Ascanio chlamydem. <i>i.</i>
+<i>acu pictam, quod Phrygium opus est.</i> Sidonia, <i>Purpurea</i> Virg. Aen. 4,
+136. <i>Sic</i> Spartana, <i>Vestis militaris ex purpura Laconica tincta</i> Iuuen.
+Sat. 8, 101. Circumdata limbo chlamys Virg. Aen. 4, 136, Ouid.
+Met. 2, 734 <i>de Mercurio placere cupiente,</i> Chlamydemque vt pendeat
+apte Collocat vt limbus, totumque appareat aurum ? <i>Breui nimis</i>
+<i>chlamyde vtentem hunc deum inducit</i> Mart. Capella p. 3 Ac iam pube-
+scentes genae seminudum eum incedere, chlamydeque indutum par-
+va inuelatumque caetera humerorum cacumen obnubere <i>etc. Vid.</i>
+CHLAMYDA. Diffibulare, <i>i. Fibula sua soluere</i> Stat. Theb. 6, 570.
+Indutus chlamydem Tyriam Ouid. Met. 5, 51. It tergo demissa
+Stat. Silu. 1, 1, 43. <i>ab humeris pendet : in descriptione statuae equestris</i>
+<i>Colosseae.</i> Sinuatam implere frigore, <i>i. aëre adspirante</i> Stat. Theb.
+10, 139. Texere chlamydes Claud. de Chlamyde 8. Suam qui
+Vndantem chlamydem quassando facit Plaut. Epid. 3, 3, 54. <i>Add.</i>

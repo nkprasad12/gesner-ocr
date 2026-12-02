@@ -1,0 +1,104 @@
+<i>burgius in Ind. obseruat, legi etiam</i> Columel. 5, 6, 36 <i>vbi</i> Diradiare
+vitem <i>alii.</i>
+<hw>DISRVMPO</hw>, <i>vid.</i> DIRVMPO.
+<hw>DISRVPTVS</hw>, a, um. Partic. Ansa ostii disrupta Petron. c.
+96 Burmann.
+<hw>DISCRIBO</hw>, <hw type="alt">DISCRIPTIO</hw>, <hw type="alt">DISCRIPTVM</hw>, <i>pro Descr.</i>
+<i>legi, vbi distributio quaedam subest, vult Gruter. ad</i> Cic. de Sen. c. 2.
+<hw>DISSAVIOR</hw>, <i>vid.</i> DISSVAVIOR.
+<hw>DISSĔCO</hw>, ui, ectum, āre. [<gr>διαπρίω</gr>] <i>In varias partes secare.</i>
+Plin. 11, 37 Tertio capto Lacedaemonii pectus dissecuere causa videndi.
+<i>Sic</i> 25, 5. Fidem minutis dissecant ambagibus Per syllogismos
+plectiles Prud. Apoth. praef. 2, 21.
+<hw>DISSECTVS</hw>, a, um. Partic. <i>Vt,</i> Vnio dissectus Plin. 9, 35.
+<hw>DISSECTIO</hw> <i>et</i> <hw type="alt">DISSECATIO</hw>, ōnis. f. <i>Apud</i> Celsum esse
+dicitur.
+<hw>DISSECATOR</hw>, ōris. m. <i>pro Anatomico apud</i> Celsum repe-
+riri aiunt.
+<hw>DISSEMĬNO</hw>, āre. [<gr>διασπείρω, κατασπείρω</gr>] <i>Spargere, diuulgare.</i>
+Cic. in Catil. 4, 6 c. 3 Latius opinione disseminatum est malum. Id.
+pro Arch. 30 c. 12 Ego vero omnia, quae gerebam, iam tum in agen-
+do spargere me ac disseminare arbitrabar in orbis terrae memoriam
+sempiternam.
+<hw>DISSEMINATVS</hw>, a, um. Partic. Cic. pro Planc. 56 c. 23 Ne
+fictis auditionibus, ne disseminato dispersoque sermoni fortunas inno-
+centium subiiciendas putetis.
+<hw>DISSEMINATIO</hw>, ōnis. f. <i>Vt,</i> Euangelii disseminatio Tert.
+de Fuga in Persecut. c. 6 Extimescere maleuolorum disseminationes
+Apul. Met. 11 <i>extr. Elm.</i> p. 272 <i>extr.</i>
+<hw>DISSENTIO</hw>, si, sum, īre. [<gr>διαφωνέω, διχοστατέω</gr>] <i>Discordare,</i>
+<i>diuersum ab alio sentire.</i> Cic. de Amicit. 31 c. 9 Ab iis, qui pecudum
+ritu ad voluptatem omnia referunt, longe dissentimus. Tacit.
+Ann. 2, 57 Atrox, ac dissentire Manifestus, <i>i. vultu et gestu dissensum</i>
+<i>indicans.</i> Liberius ab aliquo dissentire Quinctil. 3, 6. Non ti-
+mide ab aliquo dissentire Idem 3, 8. In eo plures dissenserunt
+Quinctil. 3, 3. Cic. pro Lege Manil. 59 c. 20 Sed in hoc ipso ab
+eo vehementissime dissentio. Idem de Orat. 1, 5 c. 2 Solesque non-
+nunquam hac de re a me in disputationibus nostris dissentire. A
+caeterorum more ac natura dissentire Cic. pro Font. 20. Ab hac
+ratione dissentiunt Catulus et Hortensius Idem pro L. Manil. 51 c. 17.
+Cic. de Fin. 2, 80 c. 25 Qui maledictis insectantur eos, a quibus de
+veritate dissentiunt. Idem Tusc. 4, 24 c. 13 Vitiositas autem est
+habitus aut affectio in tota vita inconstans, et a se ipsa dissentiens.
+Cic. pro Sulla 60 Qui ita de ambitione et de suffragiis suis cum colo-
+nis dissenserunt. <i>Add.</i> Off. 3 c. 22. Auctor ad Herenn. 1, 19 Ex
+scripto et sententia nascitur controuersia, quum videtur scriptoris Vo-
+luntas cum scripto ipso dissentire. Inter se dissentiunt Cic. de Fin.
+2, 19 c. 6. <i>Cum Datiuo:</i> Sen. Epist. 20 Ne orationi vita dissen-
+tiat. <i>Et</i> ad Herenn. 2 c. 26 Item vitiosum est, ipsum sibi in sua
+oratione dissentire.
+<hw>DISSENTIOR</hw>, īre. (<i>vt Assentior</i>) <i>pro Dissentio.</i> Caelius <i>ap.</i> Pri-
+scian. 8 p. 801 Qui intelligunt, quae faciunt, dissentiuntur.
+<hw>DISSENTIENS</hw>, entis. Partic. [<gr>διαφωνῶν</gr>] <i>Vt,</i> Grauissime
+dissentientes ciues Cic. Philipp. 12, 27 c. 11.
+<hw>DISSENSVS</hw>, a, um. Partic. Censorin. de Die Nat. c. 4 Pau-
+culis exceptis ab Empedocle dissensis, <i>etc. i. in quibus aliter sentit</i>
+<i>Empedocles.</i>
+<hw>DISSENSVS</hw>, ûs. m. [<gr>διχοστασία</gr>] <i>Idem quod Dissensio.</i> Acer-
+bus dissensus Claudian. de B. Gild. 300. Ciuilis Idem Consul. Hon.
+6, 395. <i>Add.</i> Idem in pr. Cons. Stilich. 2, 86. Dissensu alitur
+rumor Claud. in Ruffin. 1, 70. Vario dissensu scindunt vrbem Stat.
+Theb. 10, 552.
+<hw>DISSENSIO</hw>, ōnis. f. [<gr>διαφωνία, διχόνοια</gr>] <i>Discordia.</i> Cic. de
+Amicit. 82 Ex dissensionibus atque ex discordiis percipi potest. Idem
+pro Sulla 60 Vt hoc dissidio ac dissensione facta oppidum in sua pote-
+state posset, et Pompeianos habere. Tumultus atque dissensiones
+Cic. de Lege Agr. 2, 101. Dissensio a superioribus Idem Acad. 1, 14.
+Commouere nouam dissensionem Cic. de Lege Agr. 3, 4 c. 2. Ex-
+tinguere dissensionem Idem Fam. 11, 27. Cic. de Lege Agr. 2, 14
+c. 6 Non potestatum dissimilitudo, sed animorum disiunctio dissensio-
+nem facit. Idem de Fin. 3 c. 13 Sed potestne rerum maior esse
+dissensio? <i>i. discrepantia. Sic</i> Videtur vtilium fieri cum honestis
+saepe dissensio Cic. Off. 3 c. 13. Paterc. 2, 121 Quum accensas
+plebis Viennensium dissensiones, coërcitione magis quam poena mol-
+lisset. In magna sunt varietate et dissensione Cic. de Natur. Deor.
+1, 2. Orta Nepos 10, 6, 3. Iustin. 2, 4, 29. Prima in ea
+(medicinae parte) dissensio est Cels. praef. 1. Summa dissensio est
+inter magnos homines Cic. Acad. 4 c. 36.
+<hw>DISSENSOR</hw>, ōris. m. Gloss. Gr. Lat. <gr>ἑτερογνώμων</gr>, Dissensor.
+<hw>DISSENTO</hw>, āre. Frequent. Plaut. Men. 5, 2, 58 Dic mihi istuc,
+quod vos dissentatis. <i>Al.</i> Dissertatis. <i>Vid. ibi Taubm. p. 737. et Meurs.</i>
+<i>Crit. Exerc. part. 1 p. 148.</i> Dissertatis <i>retinuit Gron.</i>
+<hw>DISSENTANEVS</hw>, a, um. Adi. [<gr>ἄλογος</gr>] <i>Dissentiens, non</i>
+<i>conueniens.</i> Nigidius <i>ap.</i> Non. 2, 240 Eum locum facit dissentaneum.
+Cic. in Partit. 7 c. 2 Aut consentanea, aut dissentanea.
+<hw>DISSĒPIO</hw>, psi, ptum, īre. [<gr>διαφράττω</gr>] <i>Quod septum erat di-</i>
+<i>rimere et disiicere.</i> Stat. Theb. 10, 880
+— absiliunt pontes, tectique trementis
+Saxea frena labant, disseptoque aggere rursus
+Vtitur, et truncas rupes in templa, domosque
+Praecipitat.
+¶ 2 <i>Separare, discludere, sepe velut interposita.</i> Lucret. 1, 998 Aër
+dissepit colles, atque aëra montes. <i>Conf. Parei Lex. Crit. p. 371. Add.</i>
+<i>Heins. et Burmann. ad</i> Ouid. Met. 1, 69 Vix ea limitibus dissepserat
+omnia certis.
+<hw>DISSEPTVM</hw>, i. n. <i>Vt,</i> Dissepta saxea domorum Lucret. 6,
+951. Sen. Medea 335 Bene dissepti foedera mundi Traxit in vnum
+Thessala pinus. <i>Vid. Gron. Apud</i> Macrob. in Somn. Scip. 1, 6 Inte-
+stinorum vnum disseptum (dissiptum, <i>ed. Gron.</i>) <i>vocatur,</i> quod ven-
+trem et caetera intestina secernit, <i>Diaphragma.</i>
+<hw>DISSEPTIO</hw>, ōnis. f. Vitruu. 2, 9 Impendentis loci disseptio.
+<hw>DISSEPIMEN</hw>, ĭnis; <i>et</i> <hw type="alt">DISSEPIMENTVM</hw>, i. n. [<gr>διά-</gr>
+<gr>φραγμα</gr>] Membranula, quae est in medio nucis. Festus.
+<hw>DISSERĒNO</hw>, āre. [<gr>διαιθριόω</gr>] <i>Serenum esse.</i> Liu. 39, 46 Quum
+vndique disserenasset. <i>Legitur et</i> Conserenasset. Plin. 18, 35 Si cacu-

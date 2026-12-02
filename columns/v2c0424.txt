@@ -1,0 +1,96 @@
+<hw>EVBOICE</hw>, es. f. <i>Herba, Eubolus.</i> Apul. de Herb. c. 91.
+<hw>EVBOLION</hw>, i. n. <i>Herba, al. dictamnus.</i> Apul. de Herb. c. 62.
+<hw>EVBVLEVS</hw>, <i>al.</i> <hw type="alt">EVBVLAEVS</hw>, i. m. <i>Athenis ex Ioue</i>, Rege
+Antiquissimo et Proserpina natus Cic. de N. D. 3, 53 c. 21.
+<hw>EVBVLĬDES</hw>, is. m. <i>Milesius, sectae Megarensium Philosophus,</i>
+<i>Euclidis discipulus, praeceptor Demosthenis. Vid. Diog. Laërt. in Eucli-</i>
+<i>de. Et Athen. 8. Aliorum huius nominis meminit</i> Cic. Verr. 1, 23. <i>et</i>
+Verr. 3, 42. <i>et Laërt. in Vita Diog. et Socrat.</i>
+<hw>EVBVRIĀTES</hw>, um. m. Ligurum populi, citra Alpes habitantes
+Plin. 3, 5. Flor. 2, 3, 5.
+<hw>EVBVRO</hw>. Oppidum Lusitaniae Plin. 4, 21.
+<hw>EVCAERIA</hw>, ae. f. [<gr>εὐκαιρία</gr>] <i>Opportunitas dicitur.</i> Cic. de
+Fin. 3, 45 c. 14 Et quemadmodum opportunitas (<i>sic</i> enim appellamus
+eucaeriam) non fit maior productione temporis. <i>Conf.</i> Id. ad Att. 16,
+8. Idem Off. 1, 142 Occasionem <i>interpretatur.</i> <gr>εὐκαίρως</gr> Opportune
+habet Idem Att. 13, 9. <i>et</i> ad Qu. Frat. 2, 3. <i>et</i> <gr>εὐκαιρότερον</gr> Opportunius
+Att. 4, 7.
+<hw>EVCHADIA</hw>, ae. f. [<gr>Εὐχαδία</gr>] <i>Villa</i> Euchadiae <i>cuius meminit</i> Cic. in
+Pison. c. 36. <i>Sed variat lectio, et parum refert scire, quae mulier fue-</i>
+<i>rit</i> Euchadia.
+<hw>EVCHARIS</hw>, ĭtis. Adi. <i>Gratiosus.</i> Vulg. Int. Sir. 6, 5 Lingua eu-
+charis in bono homine abundat, <i>i. humana, iucunda aliis.</i>
+<hw>EVCHARISTIA</hw>, ae. f. [<gr>εὐχαριστία</gr>] <i>Gratus animus Graecis, it.</i>
+<i>Gratiarum actio. Ita vocatur Coena Dominica ab</i> Irenaeo <i>aliisque.</i>
+<i>Conf.</i> Cyprian. Epist. 1, 2.
+<hw>EVCHARISTICVS</hw>, a, um. Adi. <i>Vt</i>, Eucharisticum sacrifi-
+cium, <i>pass. apud Ecclesiast. quo gratiae aguntur. Sic</i> Eucharisticon
+<i>inscribitur</i> ad Imp. August. Germanicum Domitianum, Statii Silu. 4, 2.
+<hw>EVCHATAE</hw>, arum. m. [<gr>Εὐχάται</gr>] Scythiae populi Plin. 6, 17.
+<hw>EVCHETAE</hw>, arum. m. [<gr>Εὐχῆται</gr>] <i>Haeretici, quibus hoc nomen inditum</i>
+<i>tradunt de orationis assiduitate, quod incredibiliter, vt inquit</i> Augusti-
+nus de Haerett. c. 58 perpetuo faciebant, adeo vt monachos fouendae
+vitae gratia quidpiam facere impium ducerent, quia interpellaretur
+orandi facultas. <i>Mentio illorum</i> l. 5 C. de Haeret. et Manich.
+<hw>EVCHYMA</hw>, orum. n. [<gr>εὔχυμα</gr>] <i>Graeca appellatione dicun-</i>
+<i>tur</i>, Quae boni sunt succi. <i>Nam</i> <gr>χυμὸς</gr> Graecis succum <i>significat.</i>
+<i>Vtitur</i> Celsus 2, 19.
+<hw>EVCLABRIS</hw> <i>videtur corruptum pro</i> Anclabris. <i>v. v.</i>
+<hw>EVCLĪDES</hw>, is. m. [<gr>Εὐκλίδης</gr>] Megarensis philosophus, audi-
+tor Socratis, qui e patria Athenas veniebat, vt Socratem audiret, et
+tempore belli vestitu muliebri induebatur, ne nosceretur. <i>Vid. Histo-</i>
+<i>riam apud</i> Gell. 6, 10. <i>Auctor erat sectae Megaricae. Eius effigiem</i>
+<i>exhibet Spon. Misc. Ant. p.</i> 140. <i>Adde</i> Sidon. Carm. 2, 176. ¶ 2
+<i>Alter</i> Euclides <i>elementorum auctor tempore Ptolemaei secundi. Huius</i>
+<i>meminit</i> Cic. Acad. 4, 119. Sidon. in laudibus Narb. Carm. 23, 115.
+<i>De hoc aliisque eiusdem nominis. Vid. Fabric. B. G. 3, 4.</i>
+<hw>EVCLĪO</hw>, ōnis. m. <i>Auari senis apud</i> Plautum in Aulularia <i>nomen,</i>
+<i>quod ad omnes eiusmodi homunciones vulgo transfertur.</i>
+<hw>EVCTERIA</hw>. [<gr>εὐκτήρια</gr>] <i>Oratoria ad verbum: quod nomen repo-</i>
+<i>nere volunt quidam pro</i> Encautariis. <i>v. v.</i>
+<hw>EVDAEMON</hw>, ŏnis. m. [<gr>Εὐδαίμων</gr>] <i>Felicem significat: vnde</i>
+<i>etiam</i> Mela 3, 8, 35 <i>illam Arabiae partem, quae inter sinum Arabicum</i>
+<i>et Persicum in pelagus excurrit, seruato Graeco nomine</i> Eudaemona <i>ap-</i>
+<i>pellauit, quam nos verbum verbo reddentes</i>, Felicem <i>appellamus. Signi-</i>
+<i>ficat etiam</i> Bonum genium: <i>et ap. Astrologos</i> Vndecimam caeli regio-
+nem.
+<hw>EVDEMIA</hw>, ae. f. [<gr>Εὐδημία</gr>] Insula in Pagasico sinu, non longe a Scyro
+Cycladum extima Plin. 4, 12.
+<hw>EVDIAEON</hw>, i. n. Lineum filum, quod medici extremo in clyste-
+rio relinquunt, per quod <gr>κλυσμὸς</gr> emittitur, Festus. <i>Nempe</i> <gr>κλυσμὸς</gr>
+<i>legendum videre viri docti pro</i> climos, <i>quod habent libri. Sic Graeci</i>
+<i>vocant Foramen in naui, per quod emittitur sentina: vnde et per trans-</i>
+<i>lationem, vt opinor, medici in clysterio, id est instrumento, quo aluus</i>
+<i>perluitur, sic vocarunt. ab</i> <gr>εὖ</gr> <i>et</i> <gr>διαίνω</gr> <i>humecto.</i>
+<hw>EVDOXVS</hw>, i. m. [<gr>Εὔδοξος</gr>] <i>Aeschinis filius, patria Gnidius, Geome-</i>
+<i>tra, et Astrologus, summus Medicus, Socratis auditor, qui primus an-</i>
+<i>num composuit. Huius meminit</i> Cic. de Diuin. 2 c. 42. <i>et</i> contemtas ab
+eo Chaldaeorum praedictiones <i>memorat. Item</i> Lucan. 10, 185. Plin.
+6, 31. Petron. c. 88. <i>Diod. Sic. 3, 13. et</i> Mela 3, 10. <i>Conf. Voss. de</i>
+<i>Hist. Gr. 1, 6 p. 26.</i>
+<hw>EVDOXIA</hw>, ae. f. [<gr>εὐδοξία</gr>] <i>Latine Bona fama dicitur.</i> Cic. de Fin. 3,
+57 c. 17 De bona autem fama, quam enim appellant <gr>εὐδοξίαν</gr>, aptius
+est hoc loco bonam famam appellare quam gloriam.
+<hw>EVEHO</hw>, xi, ctum, ĕre. [<gr>ἐξάγω, ἐξοχέω, ἐκκομίζω</gr>] <i>Extra vel</i>
+<i>in altum vehere.</i> Varro de R. R. 1, 16 Aut flumina propinqua, quae
+nauigari possent, quibus vtrisque euehere atque inuehi ad multa prae-
+dia scimus. Euehere angusto tramite Plin. 12, 14. Euehere
+suas merces Id. 6, 19. Liu. 1, 38 Infima vrbis loca — quia ex
+planis locis haud facile euehebant Aquas, cloacis — siccat. <i>Add.</i> Plin. 2,
+103. Liu. 1, . . . Euectus extra aciem equo. Ad aethera virtus
+euehit <i>homines</i> Virg. Aen. 6, 130. Liu. 25, 27 Vbi primum tran-
+quillitas maris in altum euexisset. In caelum euehere aliquem Iuuen.
+Sat. 1, 38. <i>i. Ad excelsissimum opulentiae gradum perducere, vt velut deus</i>
+<i>habeatur.</i> Vell. 2, 90, 1 Agrippam vsque in tertium consulatum, et
+mox collegium tribuniciae potestatis, amicitia principis euexerat.
+Ad Deos Hor. Carm. 1, 1, 6.
+<hw>EVECTVS</hw>, a, um. Partic. [<gr>ἐξηγμένος</gr>] Cic. de Clar. Orat. 51
+Nam vt semel e Piraeeo eloquentia euecta est, omnes peragrauit in-
+sulas, <i>etc.</i> In auras aethereas euectus Claud. de Paschal. 18.
+Confragosis atque asperis euecti, tota pandere possumus vela <i>Metaph.</i>
+Quinctil. 6, 1. Caeruleis euectus equis Sen. Herc. Fur. 2. Cic.
+Verr. 1, 53 c. 20 Omnia ex fanis, ex locis publicis, palam spectanti-
+bus omnibus plostris euecta, asportataque esse. Spe vana euectus
+Liu. 42, 62. In id euectus, super quod adscendi non potest Vell.
+2, 53, 3. In summum euecti fastigium Paterc. 2, 56, 3. Muni-
+ficentia super humanam fidem euecta Vell. 2, 130, 1.
