@@ -23,7 +23,7 @@ Philipp. 5, 25 Quid ille fecit hostiliter. Liu. 2, 14 <i>pr.</i> Bona hosti-
 liter vendendi. Idem 1, 11 Hostiliter in fines Romanos incursionem
 facit. <i>Add.</i> Id. 9, 38. Nimium hostiliter Ouid. Met. 14, 68. Ster-
 nit hostiliter omnes Idem Met. 11, 372.
-<hw>HOSTILÏTAS</hw>, ātis. f. [<gr>ἐχθοδοπία</gr>] Seneca de Vita beata c.
+<hw>HOSTILĬTAS</hw>, ātis. f. [<gr>ἐχθοδοπία</gr>] Seneca de Vita beata c.
 32 Aduersus hostes inhumana crudelitas, aduersus suos etiam ho-
 stilitas est.
 <hw>HOSTILIVS</hw>, a, um. Adi. <i>Vt</i>, Lares hostilii <i>apud</i> Festum,
@@ -35,7 +35,7 @@ nit manu. Hor. Serm. 1, 9, 31 Hunc neque dira venena, nec hosti-
 cus auferet ensis. Columel. in praef. 1 Quamquam inter ferrum et
 ignes hosticis incursionibus vastatae fruges. Ager Varro de L. L.
 4, 4. Fama Ouid. Trist. 3, 10, 66.
-<hw>HOSTÏCVM</hw>, i. n. <i>Terra hostilis.</i> Liu. 8, 34 Sine commeatu
+<hw>HOSTĬCVM</hw>, i. n. <i>Terra hostilis.</i> Liu. 8, 34 Sine commeatu
 vagi milites in pacato, in hostico errent. <i>Add.</i> Idem 6, 31. <i>et</i> 8, 38.
 Plin. Paneg. c. 29.
 <hw>HOSTICŎLVS</hw>, a, um. Adi. <i>Idem, quod Hosticus. Vox apud</i>
@@ -44,9 +44,9 @@ dicia sua quoquo modo ordinassent. <i>Et mox</i>, Si in hosticolo depre-
 hendantur. <i>Sed non improbabilis est coniectura virorum doctorum</i> in
 hostico lo. <i>hoc est</i> loco.
 <hw>HOSTICĂPAX</hw>, acis. Adi. Festus, Hostium captor.
-<hw><sic corr="HOSTÏFER">HORTÏFER</sic></hw>, ĕra, ĕrum. Adi. <i>Hostilis.</i> Manil. 1, 419 Hosti-
+<hw><sic corr="HOSTĬFER">HORTĬFER</sic></hw>, ĕra, ĕrum. Adi. <i>Hostilis.</i> Manil. 1, 419 Hosti-
 ferum necdum sibi quemquam numina norunt.
-<hw>HOSTIFÏCVS</hw>, a, um. Adi. Accius <i>apud</i> Non. 8, 15.
+<hw>HOSTIFĬCVS</hw>, a, um. Adi. Accius <i>apud</i> Non. 8, 15.
 <hw>HOSTIFĬCE</hw>. Adu. Idem <i>apud</i> Non. 3, 303.
 <hw>HOSTITOR</hw>, <hw type="alt">HOSTIVM</hw>, <i>vid.</i> OSTIVM.
 <hw>HOSTORIVM</hw>, <i>vid sub</i> HOSTIO, īre.

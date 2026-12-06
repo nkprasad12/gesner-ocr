@@ -19,13 +19,13 @@ Met. 3 p. 396.
 tegminum illigamentis capita velare.
 <hw>ILLĪMIS</hw>, e. Adi. [<gr>ἀθόλωτος</gr>] <i>Sine limo.</i> Ouid. Met. 3, 407
 Fons erat illimis, nitidis argenteus vndis.
-<hw>ILLÏNIO</hw>, īui, ītum, īre. [<gr>διαχρίω, ἐπιχρίω</gr>] <i>Inungere, et leni-</i>
+<hw>ILLĬNIO</hw>, īui, ītum, īre. [<gr>διαχρίω, ἐπιχρίω</gr>] <i>Inungere, et leni-</i>
 <i>ter confricare.</i> Colum. 6, 14 Tumor ceruicis madefactus subsiccatur,
 praedictoque medicamento defricatur et illinitur, <i>etc.</i> Tum ceruix
 aqua frigida defricanda, et spuma argentea illinienda est. <i>Quidam</i>
 <i>legunt</i> Illinenda. Plin. 30, 11 Cornicis carnes esse, et nidum illinire
 in longissimis morbis vtilissimum putant. Id. 20, 17. <i>vid.</i> LINIO.
-<hw>ILLÏNO</hw>, ēui, ïtum, ĕre. [<gr>καταχρίζω</gr>] <i>Inspergere, maculare.</i>
+<hw>ILLĬNO</hw>, ēui, ĭtum, ĕre. [<gr>καταχρίζω</gr>] <i>Inspergere, maculare.</i>
 Lucan. 8, 382 Illita tela dolis, nec Martem cominus vsquam Ausa pati
 virtus. Dolis, <i>i. veneno doloso.</i> Plin. 9, 30 Qua de causa et nassis
 illinuntur. Frons et tempora illinuntur Scribon. 5. Tectis au-
@@ -35,7 +35,7 @@ Quaest. 4, . . Agris illinit bruma niues Horat. Epist. 1, 7, 10.
 Chartis illinere aliquid Idem Serm. 1, 4, 36. Nassis illinuntur Plin.
 9, 30. Oculis illinere collyria Horat. Serm. 1, 5, 30. Linteolo
 inlinere Scribon. 205.
-<hw>ILLÏTVS</hw>, a, um. Partic. Medicamentum inlitum Scribon. 257.
+<hw>ILLĬTVS</hw>, a, um. Partic. Medicamentum inlitum Scribon. 257.
 — in panno inlitum 131. Aurum vestibus illitum Horat. Carm. 4,
 9, 14. Liu. 5, 2 Nec se fefellisse, id Donum inimicorum veneno
 illitum fore: venisse libertatem plebis. Facies ipsa illita Plin. 29, 3.
@@ -47,7 +47,7 @@ illita vita.
 <hw>ILLINĪTVS</hw>, a, um. Plin. 25, 12 <i>extr.</i> Psyllion illinitum fronti.
 <i>Conf.</i> Marc. Emp. c. 6.
 <hw>ILLINIMENTVM</hw>, i. n. Cael. Aurel. 3, 8.
-<hw>ILLÏTVS</hw>, ûs. m. [<gr>ἐπίχρισμα, διάχρισμα</gr>] Plin. 24, 6 Sonitus
+<hw>ILLĬTVS</hw>, ûs. m. [<gr>ἐπίχρισμα, διάχρισμα</gr>] Plin. 24, 6 Sonitus
 aurium emendat infusum, strumas illitum, neruorumque nodos. Id.
 23, 9 Appositu, fotu, illitu.
 <hw>ILLIQVEFACIO</hw>, ĕre. <i>vnde</i> Cic. Tusc. 4, 20 c. 9 Et qualis est
@@ -74,7 +74,7 @@ Illiteratus, [<gr>ἄγραφος</gr>] <i>non scriptus.</i> Gell. 11, 18 <i>de 
 Quoniam videbantur impendio acerbiores, non decreto iussoque, sed
 tacito illiteratoque Atheniensium consensu obliteratae sunt.
 <hw>ILLITVS</hw>, <i>vid.</i> ILLINO.
-<hw>ILLOCABÏLIS</hw>, e. Adi. [<gr>ἀνεκδόσιμος</gr>] Illocabilis virgo, <i>quae</i>
+<hw>ILLOCABĬLIS</hw>, e. Adi. [<gr>ἀνεκδόσιμος</gr>] Illocabilis virgo, <i>quae</i>
 <i>non potest viro tradi.</i> Plaut. Aulul. 2, 2, 14 Virginem habeo grandem,
 dote cassam, atque illocabilem.
 <hw>ILLŌTVS</hw>, <i>vel</i> <hw type="alt">ILLVTVS</hw>, a, um. Adi. [<gr>ἄνιπτος, ἄλουτος</gr>]

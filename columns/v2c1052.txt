@@ -23,15 +23,15 @@ Idem 9, 4. Agmen Liu. 2, 38. Incompositi, <i>i. Palantes</i> Iustin.
 1, 3, 4. Motus incompositos dare Virg. Georg. 1, 350. Saltatio-
 nem nulla ex arte venientem. Seruius. Pede incomposito currunt
 versus Hor. Serm. 1, 10, 1.
-<hw>INCOMPOSÏTE</hw>. Adu. [<gr>ἀσυνθέτως</gr>] Liu. 25, 37 Et in hostem
+<hw>INCOMPOSĬTE</hw>. Adu. [<gr>ἀσυνθέτως</gr>] Liu. 25, 37 Et in hostem
 negligenter et incomposite venientem incurrunt. <i>h.e. Sine ordine.</i>
-<hw>INCOMPREHENSIBÏLIS</hw>, e. Adi. [<gr>ἀκατάληπτος</gr>] <i>Quod com-</i>
+<hw>INCOMPREHENSIBĬLIS</hw>, e. Adi. [<gr>ἀκατάληπτος</gr>] <i>Quod com-</i>
 <i>prehendi et constringi non potest.</i> Plin. Epist. 1, 20 Vt est in disputan-
 do incomprehensibilis, et lubricus, ita eludit. Cels. in praefat. 1
 Quoniam incomprehensibilis natura sit, <i>i. Comprehendi et intelligi non</i>
 <i>possit.</i> Praecepta Quinctil. 9, 1. Veritas Gell. 11, 5. Paruitas
 arenae incomprehensibilis Columel. 10 in prooem.
-<hw>INCOMPREHENSIBILÏTER</hw>. Adu. Hieron. Epist. 87.
+<hw>INCOMPREHENSIBILĬTER</hw>. Adu. Hieron. Epist. 87.
 <hw>INCOMPREHENSVS</hw>, a, um. Adi. Cic. Acad. 4 c. 30 <i>pr.</i>
 Quae nos incomprehensa et non percepta dicimus. Prudent. Apoth.
 816 Incomprehensa virtus.
@@ -80,7 +80,7 @@ Apul. Met. 10 p. 242.
 <hw>INCONCINNĬTAS</hw>, ātis. f. Suet. Aug. c. 86, 1 Genus elo-
 quendi secutus est elegans et temperatum, vitatis sententiarum ineptiis
 atque inconcinnitate.
-<hw>INCONCINNÏTER</hw>. Adu. [<gr>ἀνευθέτως</gr>] <i>Inornate, incomte, im-</i>
+<hw>INCONCINNĬTER</hw>. Adu. [<gr>ἀνευθέτως</gr>] <i>Inornate, incomte, im-</i>
 <i>polite.</i> Gell. 10, 17 Vertitque in eam rem, quam tum agebat, non in-
 concinniter.
 <hw>INCONCITVS</hw>, a, um. Adi. Leni et inconcito gradu Am-

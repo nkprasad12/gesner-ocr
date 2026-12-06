@@ -32,7 +32,7 @@ omnia, quae vix singula quisquam intentissima cura consequi posset,
 fluunt illaborata, <i>etc. Sic</i>, Terra illaborata, <i>i. non culta aratro</i>
 Sen. Epist. 90.
 <hw>ILLAC</hw>, <i>vid. sub</i> ILLE.
-<hw>ILLACERABÏLIS</hw>, e. Adi. [<gr>ἀναμυκτὸς</gr>] Spolium illacerabile
+<hw>ILLACERABĬLIS</hw>, e. Adi. [<gr>ἀναμυκτὸς</gr>] Spolium illacerabile
 Sil. 5, 137.
 <hw>ILLACESSĪTVS</hw>, a, um. Adi. [<gr>ἀποπιλάκιστος</gr>] Tac. in Vita
 Agric. c. 20 Tanta ratione, curaque, vt nulla ante Britanniae noua
@@ -47,7 +47,7 @@ humanae, <i>subaudi</i> Causa Liu. 45, 4 <i>pr. al.</i> sorti. Illacrimare, <i>d
 <i>rebus etiam insensibilibus a</i> Virgilio <i>dictum est, pro Sudare, et liquidum</i>
 <i>humorem emittere</i>, Georgic. 1, 480 Illacrimat templis ebur, aera-
 que sudant.
-<hw>ILLACRIMABÏLIS</hw>, e. Adi. [<gr>ἄδακρυς</gr>] <i>Immisericors et in-</i>
+<hw>ILLACRIMABĬLIS</hw>, e. Adi. [<gr>ἄδακρυς</gr>] <i>Immisericors et in-</i>
 <i>exorabilis.</i> Pluto illacrimabilis Horat. Carm. 2, 14, 7. Ausonius
 Epigr. 8 <i>in tumulum hominis felicis</i>, Perpetuum mihi ver agit illacri-
 mabilis vrna. Illacrimabiles vrgentur omnes, <i>pro queis nullae fun-</i>
@@ -93,7 +93,7 @@ manibus, <i>i. efficiam dentibus et manibus meis, ne in eius latere quid-</i>
 <i>quam celari possit, ita discerpendo aperiam. Al.</i> In latebras.
 <hw>ILLATENVS</hw>, <i>vid. sub</i> ILLE.
 <hw>ILLATIO</hw>, <hw type="alt">ILLATVS</hw>, <i>vid.</i> INFERO.
-<hw>ILLÄTRO</hw>, āre. Lucan. 6, 729 Perque cauas terrae, quas egit
+<hw>ILLĂTRO</hw>, āre. Lucan. 6, 729 Perque cauas terrae, quas egit
 carmine, rimas Manibus illatrat : regnique silentia rumpit. Sil.
 13, 845 Illatrat ieiunis faucibus orcus.
 <hw>ILLATRATIO</hw>, ōnis. f. Tacito <i>adscribitur.</i>

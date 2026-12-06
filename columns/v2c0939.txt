@@ -96,7 +96,7 @@ dracones Indici, inde Gryphes Hyperborei. Virg. Georg. 4, 517
 <i>de Orpheo</i>, Solus Hyperboreas glacies : Tanaimque niualem, Arua-
 que Riphaeis nunquam viduata pruinis, Lustrabat.
 <hw>HYPERCATALECTVM</hw>, i. n. [<gr>ὑπερκατάληκτον</gr>] <i>vel</i>
-<hw type="alt">HYPERCATALECTÏCVM</hw>, i. n. [<gr>ὑπερκαταληκτικὸν</gr>] Metrum
+<hw type="alt">HYPERCATALECTĬCVM</hw>, i. n. [<gr>ὑπερκαταληκτικὸν</gr>] Metrum
 <i>dicitur, cui vna syllaba, vel duae superant. Sic</i> Priscian. super XII
 Vir. Aen. p. 1216. Virg. Aen. 1, 233 Alloquitur Venus, O qui
 res hominumque deorumque. <i>Et</i> Hor. Carm. 1, 9, 3 Siluae labo-

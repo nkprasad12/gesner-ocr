@@ -30,7 +30,7 @@ ad Manlium, <i>siue</i> 67, 62 Aestus hiulcat agros.
 <sic corr="tos">cos</sic> feruor anhelat agros.
 <hw>HŎDIE</hw>. Adu. <i>temporis</i> [<gr>σήμερον, τήμερον</gr>] <i>quasi</i> Hoc die.
 Qui non est hodie, cras minus aptus erit Ouid. Rem. Amor. 94.
-<i>Pro <sic corr="Nunc">Nuna</sic>, siue Hoc tempore.</i> Plaut. Asin. 5, 2, 37 Censen' tu illum
+<i>Pro Nunc, siue Hoc tempore.</i> Plaut. Asin. 5, 2, 37 Censen' tu illum
 hodie primum ire assuetum in ganeum? Ter. Eun. 5, 9, 1 O
 populares, ecquis me viuit hodie fortunatior? Cic. pro Cael. 3.
 Ter. Andr. 1, 2, 29 Si sensero hodie quidquam in his nuptiis fallaciae

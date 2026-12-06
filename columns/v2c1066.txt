@@ -43,7 +43,7 @@ nore sepulcri, Indeploratum barbara terra teget. Id. Met. 11, 670.
 <hw>INDEPRĀVĀTVS</hw>, a, um. Adi. <i>Qui non corrumpitur.</i> Sen.
 Epist. 77 (76) Si via indeprauata virtus est, et sui iuris permanet,
 solum bonum est virtus.
-<hw>INDEPRECABĬLIS</hw>, e. Adi. [<gr><sic corr="ἀπαραίτητος">ἀπαράτητος</sic></gr>] <i>Quod nullis pre-</i>
+<hw>INDEPRECABĬLIS</hw>, e. Adi. [<gr>ἀπαράτητος</gr>] <i>Quod nullis pre-</i>
 <i>cibus potest exorari.</i> Gell. 1, 13 Et poena indeprecabilis subeunda esset.
 <hw>INDEPREHENSIBĬLIS</hw>, e. Adi. Quinctil. Decl. 4 Nec per
 varias ambages, indeprehensibilem sparsit errorem. Id. Decl. 8 Ine-

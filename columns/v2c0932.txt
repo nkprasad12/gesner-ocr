@@ -2,7 +2,7 @@ Graecarum literarum AI figura legatur inscripta. Virgil. Ecl. 3, 63
 — et suaue rubens hyacinthus. Caelestis numinis hyacinthus Co-
 lumel. 9, 4, 4. Numinis <i>hic locum non habere, planum est.</i> Nominis
 <i>suspicabatur Salmasius, cum</i> Iris <i>etiam vocetur. Sed nihil planius, quam</i>
-luminis, <i>i. coloris, quod etiam Morgagno placet. Cæterum</i> Pallad. 1,
+luminis, <i>i. coloris, quod etiam Morgagno placet. Caeterum</i> Pallad. 1,
 37, 2 <i>de</i> Hyacintho, Qui iris vel gladiolus dicitur, similitudine folio-
 rum. Caeruleos et niueos <i>memorat</i> Columella 10, 100. Ferruginei
 Virgil. Georg. 4, 183. Colum. 10, 305. Languens Virg. Aen. 11, 69.
@@ -42,10 +42,10 @@ lis 172. Lucan. 6, 672 Dirae nodus hyaenae <i>inter medicamenta ma-</i>
 <hw>HYALOIDES</hw>, is. n. <i>Vitreus humor oculi.</i> Cels. 7, 7, 13.
 <hw>HYĂLVS</hw>, i. m. [<gr>ὕαλος, ὕελος</gr>] <i>Vitrum : sumitur pro Viridi</i>
 <i>colore.</i> Virg. Georg. 4, 334 Milesia vellera nymphae Carpebant hyali
-saturo fucata <sic corr="colore">calore</sic>, <i>i. Vitri, quod sit naturaliter coloris viridis.</i>
+saturo fucata calore, <i>i. Vitri, quod sit naturaliter coloris viridis.</i>
 Auson. Mos. 418 Caeruleos nunc Rhene sinus, hyaloque virentem
 Pande peplum.
-<hw>HYĂLÎNVS</hw>, a, um. Adi. <i>Vitreus, pellucidus, viridis : vt vel</i>
+<hw>HYĂLĬNVS</hw>, a, um. Adi. <i>Vitreus, pellucidus, viridis : vt vel</i>
 <i>materiam notet, vel qualitatem.</i> Fulgent. Mythol. 1 pr. p. 26 Sphaera
 hyalina. Mart. Capell. 8 p. 273 <i>fin. Astronomiae sunt</i> Alae cum
 pennis hyalinis, <i>i. pellucidis. Et</i> 1 p. 17 <i>extr.</i> Iupiter vesti admo-
@@ -88,7 +88,7 @@ regna per agros.
 vt quidam putant, sic appellata, propter hiemis magnitudinem. <i>Di-</i>
 <i>citur et</i> Iërne <i>a</i> Claud. de Cons. Hon. 4, 33 Scotorum cumulos fleuit
 glacialis Iërne. <i>vid.</i> HIBERNIA.
-<hw>HYBERNÏCVS</hw>, <i>melius</i> <hw type="alt">HIBERNICVS</hw>, a, um. Adi. [<gr>Ἱβερ-</gr>
+<hw>HYBERNĬCVS</hw>, <i>melius</i> <hw type="alt">HIBERNICVS</hw>, a, um. Adi. [<gr>Ἱβερ-</gr>
 <gr>νικὸς</gr>] Mare Hibernicum : <i>vid.</i> Plin. 4, 16.
 <hw>HYBERNVS</hw>, <i>rectius</i> <hw type="alt">HIBERNVS</hw>, a, um. Adi. [<gr>χειμερινὸς</gr>]
 <i>ab</i> Hieme <i>deductum, quod ipsum nomen damus in</i> HYEMS. Hibernae

@@ -37,7 +37,7 @@ Eun. 5, 9, 53 Mirum ni illoc homine quoquo pacto opus est. <i>al.</i> Illuc.
 Ter. Adelph. 3, 4, 63 Nimia illaec licentia euadet in aliquod magnum
 malum. Plaut. Amph. 3, 2, 9 Fieri, quod illaec postulat. <i>Conf.</i>
 Heaut. 4, 5, 3.
-<hw>ILLÏCO</hw>. Adu. [<gr>παραυτίκα</gr>] <i>Continuo, confestim, statim.</i> Bre-
+<hw>ILLĬCO</hw>. Adu. [<gr>παραυτίκα</gr>] <i>Continuo, confestim, statim.</i> Bre-
 uitatem temporis notat, <i>inquit</i> Donatus. Ter. Adelph. 4, 4, 8 Nam
 vt hinc forte ea ad obstetricem erat missa, vbi eam vidi, illico acce-
 do. Cic. Att. 2, 12 Ipsis Cerialibus quum in me incurrit Roma ve-
@@ -75,7 +75,7 @@ Cic. Att. 9, 9. Tacit. Ann. 1, 56, 7. <i>Et cum iunctione:</i> Cic. de
 Orat. 1 c. 40 <i>extr.</i> Huc atque illuc intuentem vagari. <i>vid.</i> Virg. <i>sae-</i>
 <i>pius in</i> HVC. <i>Pro illud:</i> Plaut. Mil. 3, 1, 69 Illuc aetatis. Idem
 Amph. 1, 1, 114 Sed quid illuc est? Id. Asin. 2, 1, 17.
-<hw>ILLECĔBRA</hw>, ae. f. [<gr>ἐπαγωγὴ, ᾀμυλία, ἴϋγξ, δέλεαρ</gr>] <i>Omne</i>
+<hw>ILLECĔBRA</hw>, ae. f. [<gr>ἐπαγωγὴ, <sic corr="αἱμυλία">ἀμυλία</sic>, ἴϋγξ, δέλεαρ</gr>] <i>Omne</i>
 <i>blanditiarum genus, quibus aliquis allicitur, vel illicitur potius, vt in</i>
 <i>rete, in foueam, etc.</i> Cic. de Senect. 40 Stupra vero et adulteria, et
 omne tale flagitium nullis aliis illecebris excitari, nisi voluptatis.

@@ -5,7 +5,7 @@ laudatus est, isque omnium pessimus deterrimusque habetur. <i>Vid.</i>
 Plin. Epist. 9, 26, 4 Gubernator cum placido mari vehitur, tunc ad-
 mirante nullo illaudatus, inglorius portum subit. <i>Hic simpliciter pro</i>
 <i>non laudato ponitur.</i>
-<hw>ILLAVDABÏLIS</hw>, e. Adi. [<gr>οὐκ αἰνετὸς</gr>] Gell. 2, 6 Illaudatus
+<hw>ILLAVDABĬLIS</hw>, e. Adi. [<gr>οὐκ αἰνετὸς</gr>] Gell. 2, 6 Illaudatus
 enim est, quasi illaudabilis, et innominabilis, qui neque mentione,
 aut memoria vlla dignus est, neque vnquam nominandus est. Stat.
 Silu. 5, 5, 33 Iuuat heu, iuuat illaudabile carmen Fundere et incomte
@@ -30,7 +30,7 @@ gligenter scribamus aduersaria? quid est, quod diligenter conficiamus
 tabulas? qua de causa? quia haec sunt menstrua, illae sunt aeternae:
 haec delentur statim, illae seruantur sancte. Cic. de Fin. 10 c. 4
 Cumque duae sint artes, quibus perfecte ratio et oratio compleatur,
-vna inueniendi, altera disserendi : hanc posteriorem <i>(disserendi)</i> et
+vna inueniendi, altera disserendi : hanc posteriorem (<i>disserendi</i>) et
 Stoici et Peripatetici; priorem autem <i>(inueniendi)</i> illi <i>(Peripatetici)</i>
 egregie tradiderunt; hi <i>(Stoici)</i> ne attigerunt quidem. <i>Hanc lectio-</i>
 <i>nem a se restitutam pulchre tuetur Victorius. vid. etiam Dauis.</i> Valer.
