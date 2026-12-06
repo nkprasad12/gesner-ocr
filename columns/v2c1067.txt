@@ -14,13 +14,13 @@ Discolor Idem Trist. 5, 3, 24. Nigri Ouid. de Arte Am. 1, 53.
 Odorati Sil. 17, 652. <i>i. a quibus odores et aromata afferuntur.</i> Sitien-
 tes Virg. Georg. 4, 293. Petere in Indos, <i>vid.</i> Ad Seras, <i>in Prae-</i>
 <i>positione</i> AD.
-<hw>INDÏCVS</hw>, a, um. Adi. [<gr>Ἰνδικὸς</gr>] <i>Qui ex India est.</i> Indicos
+<hw>INDĬCVS</hw>, a, um. Adi. [<gr>Ἰνδικὸς</gr>] <i>Qui ex India est.</i> Indicos
 elephantos, maximos <i>interpretatur</i> Seruius <i>ad</i> Georg. 1, 57 <i>apud</i> Ter. in
 Eun. 3, 1, 23 Elephantis quem Indicis praefecerat. Aqua Ouid. ex
 Pont. 1, 5, 80.
 <hw>INDICATIO</hw>, <hw type="alt">INDICATVRA</hw>, <hw type="alt">INDICATVS</hw>, <hw type="alt">INDICIVM</hw>,
 <i>vid.</i> INDICO, as.
-<hw>INDÏCO</hw>, āre. [<gr>μηνύω, γνωρίζω</gr>] <i>proprie est Ostendere, patefacere,</i>
+<hw>INDĬCO</hw>, āre. [<gr>μηνύω, γνωρίζω</gr>] <i>proprie est Ostendere, patefacere,</i>
 <i>vel consilio, vel imprudentem.</i> Ter. Andr. 1, 1, 105 Ibi tum exanima-
 tus Pamphilus bene dissimulatum amorem et celatum indicat. Ibid.
 5, 3, 7 Vide num eius Color pudoris signum vsquam indicat? Exitus

@@ -22,7 +22,7 @@ Valer. 1, 7. <i>et</i> 6, 8. <i>et</i> 8, 10.
 a Graccho Sempronio, quae antea Ilurcis nominabatur. Fest.
 <hw>GRACCITO</hw>, āre. <i>De voce anseris</i>, Auct. Philomelae v. 19 <i>sec.</i>
 <i>Schott. Obss. Hum. 2, 52. al.</i> Gratitat.
-<hw>GRACÏLIS</hw>, e. Adi. [<gr>ἰσχνὸς, σφηκώδης, λεπτὸς</gr>] <i>Tenue, ac cor-</i>
+<hw>GRACĬLIS</hw>, e. Adi. [<gr>ἰσχνὸς, σφηκώδης, λεπτὸς</gr>] <i>Tenue, ac cor-</i>
 <i>pore macilentum.</i> Ter. Eun. 2, 3, 21 Haud similis virgo est virginum
 nostrarum, quas matres student demissis humeris esse, vincto pectore,
 vt graciles sient. <i>Quo in loco</i> Probus <i>nobilis grammaticus legit,</i> Vt gra-
@@ -40,7 +40,7 @@ Trist. 4, 10, 86.
 <hw>GRACILA</hw>, antiquum pro Gracilis. Lucil. Sat. 8. <i>apud</i> Non. 8,
 48 Quod gracila est, pernix, quod pectore puro, Quod puero simi-
 lis. <i>De loco</i> Ter. Eun. 2, 3, 2 <i>dictum modo est.</i>
-<hw>GRACILÏTER</hw>. Adu. Apul. Met. 3 p. 325.
+<hw>GRACILĬTER</hw>. Adu. Apul. Met. 3 p. 325.
 <hw>GRACILĬTAS</hw>, ātis. f. [<gr>ἰσχνότης, λεπτότης</gr>] <i>Corporis habitus</i>
 <i>tenuior.</i> Cic. de Clar. Orat. 313 c. 91 Erat eo tempore in nobis sum-
 ma gracilitas et infirmitas corporis, procerum et tenue corpus, <i>etc.</i>

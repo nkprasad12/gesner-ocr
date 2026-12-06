@@ -91,7 +91,7 @@ Festus.
 et indicibile nobis.
 <hw>INDICTO AVDIENS</hw>, entis. <i>Immorigerus.</i> Vet. Inter-
 pres Iren. 4, 80.
-<hw>INDÏDEM</hw>. [<gr>Ἐντεῦθεν. αὐτόθεν. ἐκ τοῦ αὐτοῦ</gr>, Gloss. Lat. Gr.] Ad-
+<hw>INDĬDEM</hw>. [<gr>Ἐντεῦθεν. αὐτόθεν. ἐκ τοῦ αὐτοῦ</gr>, Gloss. Lat. Gr.] Ad-
 verb. <i>compositum ab</i> Inde <i>et</i> Idem: <i>Ex eadem parte, siue Ex eodem</i>
 <i>loco.</i> Cic. pro Rosc. Amer. 74 c. 27 Si per alios fecisse dicis, quaero
 seruosne an liberos? quos homines? Indidemne Ameria, an hosce

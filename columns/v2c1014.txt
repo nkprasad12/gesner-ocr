@@ -63,7 +63,7 @@ das, Imprecor.
 <hw>IMPRENSIBILIS</hw>, e. Adi. Gell. 11, 5. <i>Al.</i> incomprehensib.
 <hw>IMPRESSIO</hw>, <i>vid.</i> IMPRIMO.
 <hw>IMPRIMIS</hw>, <i>vid.</i> In primis, <i>in</i> IN.
-<hw>IMPRÏMO</hw>, essi, essum, ĕre. [<gr>ἐντυπόω</gr>] <i>Premendo immittere vel</i>
+<hw>IMPRĬMO</hw>, essi, essum, ĕre. [<gr>ἐντυπόω</gr>] <i>Premendo immittere vel</i>
 <i>efformare.</i> Cic. Tusc. 1, 61 An imprimi quasi ceram animum puta-
 mus, et memoriam esse signatarum rerum in mente vestigia? Plin.
 8, 26 Atque vbi acutissimum videt stipitem, imprimens corpus, ve-

@@ -28,10 +28,10 @@ religiose opinata et irreligiosius credita.
 de Gub. Dei 6 p. 143.
 <hw>IRRELIGIO</hw>, ōnis. f. Apul. ad Asclep. p. 91 Haec et talis sene-
 ctus veniet mundi, irreligio, inordinatio, <i>etc.</i>
-<hw>IRREMEABÏLIS</hw>, e. Adi. <i>Vnde remeare non possis.</i> Error ir-
+<hw>IRREMEABĬLIS</hw>, e. Adi. <i>Vnde remeare non possis.</i> Error ir-
 remeabilis Virg. Aen. 5, 591 <i>de Labyrintho.</i> Viae Sen. Herc. fur.
 f. 7. Vnda Virg. Aen. 6, 425 <i>de Styge. Conf.</i> Sil. 5, 40.
-<hw>IRREMEDIABÏLIS</hw>, e. Adi. [<gr>ἀνίατος</gr>] <i>Cui mederi, siue re-</i>
+<hw>IRREMEDIABĬLIS</hw>, e. Adi. [<gr>ἀνίατος</gr>] <i>Cui mederi, siue re-</i>
 <i>medium adhibere non possumus.</i> Plin. 28, 7 E quibus dixisse non pudeat,
 si in defectu Lunae Solisue congruat vis illa, irremediabilem fieri.
 Idem 25, 13. <i>Conf.</i> Sen. Epist. 114.
@@ -41,8 +41,8 @@ remissibilia Tertull. de Pudic. c. 2. <i>Add.</i> Venant. Epist. 7.
 remotus excubat Prudent. Perist. 5, 407. <i>Al.</i> irretortus. Comes
 irremota rerum Prosper.
 <hw>IRREMVNERATVS</hw>, a, um. Adi. Cassiodor. Ep. 2, 16 <i>extr.</i>
-<hw>IRREMVNERABÏLIS</hw>, e. Adi. Apul. Met. 3 p. 139. <i>et</i> 11 p. 269.
-<hw>IRREPARABÏLIS</hw>, e. Adi. [<gr>ἀνεύριστος</gr>] <i>Quod reparari non pot-</i>
+<hw>IRREMVNERABĬLIS</hw>, e. Adi. Apul. Met. 3 p. 139. <i>et</i> 11 p. 269.
+<hw>IRREPARABĬLIS</hw>, e. Adi. [<gr>ἀνεύριστος</gr>] <i>Quod reparari non pot-</i>
 <i>est.</i> Virg. Georg. 3, 284 Sed fugit interea, fugit irreparabile tempus.
 <i>Conf.</i> Aen. 10, 467.
 <hw><sic corr="IRREPARABILĬTER">IRREFARABILĬTER</sic></hw>. Adu. Sarisber. 2, 27 Irreparabiliter
@@ -77,19 +77,19 @@ pignorum irrepserit, <i>etc.</i>
 <hw>IRREPTOR</hw>, ōris. m. Agrorum irreptor Cod. Theod. l. 2 tit. 26.
 <hw>IRREPTO</hw>, āre. Frequent. Stat. Theb. 4, 386 Pampineum ne-
 mus irreptare. <i>Add.</i> Idem ib. 11, 731.
-<hw>IRREPOSCIBÏLIS</hw>, e. Adi. Apul. Apol. p. 332. <i>et</i> Sidon.
+<hw>IRREPOSCIBĬLIS</hw>, e. Adi. Apul. Apol. p. 332. <i>et</i> Sidon.
 Epist. 8, 15.
 <hw>IRREPREHENSVS</hw>, a, um. Adi. [<gr>ἀμώμητος</gr>] <i>Sine repre-</i>
 <i>hensione, sine crimine.</i> Ouid. Trist. 5, 14, 22 Nam tua dum stetimus,
 turpi sine crimine mansit, Et tandem probitas irreprehensa fuit. <i>Conf.</i>
 Idem Met. 3, 340.
-<hw>IRREPREHENSIBÏLIS</hw>, e. Adi. <i>Qui reprehendi non potest.</i>
+<hw>IRREPREHENSIBĬLIS</hw>, e. Adi. <i>Qui reprehendi non potest.</i>
 Firmic. 1, 3 Scipio post peragratam Asiam, Graeciam, Bithyniam,
 Syriamque lustratam, post Dictaturae irreprehensibiles actus, intra
 priuatos parietes domesticorum insidiis confectus est. <i>Conf.</i> Lactant.
 4, 6. Arnob. 2 p. 53. Hieron. Epist. 16. <i>et</i> Tertull. de Resurr.
 Carn. c. 23.
-<hw>IRREPREHENSIBILÏTER</hw>. Adu. Ambros. Epist. 7.
+<hw>IRREPREHENSIBILĬTER</hw>. Adu. Ambros. Epist. 7.
 <hw>IRREPROBABILIS</hw>, e. Adi. Sanum et irreprobabile Vet.
 Interpr. Iren. 4, 45.
 <hw>IRREQVIES</hw>, ētis. f. <i>Sine quiete.</i> Paull. Nolan. Orat. 16 Ir-
@@ -101,5 +101,5 @@ Idem 2, 3 Aeterno et irrequieto ambitu, <i>etc.</i> Martial. 4, 34 Dis-
 curris tota vagus vrbe, nec vlla cathedra est, Cui non mane feras ir-
 requietus, aue. <i>Add.</i> Stat. Silu. 5, 1, 187. Bella Ouid. Trist. 2, 236.
 Sors Idem Met. 2, 386.
-<hw>IRREQVIEBÏLIS</hw>, e. Adi. Sitis irrequiebilis et inexstinguibi-
+<hw>IRREQVIEBĬLIS</hw>, e. Adi. Sitis irrequiebilis et inexstinguibi-
 lis Scrib. Larg. Comp. 105. <i>Conf.</i> Marc. Empir. c. 20.

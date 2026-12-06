@@ -35,7 +35,7 @@ de Herb. c. 106. <i>Proprie linea est : hinc</i>
 tiones Vitruu. l. 3 praef. Rationes Idem 9, 1.
 <hw>GRAMMATIAS</hw>, ae. m. <i>Gemma, al. Iaspis.</i> Plin. 37, 9 <i>li-</i>
 <i>neis signatus.</i>
-<hw>GRAMMATĬCA</hw>, ae ; <i>vel</i> <hw type="alt">GRAMMATÏCE</hw>, es. f. [<gr>γραμ-</gr>
+<hw>GRAMMATĬCA</hw>, ae ; <i>vel</i> <hw type="alt">GRAMMATĬCE</hw>, es. f. [<gr>γραμ-</gr>
 <gr>ματικὴ</gr>] <i>Nomen, quod in Latinis numerari vult</i> Cic. de Fin. 3, 5 c. 2.
 <i>Latine Literatura dicitur.</i> Quinctil. 2, 1, 4 Et Grammatice (quam in
 Latinum transferentes, literaturam vocauerunt) fines suos norit. <i>Et</i>

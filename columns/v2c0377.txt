@@ -53,7 +53,7 @@ antea Ephyra dicta Plin. 4, 4. <i>Fuit et alia eiusdem nominis vrbs in</i>
 <i>Epiro: aliaque rursus in finibus Thessaliae: item aliae nonnullae,</i>
 <i>quas vide apud Stephanum.</i> Ephyre, Insula est in sinu Argolico
 Plin. 4, 12.
-<hw>EPHYREÏAS</hw>, ädis. f. [<gr>Ἐφυρηιὰς</gr>] <i>Quae est ex Ephyra.</i> Claud.
+<hw>EPHYREÏAS</hw>, ădis. f. [<gr>Ἐφυρηιὰς</gr>] <i>Quae est ex Ephyra.</i> Claud.
 de B. Get. 629 Scilicet Argolicas, Ephyreiadesque puellas Coeperat
 et pulchras iam fastidire Lacaenas.
 <hw>EPHYRAEVS</hw>, <i>vel</i> <hw type="alt">EPHYRĒVS</hw>, a, um. Adi. [<gr>Ἐφυραῖος</gr>]

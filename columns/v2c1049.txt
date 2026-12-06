@@ -13,7 +13,7 @@ coenatus. <i>Conf.</i> Scrib. Larg. Comp. 140.
 INCIPIO.
 <hw>INCOGĬTO</hw>, āre. <i>Idem quod Cogitare</i> in <i>vel contra aliquem</i> Hor.
 Epist. 2, 1, 122 Non fraudem socio pueroue incogitat vllam.
-<hw>INCOGÏTANS</hw>, antis. Adi. [<gr>ἀλόγιστος</gr>] Temerarius, <i>inquit</i>
+<hw>INCOGĬTANS</hw>, antis. Adi. [<gr>ἀλόγιστος</gr>] Temerarius, <i>inquit</i>
 Donatus. Ter. Phorm. 3, 2, 14 Adeone te incogitantem atque impu-
 dentem Phaedria, vt, <i>etc.</i> Ibid. 1, 3, 3 Quod ni fuissem incogitans,
 <i>etc.</i> Auson. Sap. Periandro 15.
@@ -32,7 +32,7 @@ moeror. Idem Trin. 2, 1, 1.
 cogitantia, excors immodestia.
 <hw>INCOGNOSCO</hw>, ĕre. Apul. Flor. 4 p. 362, 22 Propius accessit
 vt etiam incognosceret. <i>Conf. I. Pic. Mirand. Epist.</i> 4.
-<hw>INCOGNÏTVS</hw>, a, um. Adi. [<gr>ἄγνωστος</gr>] <i>Non cognitus.</i> Cic.
+<hw>INCOGNĬTVS</hw>, a, um. Adi. [<gr>ἄγνωστος</gr>] <i>Non cognitus.</i> Cic.
 pro Caecin. 29 Dum incognita re iudicare voluisset, <i>etc.</i> Idem Acad.
 1, 44 Quae esset imbecilla, et cum falso incognitoque communis.
 Vitandum, ne incognita pro cognitis habeamus Cic. Off. 1 c. 6. Ocu-
@@ -50,7 +50,7 @@ im <i>fuit Accusatiuus generis communis? certe Genitiuum</i> eius, <i>Datiuum</i
 ei, <i>pluralem</i> iis <i>vel</i> ibus <i>communes esse, nemo negat. Vid.</i> IM.
 <hw>INCOHIBILIS</hw>, e. Adi. Ammian. 24, 2 Incohibili cursu eua-
 sit. <i>Vid.</i> INCOIBILIS.
-<hw>INCOIBÏLIS</hw>, e. Adi. [<gr>ἀσύμφυτος</gr>] <i>Quod coire et coniungi non</i>
+<hw>INCOIBĬLIS</hw>, e. Adi. [<gr>ἀσύμφυτος</gr>] <i>Quod coire et coniungi non</i>
 <i>potest.</i> Gell. 5, 3 Videt enim cum illo genere oneris tam impedito,
 ac tam incoibili, facile atque expedite incedentem. <i>Sed in MS. et</i>
 <i>Gron. ed. leg.</i> incohibili.

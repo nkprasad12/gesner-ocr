@@ -81,10 +81,10 @@ Gymnasia sectari aut porticus Plin. Ep. 1, 22. Quae vix in gymna-
 siis et in otio Stoici probant Cic. in Parad. 1.
 <hw>GYMNASTES</hw>, ae. m. Gymnastae Plin. 7, 2 <i>Indi, qui vltra</i>
 <i>C. annos vita processerunt. Hard. leg.</i> Gymnetas.
-<hw>GYMNASTÏCVS</hw>, a, um. Adi. [<gr>γυμναστικὸς</gr>] Plaut. Rud. 2,
+<hw>GYMNASTĬCVS</hw>, a, um. Adi. [<gr>γυμναστικὸς</gr>] Plaut. Rud. 2,
 1, 7 Ex vrbe ad mare huc prodimus pabulatum pro exercitio Gymna-
 stico et palaestrico.
-<hw>GYMNÏCVS</hw>, a, um. <i>Aliud</i> Adi. [<gr>γυμνικὸς</gr>] <i>Idem.</i> Plin. 7,
+<hw>GYMNĬCVS</hw>, a, um. <i>Aliud</i> Adi. [<gr>γυμνικὸς</gr>] <i>Idem.</i> Plin. 7,
 56 Ludos gymnicos in Arcadia Lycaon inuenit. <i>Sic</i> Cic. Tuscul. 2,
 61 c. 26 <i>pr.</i>
 <hw>GYMNASIARCHVS</hw>, i; <i>et</i> <hw type="alt">GYMNASIARCHA</hw>, ae. m.

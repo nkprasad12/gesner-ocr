@@ -42,11 +42,11 @@ bus — cura in proximo est, haec velut innatantia videbunt, <gr>ἐπι-</gr>
 <i>cliti. Ita</i> 10, 7, 28 Innatans verborum facilitas.
 <hw>INNATVRALIS</hw>, e. Adi. Ad innaturales transire amplexus
 Sarisb. 1, 4.
-<hw>INNAVÏGO</hw>, āre. Scelerum fluctibus innauigare Scriban. in
+<hw>INNAVĬGO</hw>, āre. Scelerum fluctibus innauigare Scriban. in
 Prodigo.
 <hw>INNAVĬGANS</hw>, antis. Partic. Mela 2, 1 Sinistro latere inna-
 vigantium apposita.
-<hw>INNAVIGABÏLIS</hw>, e. Adiect. [<gr>ἄπλευστος</gr>] Fluuius innaui-
+<hw>INNAVIGABĬLIS</hw>, e. Adiect. [<gr>ἄπλευστος</gr>] Fluuius innaui-
 gabilis, <i>Vbi quis nauigare non potest.</i> Liu. 5, 13 Insignis annus
 hieme gelida ac niuosa fuit, adeo, vt viae clausae, Tiberis inna-
 vigabilis fuerit.
@@ -88,7 +88,7 @@ paces Virgil. Georg. 3, 142, Classis innat mare Sen. Thyest. s. 3.
 — Mari Tac. Ann. 1, 70.
 <hw>INNANS</hw>, antis. Part. [<gr>ἐννέων</gr>] Hor. Carm. 3, 17, 7 Et innan-
 tem Maricae Litoribus tenuisse Lirim.
-<hw>INNABÏLIS</hw>, e. Adi. <i>Vbi nari, natari, nauigari non potest.</i>
+<hw>INNABĬLIS</hw>, e. Adi. <i>Vbi nari, natari, nauigari non potest.</i>
 Ouid. Met. 1, 16 Sic erat instabilis tellus, innabilis vnda. <i>Et</i> Virg.
 Aen. 6, 438 Tristique palus innabilis vnda. <i>Sic etiam MSS. quidam.</i>
 Seruius <i>aliique</i> Inamabilis.

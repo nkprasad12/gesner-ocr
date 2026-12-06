@@ -10,7 +10,7 @@ ad eos perrexi.
 1 Petr. 2, 18.
 <hw>DYSCRASIA</hw>, ae. f. [<gr>δυσκρασία</gr>] <i>Praua corporis temperies.</i> Ma-
 crob. Sat. 7, 10.
-<hw>DYSENTERÏA</hw>, ae. f. [<gr>δυσεντερία</gr>] <i>Dici potest Intestinorum ex-</i>
+<hw>DYSENTERĬA</hw>, ae. f. [<gr>δυσεντερία</gr>] <i>Dici potest Intestinorum ex-</i>
 <i>ulceratio, vel certe difficultas.</i> Cic. Fam. 7, 27 Sane <gr>δυσεντερίαν</gr> perti-
 mueram. Ad dysenteriam bibitur cum absinthio Plin. 22, 25.
 Datur in vino austero ad dysenteriam Plin. 27, 10. In dysenteria
@@ -61,7 +61,7 @@ de R. R. 127 Ad dyspepsiam et stranguriam.
 <hw>DYSPHEMIA</hw>, ae. f. [<gr>δυσφημία</gr>] <i>Infamia, maledicentia.</i> Suet.
 in Aug. c. 92 Nihil in hoc quidem deuitans, quam disphemiam nomi-
 nis, <i>de diebus quibusdam, quos vitare mali ominis causa solebat.</i>
-<hw>DYSPHÏLVS</hw>, i. m. [<gr>δύσφιλος</gr>] <i>Amicus parum sincerus.</i> Iuuen.
+<hw>DYSPHĬLVS</hw>, i. m. [<gr>δύσφιλος</gr>] <i>Amicus parum sincerus.</i> Iuuen.
 Sat. 3, 119 Non est Romano cuiquam locus hîc, vbi regnat Protoge-
 nes aliquis, vel dysphilus. <i>Exempl. castig.</i> Diphilus.
 <hw>DYSPHORĬCVS</hw>, a, um. Adi. Firmic. 8, 12 Dysphorici, ac miseri, in-
@@ -74,7 +74,7 @@ men habet, prout se intendit. Omne in difficultate spirandi consistit.
 Sed haec dum modica est, neque ex toto strangulat, <gr>δύσπνοια</gr> appella-
 tur, Cum, <i>etc.</i> Dyspnoeas lenit oleum balsaminum Plin. 23, 4.
 Dispnoeae medetur centaurium maius Idem 26, 7.
-<hw>DYSPNOÏCVS</hw>, a, um. Adi. [<gr>δυσπνοϊκὸς</gr>] <i>Qui dyspnoea laborat.</i>
+<hw>DYSPNOĬCVS</hw>, a, um. Adi. [<gr>δυσπνοϊκὸς</gr>] <i>Qui dyspnoea laborat.</i>
 Plin. 24, 6.
 <hw>DYSPROPHERON</hw>, i. n. <i>Aspritudo sermonis.</i> Mart. Capella 5
 p. 167 <i>tantum exemplo declaratur,</i> Persuasitrices, praestigiatrices atque
@@ -82,7 +82,7 @@ inductrices tigres.
 <hw>DYSTRAPELI</hw>, orum. m. [<gr>δυστραπέλοι</gr>] <i>Qui in ira vel affectione</i>
 <i>aliqua immobiles perseuerant, nec vlla vi ab instituto queunt reuelli: Rho-</i>
 <i>dig.</i> 12, 19. <i>(19, 12)</i>
-<hw>DYSV̄RÏA</hw>, ae. f. <i>Difficultas vrinae.</i> Cic. Att. 10, 10.
+<hw>DYSV̄RĬA</hw>, ae. f. <i>Difficultas vrinae.</i> Cic. Att. 10, 10.
 <hw>DYSV̄RĬCVS</hw>, a, um. Adi. Cic. Fam. 7, 26.
 <hw>DYSVRIĂCVS</hw>, a, um. Adi. <i>Qui tali morbo laborabat.</i> Fir-
 mic. 4, 8.
