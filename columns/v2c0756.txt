@@ -66,7 +66,7 @@ fugitastis.
 lis est, et fugitans litium. <i>Conf.</i> Priscian. p. 1202.
 <hw>FVGITATIO</hw>, ōnis. f. <i>ICt. in</i> Digest. . .
 <hw>FVGITATOR</hw>, ōris. m. <i>Apud</i> Firmic. . .
-<hw>FVGĬTOR</hw>, ōris. m. [<gr>φευκτὴς·</gr>] <i>Timidus, et qui protinus fugit.</i>
+<hw>FVGĬTOR</hw>, ōris. m. [<gr>φευκτὴς</gr>] <i>Timidus, et qui protinus fugit.</i>
 Plaut. Trin. 3, 2, 97 In saginam herus se coniecit meus, credo ad
 summos bellatores acrem fugitorem fore, et capturum spolia ibi illum,
 qui meo hero aduersus venerit.

@@ -5,7 +5,7 @@ Pallio c. 4.
 cium est. <i>Vid.</i> DENTIFRICIVM, <i>sub</i> DENS.
 <hw>FRIGEO</hw>, <hw type="alt">FRIGIDVS</hw>, <i>vid.</i> FRIGVS.
 <hw>FRIGO</hw>, frixi, frixum, <i>vel</i> frigui, frictum, ĕre. [<gr>τηγανίζω</gr>]
-<i>Torrere.</i> Festus <i>deriuat a</i> Graeco <gr>φρικεῖν</gr>, (<i>leg.</i> <gr>φρύγειν</gr>) Cato de R.
+<i>Torrere.</i> Festus <i>deriuat</i> a Graeco <gr>φρικεῖν</gr>, (<i>leg.</i> <gr>φρύγειν</gr>) Cato de R.
 R. c. 106 Sesquilibram salis frigito. Apic. 4, 2 Coques: refrige-
 rabis, et friges: p. p. impones in thermospodio. <i>Vid.</i> FRICTILIS.
 Idem 7, 4 Ofellae recte friguntur, vt paene assae reddantur — fri-

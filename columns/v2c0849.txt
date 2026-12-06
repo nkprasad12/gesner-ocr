@@ -28,7 +28,7 @@ Samium ore tenus imprudens inanem, tanquam inesset, oleum affert,
 fronte me iuuencus, Verum Rhinocerota me putabis. <i>Dicit Poëta</i>
 <i>hunc guttum esse ex cornu iuuenci, sed tanta arte laboratum, vt Rhino-</i>
 <i>cerotis videatur. Hinc et</i> Rhinoceros <i>vocatur a</i> Iuuen. Sat. 7, 130.
-<hw>GVTTV̆LVS</hw>, i. m. Dimin. [<gr><sic corr="προχοΐδιον">προχυΐδιον</sic></gr>] Plaut. Fragm. Vt
+<hw>GVTTV̆LVS</hw>, i. m. Dimin. [<gr>προχοΐδιον</gr>] Plaut. Fragm. Vt
 guttulam hauriret ex guttulo.
 <hw>GYĂRVS</hw>, i. f. <i>vel</i> <hw type="alt">GYĂRA</hw>, ae; <i>vel</i> <hw type="alt">GYĂRAE</hw>, arum. <i>Pl.</i>
 [<gr>Γύαρος</gr>] <i>Vna e Cycladibus insulis, in quam Romani noxios in exilium</i>

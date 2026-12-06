@@ -90,7 +90,7 @@ Tottonariis, <i>qui parum distant a</i> cottonariis, Vegetio Mulom. 1, 56,
 37. <i>et</i> 4, 6, 7 <i>restituuntur a Salmasio ad</i> Capitolin. Maxim. 3 p. 13
 <i>Hack. Sunt autem iidem, qui</i> Trepidarii <i>vel</i> Tripediarii, <i>minuto et</i>
 <i>celeri gressu, quasi</i> guttatim <i>procedentes. Confert</i> <gr>σακκάζειν</gr> <i>et</i> <gr>ὑποσακ-</gr>
-<gr>κίζειν</gr> <i>Græcorum, in quibus similis est a sacco colatorio, ac destillante</i>
+<gr>κίζειν</gr> <i>Graecorum, in quibus similis est a sacco colatorio, ac destillante</i>
 <i>inde humore, metaphora. Laudat Glossas, vbi</i> Gutturnium <i>est</i> <gr>βαθμὸς,</gr>
 <gr>προκοπή</gr>. <i>Etiam</i> Colatorii <i>a</i> colandis <i>liquidis dicti illi videntur, qui</i>
 <i>tardiores ac molliores adhuc, et Asturconum modo ambulant. Denique</i>

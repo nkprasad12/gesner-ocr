@@ -43,7 +43,7 @@ que orare coeperunt, vt, <i>etc.</i> Hîc, <i>pro In hac re et negotio.</i> Plau
 Bacch. 1, 2, 3 Lycurgus, vt mihi quidem videtur, posset hîc ad ne-
 quitiam adducier. Hic iacet, Hic situs est : <i>inter sollemnia verba</i>
 <i>in sepulcrorum</i> inscriptionibus <i>recenset S. Pitisc. V. Lex. Ant. Rom. in</i>
-<i>voce</i> <sic corr="Hic">Nic</sic>.
+<i>voce</i> Nic.
 <hw>HINC</hw>. [<gr>ἔνθεν, ἐνθένδε, ἐντεῦθεν</gr>] Adu. <i>de loco.</i> Plaut. Amph. 2,
 2, 9 Atque is repente abiit a me hinc ante lucem. Ter. Adel. 4, 4,
 9 Nam vt hinc forte ea ad obstetricem erat missa, vbi eam vidi, illico

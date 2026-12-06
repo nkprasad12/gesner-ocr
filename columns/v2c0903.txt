@@ -82,7 +82,7 @@ Plin. 16, . .
 <hw>HIPPOPHEON</hw>, i. n. <i>Herba. al. Epithymum.</i> Plin. 26, 8.
 <hw>HIPPOPHOBAS</hw>, ādis. f. <i>Herba magica, quam equae praecipue</i>
 <i>cauent et auersantur.</i> Plin. 24, 17. <i>al.</i> Hippophouas.
-<hw>HIPPOPŎDES</hw>, um. m. <i>Pl.</i> Populi in Oceano Scythico, qui <i>(teste</i>
+<hw>HIPPOPŎDES</hw>, um. m. <i>Pl.</i> Populi in Oceano Scythico, qui (<i>teste</i>
 Solino . . . ) humanam vsque ad vestigium formam tenent, sed
 in equinos pedes desinunt Plin. 4, 13.
 <hw>HIPPOPOTĂMVS</hw>, i. m. [<gr>ἱπποπόταμος</gr>] Plin. 8, 25 Maior al-

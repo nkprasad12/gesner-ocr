@@ -56,7 +56,7 @@ merodromos vocant Graeci, ingens die vno cursu emetientes spatium)
 contemplatus regium agmen e specula quadam, praegressus nocte me-
 dia Athenas peruenisset. <i>Add.</i> Nep. 1, 4, 3.
 <hw>HEMĔROTON</hw>, i. n. <i>Centauria maior.</i> Apul. de Herb. c. 34.
-<hw>HEMI</hw> <i>in compositis Graecis dimidiam partem notat.</i> <gr>ἡμι</gr> <i>ex</i> <gr><sic corr="ἥμισυ">ἥμισι</sic></gr>
+<hw>HEMI</hw> <i>in compositis Graecis dimidiam partem notat.</i> <gr>ἡμι</gr> <i>ex</i> <gr>ἥμισι</gr>
 <i>Lat.</i> SEMIS <i>v. v.</i>
 <hw>HEMICILLVS</hw>, i. m. <i>Dimidius asinus.</i> Cic. Att. 13, 51 <i>sec. Gronou.</i>
 <hw>HEMICRANIVM</hw>, i. n. <i>Dimidia capitis pars.</i> Apul. de Herb.
