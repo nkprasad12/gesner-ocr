@@ -78,7 +78,7 @@ s. 8. Lycaon lupus est ceruice iubatus Solin. c. 43 (Salm. 30).
 <hw>IVBA</hw>, ae. m. [<gr>Ἰόβας</gr>] <i>Rex Mauritaniae, Pompeii partes secutus,</i>
 <i>quem Caesar vicit, eiusque filium in triumpho duxit. De quo Plutar-</i>
 <i>chus in Caesare.</i>
-<hw>IVBAR</hw>, äris. n. [<gr>σέλας, σελέας</gr>] <i>Proprie stella, quae ante solis</i>
+<hw>IVBAR</hw>, ăris. n. [<gr>σέλας, σελέας</gr>] <i>Proprie stella, quae ante solis</i>
 <i>ortum, Lucifer: post solis occasum, Vesper appellatur;</i> <gr>φωσφόρος</gr> <i>a</i>
 <i>Graecis dicta.</i> Iubar <i>autem appellatur, quod</i> iubata <i>appareat: vel</i>
 quod (<i>vt ait</i> Festus) splendor eius diffundat in modum iubae leonis,

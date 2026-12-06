@@ -66,7 +66,7 @@ menta, <i>i. Anodyna.</i>
 <i>ad significandas naturales propensiones, habilitates, facultates, eas prae-</i>
 <i>sertim, quae ad virtutem aut vitium referuntur.</i> Festus, Indoles, In-
 crementum; <i>pulchre</i> industria; <i>nescio quam bene: nisi quod</i> industria
-<i>signum est bonae indolis.</i> Vet. Gloss. Indoles, <gr>καλὴ, ἐλπὶς ἐν <sic corr="νεωτέρῳ">νευτέρῳ</sic></gr>.
+<i>signum est bonae indolis.</i> Vet. Gloss. Indoles, <gr>καλὴ, ἐλπὶς ἐν νευτέρῳ</gr>.
 Virg. Aen. 10, 826 Quid tibi nunc, miserande puer, pro laudibus
 istis, Quid pius Aeneas tanta dabit indole dignum? Seruius: Indo-
 les est proprie imago quaedam virtutis futurae. Cic. ad Brut. 3 <i>pr.</i>

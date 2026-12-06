@@ -38,7 +38,7 @@ tum a Graecis dictum, propter aquarum irrigua.
 <hw>IRRĪTO</hw>, āre. [<gr>ἐρεθίζω, παροξύνω, παραπικραίνω, παροργίζω</gr>] <i>Fre-</i>
 <i>quentat. ab</i> Irrio, <i>vel</i> Hirrio, <i>de quo supra.</i> Donat. <i>ad</i> Adelph. 2, 4, 18
 Ne si magis irritatus siet, vt clamet scilicet: et proprie de lenone, quem
-irritari dicit, vt canem. Nam <i><sic corr="irritari">ir itari</sic></i> proprie canes dicuntur. Lu-
+irritari dicit, vt canem. Nam <i>irritari</i> proprie canes dicuntur. Lu-
 cilius de litera R. Irritata canes quod, homo quam, planius dictat.
 Non. 1, 132 Irritare dictum est proprie prouocare; tractum a canibus,
 qui cum prouocantur irriunt (hirriunt <i>al.</i>) <i>Laudat deinde l. c.</i> Lu-

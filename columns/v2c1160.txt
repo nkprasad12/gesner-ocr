@@ -54,7 +54,7 @@ Insulam <i>vnamquamque, vt ex delicatis illis, Rhodum, Lesbon, Cyprum,</i>
 etc. <i>sed talem, in qua locus ipse sit pro supplicio. Huc pertinet in pri-</i>
 <i>mis</i> Plin. Paneg. 35, 3 <i>vbi de poenis delatorum</i>, Quantum diuersitas tem-
 porum posset, tum maxime cognitum est, cum iisdem, quibus antea
-cautibus <sic corr="innocentissimus">innoeentissimus</sic> quisque, tunc nocentissimus affigeretur;
+cautibus innocentissimus quisque, tunc nocentissimus affigeretur;
 cumque insulas omnes, quas modo Senatorum, iam delatorum turba
 compleret. <i>Eam poenam statim maiorem dicit illa, cum</i> antea frontem
 conuulnerandam praeberent punctis <i>etc. Talis est</i> Gyara <i>v. v. Sic</i> In

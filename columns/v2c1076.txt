@@ -33,7 +33,7 @@ res, verborum candore locupletasti et ornasti.
 <hw>INDV</hw> <i>et</i> <hw type="alt">ENDO</hw>, <i>Praepositiones antiquae, quae valent</i> In: <i>v. v.</i>
 <hw>INDVBĬTO</hw>, āui, āre. [<gr>ἐνδοιάζω</gr>] Stat. Silu. 3, 5, 110 Sed in-
 gratus plura adnecto, tuisque Moribus indubito.
-<hw>INDVBITĀTVS</hw>, a, um. Adi. [<gr><sic corr="ἀνενδοίαστος">ἀνεκδοίαστος</sic>, <sic corr="ἀναμφισβήτητος">ἀναμφισβίτητος</sic></gr>]
+<hw>INDVBITĀTVS</hw>, a, um. Adi. [<gr>ἀνενδοίαστος, <sic corr="ἀναμφισβήτητος">ἀναμφισβίτητος</sic></gr>]
 <i>Certus: et de quo dubitari non potest.</i> Quinctil. 9, 4 In iis vero, quae
 indubitata sunt, breuior. Cubilia Stat. Achil. 2, 73. Indubitata Spes
 Plin. 31, 3. <i>Compar.</i> Vlpian. l. vnic. D. Ne quid in flum. publ. <i>etc.</i>

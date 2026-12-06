@@ -3,7 +3,7 @@ c. 43 Te purgare eodem teste, quo insimulatore voluisses.
 <hw>INSINCĒRVS</hw>, a, um. Adi. Cruor insincerus Virg. Georg. 4,
 285. Acies, <i>scil. Oculorum</i> Prudent. Hamart. 4. Protagoras in-
 sincerus philosophus Gell. 5, 3. <i>i. Captiosus, fallax.</i>
-<hw>INSINVO</hw>, āre. [<gr>ἐγκολπίζομαι, εἰσδύομαι, <sic corr="παρεισάγω">παρησάγω</sic></gr>] <i>In sinum</i>
+<hw>INSINVO</hw>, āre. [<gr>ἐγκολπίζομαι, εἰσδύομαι, παρεισάγω</gr>] <i>In sinum</i>
 <i>immittere.</i> Propert. 3, 7, 28 Quum tibi — omni Tempore tam fa-
 ciles insinuentur opes <i>i. velut in sinum tuum confluant.</i> Sisenna
 Histor. 4 <i>apud</i> Non. 1, 287 Agmen perturbatum pedites insinuant, ac

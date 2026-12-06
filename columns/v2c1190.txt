@@ -5,7 +5,7 @@ Nazar. Paneg. Constantini c. 15.
 <gr>βάλλω</gr>] Cic. de Amicit. 3 Quasi enim ipsos induxi loquentes, ne <i>in-</i>
 <i>quam</i> et <i>inquit</i> saepius interponeretur. Idem Verr. 1, 30 c. 11 In-
 terposuistis Accusatorem, qui quum ego mihi C et X dies solos in Si-
-ciliam postulassem, C <sic corr="et">ef</sic> VIII sibi in Achaiam postularet. Cic.
+ciliam postulassem, C et VIII sibi in Achaiam postularet. Cic.
 Philipp. 2, 9 c. 5 Quid enim me interponerem Audaciae tuae, quam
 neque auctoritas huius ordinis, neque existimatio Pop. Rom. neque
 leges vllae possent coërcere? Me <i>illud omittunt aliqui. Significat au-</i>

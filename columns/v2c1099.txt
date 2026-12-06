@@ -77,7 +77,7 @@ scenti, <i>etc.</i> Infinite secari atque diuidi possunt Id. Acad. 1, 27.
 <hw>INFINITO</hw>, [<gr>ἀπειρίτως</gr>] <i>Ablatiuus vice Aduerbii.</i> Plin. 25, 8
 Procedente persuasione illa, quidquid in Creta nascitur, infinito prae-
 stare caeteris eiusdem generis alibi genitis.
-<hw>INFINĪTAS</hw>, ātis. f. [<gr>τὸ ἄπειρον</gr>] <i>Vniuersitas, generalitas,</i>
+<hw>INFINĬTAS</hw>, ātis. f. [<gr>τὸ ἄπειρον</gr>] <i>Vniuersitas, generalitas,</i>
 <i>vel perpetuitas.</i> Cic. Acad. 4, 118 Is enim infinitatem naturae dixit
 esse, e qua omnia gignerentur. <i>de Anaximandro. Laudat</i> Non. 2,
 413. Locorum infinitas Cic. de Natur. Deor. 1, 73 c. 26. Mun-
@@ -89,7 +89,7 @@ quam <gr>ἀπειρίαν</gr> vocant, tota ab illo est, <i>i. infinitas, siue 
 <i>Verbi: Vox peculiaris.</i> Diomedes 1 p. 331 <i>extr.</i> Infinitiuus, qui et
 <i>perpetuus</i> Numeris et Personis. Ideo dictus infinitiuus, quod parum
 definitas habet Personas et Numeros. — Vnde <i>impersonatiuum</i> hunc
-quoque nonnulli et <i><sic corr="insignificatiuum">insignificattuum</sic></i> dixerunt, quoniam parum tali ser-
+quoque nonnulli et <i>insignificatiuum</i> dixerunt, quoniam parum tali ser-
 mone definita est persona. <i>Perpetuus</i> etiam non immerito appellatur,
 si quidem perpetuum est, quod finem non habet. Priscian. 8 p. 822
 <i>med.</i> Infinitiuus est, qui et Personis et Numeris deficit, vnde et no-

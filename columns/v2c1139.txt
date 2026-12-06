@@ -38,7 +38,7 @@ Epiph. 126.
 insequenter particula illa posita.
 <hw>INSECTOR</hw>, āri. Frequent. [<gr>καταδιώκω</gr>] <i>Persequi.</i> Cic. pro
 Font. 1 Insector vltro, atque insto accusatori iudices: insector inquam,
-<sic corr="ac">ae</sic> flagito testes. Existimat, non te insectatum esse amicos paternos
+ac flagito testes. Existimat, non te insectatum esse amicos paternos
 Anton. ad Cic. sub Att. 14, 13. Plaut. Capt. 3, 4, 18 Nam istic hastis
 insectatus est domi matrem et patrem. Idem Rud. 3, 6, 5 lapidibus.
 Cic. de Fin. 2, 80 c. 25 Sit ista in Graecorum leuitate peruersitas, qui

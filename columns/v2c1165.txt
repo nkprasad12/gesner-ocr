@@ -54,7 +54,7 @@ Nep. 25, 15, 1.
 <hw>INTELLIGENS</hw>, <i>vid. paullo post.</i>
 <hw>INTELLECTV̄RVS</hw>, a, um. Partic. [<gr>νοήσων</gr>] Aures intelle-
 cturae Ouid. Trist. 3, 14, 40.
-<hw>INTELLECTVS</hw>, a, um. <i>Aliud</i> Partic. [<gr><sic corr="νενοημένος">νενοεμένος</sic></gr>] <i>Perce-</i>
+<hw>INTELLECTVS</hw>, a, um. <i>Aliud</i> Partic. [<gr><sic corr="νενοημένος">νενοεμένος</sic></gr>] Perce-
 <i>ptus, cognitus, compertus: frequentissimum est. Vid.</i> Curt. 10, 9, 20.
 <i>et</i> Tac. Ann. 1, 49, 2 <i>etc.</i>
 <hw>INTELLECTVS</hw>, ûs. m. [<gr>νοῦς, νόημα, σύνεσις</gr>] <i>Cognitio et no-</i>

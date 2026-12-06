@@ -77,7 +77,7 @@ Hor. Epist. 1, 7, 41.
 Atridae. <hw type="alt">ITHACENSIS</hw> Vlyssis remigium <i>i. socii</i> Horat.
 Epist. 1, 6, 63.
 <hw>ITHACESIVS</hw>, a, um. <i>Aliud</i> Adi. [<gr>Ἰθακήσιος</gr>] Sedes Itha-
-<sic corr="cesia">eesia</sic> Sil. 8, 540.
+cesia Sil. 8, 540.
 <hw>ITHŌME</hw>, es. f. <i>Oppidum in Peloponneso, itemque in Thessalia; vn-</i>
 <i>de</i> Ithomeus Iupiter. Stat. Theb. 4, 179 Planaque Messena, monta-
 naque nutrit Ithome. <i>Al.</i> Ithone.
