@@ -3,7 +3,7 @@
 <i>de Ritu Puerper. Rhod. ad</i> Scribon. Larg. Compos. 122 p. 193.
 <hw>MEDICŌSVS</hw>, a, um. Adi. Medicosae fermentationes Cael. Au-
 rel. Tard. 2, 1.
-<hw>MEDICĪNA</hw>, ae. f. [<gr>ἰατρικὴ, ἰατρία, φάρμακον, φαρμακεία, ἄκεσις</gr>
+<hw>MEDICĪNA</hw>, ae. f. [<gr>ἰατρικὴ, ἰατρία, φάρμακον, φαρμακεία, ἄκεσις</gr>]
 <i>Et artem medendi significat, et rationem, et rem salubrem.</i> Cels.
 Praef. <i>pr.</i> Vt alimenta sanis corporibus agricultura, sic sanitatem aegris
 medicina promittit. — Multiplex ista medicina, neque olim neque

@@ -98,7 +98,7 @@ mula oricilla.
 <hw>MEDVLLARIS</hw>, e. Adi. Apul. Miles. 7 p. 193 Dolor medullaris mihi
 insidet.
 <hw>MEDVLLATVS</hw>, a, um. Partic. <i>apud</i> Apul. Doctr. Plat. 2 p. 21
-<i>vbi al.</i> <sic corr="medicati">inedicati</sic>; <i>et</i> Vulg. Interp. Psalm. 65, 15.
+<i>vbi al.</i> medicati; <i>et</i> Vulg. Interp. Psalm. 65, 15.
 <hw>MEDVLLŌSVS</hw>, a, um. Adi. Cels. 8, 1 Humeri medullosi.
 <hw>MEDVLLI</hw>, ōrum. <i>Populi Alpini. Vid. Harduin. ad</i> Plin. 3, 20.
 <i>et</i> Vitruu. 8, 3.

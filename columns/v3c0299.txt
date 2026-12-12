@@ -33,7 +33,7 @@ Miserabile, pro Miserabiliter, nomen pro aduerbio. Virg. Aen. 12,
 338 — miserabile caesis Hostibus insultans. Seruius.
 <hw>MISERAMEN</hw>, inis. n. Parui miseramina panis Iuuenc. 4, 289.
 <i>Sed dubia est lectio.</i>
-<hw>MISERABILĬTER</hw>. Adu. [<gr>ἐλεηνῶς</gr>] Cic. Tusc. 1, 96 Etsi
+<hw>MISERABILĬTER</hw>. Adu. [<gr>ἐλεεινῶς</gr>] Cic. Tusc. 1, 96 Etsi
 enim flemus quum legimus, tamen non miserabiliter vir clarus emori-
 tur. Idem Att. 10, 10 Marci Caelii quidem epistolam scriptam mise-
 rabiliter, quum hoc idem obsecraret, vt expectarem, <i>etc.</i> Liu. 3, 52
@@ -44,7 +44,7 @@ Orbitatem suam Deflere Liu. 45, 42 <i>pr.</i> Exigere vitam Val. Max. 4,
 tusque miserabiliter. <i>De Caio Caesare.</i> Loqui Cels. 3, 18. <i>Compar.</i>
 Senec. Excerpt. Controu. praef. 4 Tanto maior impetu dixit, tanto
 miserabilius.
-<hw>MISEREVIVIVM</hw>, i. n. <i>Itali <sic corr="vocant">votant</sic> herbam Proserpinacam.</i>
+<hw>MISEREVIVIVM</hw>, i. n. <i>Itali vocant herbam Proserpinacam.</i>
 Apul. de Herb. c. 18.
 <hw>MISOGYNOS</hw>, i. m. <i>Osor mulierum.</i> Cic. Tusc. 4, 25 c. 11
 <i>inter affectus e metu nascentes</i>, vt odium mulierum, quale in <gr>μισογυνείᾳ</gr>
@@ -56,7 +56,7 @@ est. <i>Variant libri, et videtur maxime probabilis lectio</i>, quale in <gr>μ�
 <i>mine, q. d. Inuisus, et quem odere vulgo. Hac dictione vsus est et</i>
 Martialis 14, 214 Non erit in turba quisquam <gr>μισούμενος</gr> ista: <i>h. e. Tam</i>
 <i>formosi et amabiles sunt pueri isti comoedi, tamque vix ex animo eorum</i>
-<i>desiderium <sic corr="deponi">depani</sic> potest, quod vehementer penitusque medullis inhaereat,</i>
+<i>desiderium deponi potest, quod vehementer penitusque medullis inhaereat,</i>
 <i>vt si</i> <gr>μισούμενος</gr>, <i>id est persona eius qui inuisus sit, agenda sit, vt vsuue-</i>
 <i>nire solet in comoediis, non sit in turba quisquam, qui eam agere possit.</i>
 <i>Haec Turnebus.</i>

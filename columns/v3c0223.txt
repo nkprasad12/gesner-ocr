@@ -1,7 +1,7 @@
 <hw>MASSȲLIVS</hw>. <i>Aliud</i> Adi. [<gr>Μασσύλιος</gr>] <i>Idem.</i> Lucan. 4, 682
 Et gens quae nudo residens Massylia dorso Ora leui flectit frenorum
 nescia virga.
-<hw>MASSYLAEVS</hw>, a, um. <i>Aliud</i> Adi. [<gr>Μασσύληος</gr>] Martial. 9,
+<hw>MASSYLAEVS</hw>, a, um. <i>Aliud</i> Adi. [<gr>Μασσύλειος</gr>] Martial. 9,
 23 Et Massylaeum virga gubernat equum.
 <hw>MASTĬCHE</hw>, es. f. [<gr>μαστίχη</gr>] <i>Lacrima est, quam lentiscus arbor</i>
 <i>gummi modo sudat.</i> Plin. 12, 17 Sed mastiche quoque gemina est;
@@ -18,7 +18,7 @@ mastichatum Lamprid. in Heliogab. c. 19.
 Mart. t. 9. Masticina vestis Isidor. 19, 22. Masticinum Isid. 19,
 27. <i>i. quod colore mastichen refert. Nempe vitio librariorum omissa</i>
 <i>adspiratio.</i>
-<hw><sic corr="MASTICHELAEON">MASTICHELAEQN</sic></hw>, i. n. <i>Oleum ex mastiche.</i> Constantin.
+<hw>MASTICHELAEON</hw>, i. n. <i>Oleum ex mastiche.</i> Constantin.
 Afer. 7, 6.
 <hw>MASTĬCO</hw>, āre. <i>Mando.</i> Macer de viribus Herb. Carm. 3. <i>Add.</i>
 Id. Carm. 71. <i>Hinc</i>

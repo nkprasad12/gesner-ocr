@@ -20,7 +20,7 @@ de Diaet. c. 15.
 <hw>MALDĂCON</hw>. Gummi genus ex bdellio arbore Plin. 12, 9.
 <hw>MALE</hw>. Adu. <i>vid.</i> MALVS, Adi.
 <hw>MALEA</hw>, <i>penultima interdum breui, interdum producta,</i> [<gr>Μαλέα</gr> et
-<gr><sic corr="Μάλεια">Μιέληα</sic></gr>] <i>Promontorium est Laconicae prouinciae, quod, teste</i> Seruio, per
+<gr>Μάλεια</gr>] <i>Promontorium est Laconicae prouinciae, quod, teste</i> Seruio, per
 quinquaginta milliaria in mare protenditur, vbi vnda adeo saeua est,
 vt persequi nauigantes appareat. Virg. Aen. 5, 193 Ionioque mari,
 Maleaeque sequacibus vndis. <i>i. Persecutricibus.</i> Lucan. 6, 58 Et

@@ -80,7 +80,7 @@ miraculis.
 <hw>LYMPHANS</hw>, antis. Partic. Stat. Theb. 10, 154. (<i>al.</i> 160) Ecce
 recens, superis animum lymphantibus, horror Thiodamanta subit.
 <i>Id.</i> Theb. 7, 662 It lymphante deo.
-<hw>LYMPHOR</hw>, āri. Dep. [<gr><sic corr="μαίνομαι">μαίνομου</sic></gr>] <i>Insanire, desipere.</i> Plin. 34, 17
+<hw>LYMPHOR</hw>, āri. Dep. [<gr>μαίνομαι</gr>] <i>Insanire, desipere.</i> Plin. 34, 17
 Hac herba epota, lymphari homines obseruantibus miraculis. Curtius
 4, 12, 14 Quippe lymphati trepidare coeperunt, omnia pectora occulto
 metu percurrente. <i>Add.</i> Id. 4, 13, 13. <i>et</i> 9, 7, 8.

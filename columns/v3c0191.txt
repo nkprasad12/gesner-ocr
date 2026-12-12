@@ -31,7 +31,7 @@ antiquis, qui nunc Maledici.
 Plaut. Trin. 1, 2, 62 Maledictitatur vulgo tibi in sermonibus.
 <hw>MALEFĂBER</hw>, bra, brum. Adi. Prudent. Hamartig. 714 Suade-
 lis se malefabris Illectam suasisse viro. <i>de Eua.</i>
-<hw>MALEFĂCIO</hw>. [<gr><sic corr="κακύνω">κακίνω</sic>, κακουργέω</gr>] <i>Vid.</i> Male facio, <i>in</i> MALE,
+<hw>MALEFĂCIO</hw>. [<gr>κακίνω, κακουργέω</gr>] <i>Vid.</i> Male facio, <i>in</i> MALE,
 <i>paullo ante. Plerumque enim separatim scribunt.</i> Ter. Adelph. 2, 1, 10
 Neque tu verbis vnquam solues, quod mihi re malefeceris. Cic.
 Fam. 11, 21 Dii isti Seguleio malefaciant. Plaut. Men. 5, 2, 108 Me-

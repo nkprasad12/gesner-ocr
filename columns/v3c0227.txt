@@ -94,7 +94,7 @@ crob. Saturn. 2, 15. <i>Et</i> Apic. 4, 3.
 <hw>MATRŎNA</hw>. [<gr>Μάτρονα</gr>] <i>Fluuius Galliae, ortus in finibus Lingo-</i>
 <i>num, et Celtas a Belgis separans.</i> Ausonius in Mosella 462 Matrona
 non Gallos Belgasque intersita fines.
-<hw>MATTA</hw>, ae. f. [<gr>ψίαθος, φορμιδς</gr>] <i>Storia vel teges, in quibus</i>
+<hw>MATTA</hw>, ae. f. [<gr>ψίαθος, φορμὸς</gr>] <i>Storia vel teges, in quibus</i>
 <i>stuppa, vel foenum, vel lanae rudiores, aut aliud aliquid simile infer-</i>
 <i>tum est; fiuntque interdum e canabe, aut scirpo.</i> Ouid. Fast. 6, 679
 At dominus, discedite, ait; plaustroque morantes Sustulit, in plau-

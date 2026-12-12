@@ -69,7 +69,7 @@ malis perfugium erat calamitatis. <i>Et</i> Cels. 7, 26 In vesica vero non
 tuto vel hi conquiruntur vel attrahuntur, quoniam vbi illam conuul-
 nerarunt, ex distentione neruorum mortem maturant. Pallad. in No-
 vembri, c. 22 Electas Oliuas muria maturabis. <i>Quidam legunt</i> Mace-
-rabis, <i>sed inepte. Sic enim loquitur</i> Columel. 12, 47 Quin muria dura
+rabis, <i>sed inepte. Sic enim loquitur</i> Columel. 12, 47 <sic corr="Quum">Qum</sic> muria dura
 Pausea alba maturuerit, omne ius defundatur. Oua Plin. 9, 57.
 Idem 16, 25 Floret prima omnium amygdala mense Ianuario, Martio
 vero Pomum maturat. Annus in apricis maturat collibus Vuas Ti-

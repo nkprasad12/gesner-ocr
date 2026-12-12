@@ -73,7 +73,7 @@ Met. 9; 634 Tum vero moestam tota Miletida mente defecisse ferunt.
 Martial. 8, 28 Nec Miletus erat vellere digna tuo. De Mileto <i>et</i> Mi-
 lesiis <i>etiam</i> Cicero <i>meminit</i>, Verr. 1, 87.
 <hw>MILESIVS</hw>, a, um. Adi. Milesii, [<gr>Μιλήσιοι</gr>] <i>Populi dicti sunt,</i>
-<i>qui quum prius potentes essent, et opulenti, deliciis dediti, et <sic corr="opes">pes</sic> et</i>
+<i>qui quum prius potentes essent, et opulenti, deliciis dediti, et opes et</i>
 <i>potentiam amiserunt. Vnde prouerbium,</i> <gr>πάλαι ποτ᾽ ἦσαν ἄλκιμοι Μιλήσιοι.</gr>
 Olim fuere strenui Milesii. <i>Vide Athen. 12, 7 p. 523. Adde Spanh. ad</i>
 <i>Aristoph. Plut. 1003.</i> Cic. pro Cluent. 32 Memoria teneo Milesiam
@@ -100,6 +100,6 @@ complexae fimbriato capillo curuantur <i>etc.</i> Ex milio panis Colum. 2,
 <i>et cultura</i> Colum. 2, 9, 17. <i>Conf.</i> Cels. 2, 18. Colum. 2, 7 <i>et</i> 9.
 Pallad. 1, 30. <i>et</i> Mart. tit. 3. Virg. Georg. 1, 215 Tunc te quoque
 medica putres Accipiunt sulci; et milio venit annua cura. Fiscella
-milii Ouid Fast. 4, 743. Liba de milio Id. Ibid. 4, 742. Milium
+milii Ouid Fast. 4, 743. Liba de milio Id. Ibid. 4, 743. Milium
 (<i>inquit</i> Festus) quidam putant cepisse nomen a maxima numerorum
 summa, quae est mile.

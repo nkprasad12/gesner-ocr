@@ -1,4 +1,4 @@
-<hw>MACERIA</hw>, ae. <i>vel</i> <hw type="alt">MACERIES</hw>, ēi. f. [<gr><sic corr="τειχίον">τηχίον</sic></gr>] <i>In muri for-</i>
+<hw>MACERIA</hw>, ae. <i>vel</i> <hw type="alt">MACERIES</hw>, ēi. f. [<gr>τειχίον</gr>] <i>In muri for-</i>
 <i>mam ordinata congeries lapidum sine calce aut alio genere ferruminis,</i>
 Seru. <i>ad</i> Georg. 2, 417 Antes alii intelligunt macerias, quibus vineta
 clauduntur: quia maceriae sunt de assis, <i>i.</i> siccis lapidibus (<i>vid.</i>

@@ -11,7 +11,7 @@ ciendum. D. de Poenis, Domestica furta vocantur, quae serui domi-
 nis, vel liberti patronis, vel mercenarii, apud quos degunt, surripiunt.
 Cic. Off. 1, 41 Est autem infima conditio et fortuna seruorum: qui-
 bus non male praecipiunt, qui ita iubent vti, vt mercenariis, operam
-exigendam, iusta praebenda. <i>Et</i> Off. 1, 150 c. 42 Illiberales et <sic corr="sor-">for-</sic>
+exigendam, iusta praebenda. <i>Et</i> Off. 1, 150 c. 42 Illiberales et sor-
 didi quaestus mercenariorum, omniumque quorum operae, non quo-
 rum artes emuntur. Mercenarius <i>et</i> Gratuitus, <i>contraria.</i> Cic. pro
 Font. c. 10 Cupidos moderatis, mercenarios gratuitis, impios reli-
