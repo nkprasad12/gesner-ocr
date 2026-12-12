@@ -22,7 +22,7 @@ talpam, et purpuratam simiam, literionem Graecum.
 Plin. 27, 11.
 <hw>LITHOSTRŌTOS</hw>, i. m. <i>et</i> <hw type="alt">LITHOSTRŌTVM</hw>, i. n.
 [<gr>λιθόστρωτος</gr>] <i>dictio composita ex</i> <gr>λίθος</gr> <i>lapis, et</i> <gr>στρωτὸς</gr> <i>stratus, est Locus</i>
-<i>lapidibus stratus. Latinis</i> tesselatum, <i>nunc</i> musiuum opus. Lithostro-
+<i>lapidibus stratus. Latinis</i> tessellatum, <i>nunc</i> musiuum opus. Lithostro-
 ta <i>ex paruulis crustis constabant, quibus solum pauimenti incrustabatur.</i>
 Varr. de R. R. 3, 1 Quum enim villam haberes opere tectorio et inte-
 stino, ac pauimentis nobilibus lithostrotis spectandam: parum putasses

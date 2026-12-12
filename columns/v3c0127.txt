@@ -1,4 +1,4 @@
-<i>est.</i> Ouid. Met. 10, 96 <sic corr="Amnicolaeque">Amincolaeque</sic> simul salices, et aquatica Lotos.
+<i>est.</i> Ouid. Met. 10, 96 Amincolaeque simul salices, et aquatica Lotos.
 <i>Ab hac</i>
 <hw>LOTOS</hw> <i>vel</i> <hw type="alt">LOTVS</hw>, i. f. [<gr>λωτὸς</gr>] Arbor, frutex, <i>et</i> herba
 Plin. 14, 16 s. 19, 2. <i>Nempe primo est Arboris nomen, de qua</i> Plin. 13,

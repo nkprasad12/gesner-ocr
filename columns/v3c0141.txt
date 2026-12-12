@@ -99,4 +99,4 @@ culatio <i>dicitur, aut</i> corniculans luna. <i>ea figura a Graecis</i> Menoide
 <i>minatur, aut</i> Monoides, <i>vt legitur (sed vitiose, puto) apud</i> Firmicum
 in Praefatione libri quarti. <i>Postea est</i> Dichotomos, <i>hoc est dimidio</i>
 <i>orbe caesa vel diuidua. Deinde</i> Amphicyrtos, <i>quod est, vtrinque gibbosa:</i>
-<i>vtpote maior dimidia, minor plena. Inde</i> Panselene, <i>siue</i> plena: <i>e Solis</i>
+<i>vtpote maior dimidia, minor plena. Inde</i> Panselene, <i>sine</i> plena: <i>e Solis</i>

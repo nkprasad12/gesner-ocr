@@ -15,7 +15,7 @@ proniae, iussu populi poenas Reip. dependisse.
 <hw>LEGISPERITVS</hw>, i. m. Vulg. Interp. Luc. 7, 30.
 <hw>LEGICRĔPA</hw>, ae. m. [<gr>νομοδίφας</gr> Gloss. Lat. Gr.] <i>Qui leges cre-</i>
 <i>pat. Laudatur</i> Varro Atacinus <i>apud</i> Fulgent. Legicrepae tundunt,
-latrant fora, <sic corr="classica">elassica</sic> turbant.
+latrant fora, classica turbant.
 <hw>LEGĬFER</hw>, ĕra, ĕrum. Adi. [<gr>νομοφόρος</gr>] <i>Idem.</i> Virg. Aen. 4, 58
 Legiferae Cereri. Ouid. Amor. 3, 10, 41 Optauit Minos similes sibi
 legifer annos. Moses Paullin. Nolan. Carm. 19 ad Iouium v. 39.

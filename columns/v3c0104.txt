@@ -67,7 +67,7 @@ tim seri debent, vt in puluinis positae, minus infestentur hyemis aquis.
 <hw type="alt">LIRINVS</hw>, <i>quod vide in</i> LILIVM.
 <hw>LIRIŎPE</hw>, es. f. Nympha, Oceani et Tethyos filia, ex qua Ce-
 phissus Narcissum suscepit, <i>vid.</i> Ouid. Met. 3, 342.
-<hw>LIRIS</hw>, is. m. [<gr>Λήρις</gr>] <i>Fluuius Campaniae, Minturnas praeter-</i>
+<hw>LIRIS</hw>, is. m. [<gr>Λεῖρις</gr>] <i>Fluuius Campaniae, Minturnas praeter-</i>
 <i>fluens.</i> Non rura, quae Liris quieta mordet aqua taciturnus amnis
 Hor. Carm. 1, 31, 7. Vmbrosae Liris per regna Maricae Lucan. 2, 424.
 In Lirem praecipitat Fibrenus Cic. de Legib. 2, 6.

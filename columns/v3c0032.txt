@@ -50,7 +50,7 @@ ra semper ad largiendum ex alieno fuerim restrictior.
 <hw>LARGITVS</hw>. Secunda fortuna regnum largita Cic. de Arusp.
 Resp. c. 25. Plin. 17, 11 Aut si id conditio largita non sit.
 <hw>LARGIENS</hw>, entis. Vulg. Interpr. 2 Paral. 14, 5 Domi-
-<sic corr="no">mino</sic> pacem largiente.
+<sic corr="no">nino</sic> pacem largiente.
 <hw>LARGIO</hw>. <i>Active.</i> Lucil. <i>apud</i> Non. 2, 888 Tu primum haec vi-
 scera largi. <i>Et</i> Accius <i>apud eund.</i> 11, 19 Benigne et pro beneficio lar-
 gi, atque ampliter. <i>Laurenberg. Antiqu. legit</i> largito: <i>et laudat</i> Cato-

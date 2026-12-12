@@ -7,7 +7,7 @@ Bell. Gall. 7, 27. Hirt. B. G. 8, 18. <i>Compar.</i> Plin. 37, 7 Qui
 languidius et liuidius lucent.
 <hw>LANGVIDV̆LVS</hw>, a, um. [<gr>ὑπόνωθρος</gr>] Dimin. Somni langui-
 duli Catull. 62, (65,) 331. Coronae languidulae Quinctil. 8, 3, 66.
-<hw>LANGVITV̄DO</hw>, ïnis. <i>et</i> <hw type="alt">LANGVĬTAS</hw>, ātis. f. Gloss. Gr.
+<hw>LANGVITV̄DO</hw>, ĭnis. <i>et</i> <hw type="alt">LANGVĬTAS</hw>, ātis. f. Gloss. Gr.
 Lat. <gr>ἀῤῥωστία</gr>, Languitudo, languitas.
 <hw>LANGVEFĂCIO</hw>, ĕre. Cic. de Legib. 2, 38 c. 15 Languefacit ex-
 citatos. <i>Al.</i> Languere facit.
@@ -90,7 +90,7 @@ sarum <i>dicti sunt</i> a Columel. 8, 2, 5 <i>Qui certaminibus praeparabant</i>
 <i>gallos gallinaceos.</i>
 <hw>LANISTITIVS</hw>, a, um. Lanistitia familia Petron. Fragm.
 Tragur. c. 45 <i>quam</i> Sueton. Aug. 42 Lanistarum familiam <i>vocat.</i>
-<hw>LĀNIVIVM</hw>, <i>siue</i> <hw type="alt">LĀNVVIVM</hw>, i. n. [<gr>Λανιούϊον</gr>] <i>Oppidum</i>
+<hw>LĀNIVIVM</hw>, <i>siue</i> <hw type="alt">LĀNVVIVM</hw>, i. n. [<gr>Λανιουΐον</gr>] <i>Oppidum</i>
 <i>antiquum Latii, de quo</i> Cicero pro Mil. c. 10. Propert. 4, 8, 3. <i>vbi vid.</i>
 <i>Brouckh. vt et ad</i> 4, 8, 48. <i>et</i> 4, 9, 20. Sil. 13, 364. <i>et quos laudat</i>
 <i>Drakenb. ad</i> 8, 363. Liu. 3, 29 Lanuuium in exilium abire iubetur
@@ -100,6 +100,6 @@ portas heu mihi solus eram. <i>Sed <sic corr="frustra">frusta</sic>, nihil enim 
 <i>quam se tota mente et cogitatione fuisse defixum in Cynthia sua, Lanuuii,</i>
 <i>vti putabat, agente, vt praesentium voluptatum fructum capere non</i>
 <i>posset. Vid. Brouckhus.</i>
-<hw>LANIVINVS</hw>, <i>et</i> <hw type="alt">LANVVINVS</hw>, a, um. Adi. [<gr>Λανιούϊος</gr>]
+<hw>LANIVINVS</hw>, <i>et</i> <hw type="alt">LANVVINVS</hw>, a, um. Adi. [<gr>Λανούϊος</gr>]
 Hor. Carm. 3, 27, 3 Ab agro Raua decurrens lupa Lanuuino Liu. 8,
 14 Lanuuinis ciuitas data sacraque sua reddita cum eo, vt aedes lucus-

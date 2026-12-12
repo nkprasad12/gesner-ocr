@@ -8,7 +8,7 @@ Pers. 2, 2, 6 Audacter tibi si lubido est perdere.
 <hw>LVBIDINĬTAS</hw>, ātis. f. <i>pro</i> Lubidine, <i>teste</i> Nonio 8, 61
 Laberius Colace, Lubidinitate labitur.
 <hw>LVBITVM</hw> <i>et</i> <hw type="alt">LVBITVS</hw>, <i>vid. in</i> LIBITVM.
-<hw>LVBRĬCVS</hw>, a, um. Adi. [<gr>ὀλισθηρὸς, ἐυάλισθος, γλισχρὸς</gr>] <i>Quasi</i>
+<hw>LVBRĬCVS</hw>, a, um. Adi. [<gr>ὀλισθηρὸς, εὐόλισθος, γλισχρὸς</gr>] <i>Quasi</i>
 <i>tu</i> labricum <i>dicas a</i> labando. <i>Valla</i> l. 4 Lubricus locus <i>est, in quo</i>
 <i>nequeas insistere, nec ingredi, quales sunt herbae perfusae sanguine, vt</i>
 <i>apud Virgilium de Niso, et Homerum de Aiace Oilei: aut aliter hume-</i>

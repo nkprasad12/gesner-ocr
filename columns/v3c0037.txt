@@ -55,8 +55,8 @@ iucunculos, hamos, laterculos, <i>etc. De condimento</i> Cato 109.
 17 Laterculum dictum, quod ordinem habeat statum annorum. <i>Add.</i>
 <i>Rhenan. ad</i> Tertull. p. 77. <i>Guther. de Offic. Dom. Aug.</i> 3, 9.
 <hw>LATERARIVS</hw>, a, um. Adi. <i>Lateribus aptus.</i> Terra lateraria Plin. 19, 8.
-<hw>LATERARIVS</hw>, i. m. <gr><sic corr="Πλινθουργὸς">Πλινθουρνὸς</sic></gr> Gloss. Gr. Lat.] <i>Conf.</i> Non. 5, 97.
-<hw>LATERARIA</hw>, ae. f. [<gr><sic corr="πλινθουργεῖον">πλινθουργεῖων</sic></gr>] <i>Officina, in qua fiunt lateres.</i>
+<hw>LATERARIVS</hw>, i. m. <gr>πλινθουργὸς</gr> Gloss. Gr. Lat.] <i>Conf.</i> Non. 5, 97.
+<hw>LATERARIA</hw>, ae. f. [<gr><sic corr="πλινθουργεῖον">πλινθουργῆων</sic></gr>] <i>Officina, in qua fiunt lateres.</i>
 Plin. 7, 56 Laterarias ac domos constituerunt primi Euryalus et Hyper-
 bius fratres Athenis: antea specus erant pro domibus.
 <hw>LATERINA</hw>, ae. f. <i>Idem.</i> Tertull. adu. Marc. c. 2, 20 Merce-

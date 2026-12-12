@@ -12,7 +12,7 @@ Est <i>nempe idem fere quod capere. Inde</i> Lacesso <i>et</i> Laqueus, <i>etc.<
 <i>ratione appellationis nihil dum extricatum in Lexico Vitruuiano.</i>
 <hw>LACTARIVS</hw>, <hw type="alt">LACTEO</hw>, <hw type="alt">LACTEVS</hw>, <hw type="alt">LACTO</hw>, <i>vid.</i>
 LAC.
-<hw>LACTERIS</hw>, <i>s.</i> <hw type="alt">LACTORIS</hw> Apul. de Herb. c. 111. <i>al.</i> Lathoris,
+<hw>LACTERIS</hw>, <i>s.</i> <hw type="alt">LACTORIS</hw> Apul. de Herb. c. III. <i>al.</i> Lathoris,
 <i>vel</i> lateris, <i>vel</i> laceris.
 <hw>LACTIDIO</hw>, āre. <i>Lapsae Latinitatis verbum e Graeco</i> <gr>λακτίζω</gr> <i>cal-</i>
 <i>cibus peto, apud</i> Cornutum Persii Scholiasten, <i>laudante</i> Gronouio Obs.

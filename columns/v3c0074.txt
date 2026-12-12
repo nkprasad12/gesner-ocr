@@ -51,7 +51,7 @@ sarios ea libertas est, qui pectus purum et firmum gestitat. Libertas
 <i>Romana trifariam contingebat.</i> Cic. in Topic. 10 Si neque censu, ne-
 que testamento, neque vindicta liber factus est, non est liber. <i>quem locum</i>
 <i>sic exponit</i> Boëthius: Faciendi liberi tres sunt partes. Vna quidem, vt
-censu liber fiat: censebantur enim antiquitus <sic corr="soli">foli</sic> ciues Romani. Si
+censu liber fiat: censebantur enim antiquitus soli ciues Romani. Si
 quis ergo consentiente, vel iubente domino, nomen detulisset in cen-
 sum, ciuis Romanus fiebat, et seruitutis vinculo soluebatur. Atque
 hoc erat censu effici liberum, <sic corr="per">der</sic> domini consensum nomen in censum
