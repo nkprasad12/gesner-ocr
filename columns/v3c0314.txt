@@ -83,7 +83,7 @@ molas cultro Lucan. 1, 605. Cic. de Diuin. 2, 37 c. 16 Caput est in
 iecore, cor in extis; iam abscedet simul ac molam et vinum insper-
 seris, deus id eripiet, vis aliqua conficiet, aut exedet, <i>etc.</i> Testari
 deos mola Virg. Aen. 4, 517.
-<hw>MOLĀRIS</hw>, is. m. [<gr><sic corr="γόμφιος">γόμφεος</sic>, μυλίτης, μύλη</gr>] <i>Proprie Adiectiuum</i>
+<hw>MOLĀRIS</hw>, is. m. [<gr>γόμφεος, μυλίτης, μύλη</gr>] <i>Proprie Adiectiuum</i>
 <i>est</i> Dentis <i>et</i> Lapidis; <i>quae tamen nomina fere intelliguntur. De</i> Dente
 Iuuen. Sat. 13, 212 Interque molares Difficili crescente cibo. Colu-
 brinis oblatratorum molaribus figi Sidon. Epist. 4, 22. Presso stri-

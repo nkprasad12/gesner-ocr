@@ -67,7 +67,7 @@ tio Vet. Gloss.] <i>Vaticinium ex mortuis. Vaticinatio, quae fit euocatis</i>
 NECROMANTIA.
 <hw>NECYDĂLVS</hw>, i. m. [<gr>νεκύδαλος</gr>] <i>Insecti genus, e quo progenera-</i>
 <i>tur bombyx.</i> Plin. 11, 22.
-<hw>NEDVM</hw>. [<gr>μὴ ὅτι, μὴ ὅτιγε, μήτι δὴ'</gr>] <i>Coniunctio, significat ali-</i>
+<hw>NEDVM</hw>. [<gr>μὴ ὅτι, μὴ ὅτιγε, μήτι δὴ</gr>] <i>Coniunctio, significat ali-</i>
 <i>quanto plus quam</i> Non solum, <i>idem fere, quod</i> quid ni, <i>vel</i> multo magis.
 <i>Duobus modis vsurpatur. Vno quum vtramque sententiam eodem complecti-</i>
 <i>mur, altero, cum duas sententias, duobus verbis efferimus. Vt,</i>

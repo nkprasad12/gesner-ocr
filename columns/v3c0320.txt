@@ -79,7 +79,7 @@ pit, <i>vid.</i> Plin. 37, 8. Isidor. 16, 7.
 <hw>MOLON</hw>, onis. m. <i>Herba, quam</i> <gr>μῶλυ</gr> <i>Dioscoridis esse putat Harduin.</i>
 <i>ad</i> Plin. 26, 7 s. 19 <i>pr.</i>
 <hw>MOLORCHVS</hw>, i. m. [<gr>Μόλορχος</gr>] Pastor iuxta Nemeam sil-
-vam habitans, qui venientem Herculem ad occidendum Nemeum leo-
+uam habitans, qui venientem Herculem ad occidendum Nemeum leo-
 nem, hospitio excepit, <i>vt scribit</i> Seruius <i>ad</i> Virgil. Georg. 3, 19. Luci
 Molorchi Id. ibid. 3, 19. Cleonaeus Molorchus Stat. Theb. 4, 160.
 Parci domus Molorchi Idem Silu. 4, 6, 51. Pauperis arua Molorchi
@@ -100,6 +100,6 @@ lossus, <i>Pes dictus est ab eius patriae saltatione. Vel quod eo metri genere</
 <i>volunt, quod Molossi, id est Thessali ad bellum procedentes, huius modulata</i>
 <i>compositione vtebantur. Constat autem tribus longis, vt</i> Aeneas. <i>Vtitur</i>
 <i>v. g.</i> Diomed. 2 p. 461.
-<hw>MOLOSSVS</hw>, a, um. Adi. Canes Molossi Hor. Serm. 2, 6, <sic corr="114">H4</sic>.
+<hw>MOLOSSVS</hw>, a, um. Adi. Canes Molossi Hor. Serm. 2, 6, 114.
 Colla Molossa armillati canes Propert. 4, 8, 24. Gens Molossa Ouid.
 Met. 1, 226.

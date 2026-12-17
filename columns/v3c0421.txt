@@ -2,7 +2,7 @@ et ampla et expedita habet, multos annos vtor valde familiariter.
 <i>Sic</i> 13, 56 Cluuii negotium <i>est, quod</i> Mylasseis et Alabandeis magnam
 ei pecuniam debebant. <i>Sic</i> Hor. Serm. 1, 7, 4 Habere permagna ne-
 gotia. <i>Item</i> Bithyna et Cybaritica negotia Hor. Epist. 1, 6, 33.
-<hw>NEGOTIŎLVM</hw>, i. n. Dimin. [<gr>πραγμάτιον</gr>] Cic. Q. Frat. 3, 5
+<hw>NEGOTIŎLVM</hw>, i. n. Dimin. [<gr>πραγμάτιον</gr>] Cic. Q. Frat. 3,
 4 Erit nescio quid negotioli.
 <hw>NEGOTIŌSVS</hw>, a, um. Adi. [<gr>πολυπράγμων</gr>] <i>Quod est negotiis</i>
 <i>plenum, hominum et rerum epitheton.</i> Sallust. Catil. c. 8 <i>extr.</i> Pru-
@@ -98,4 +98,4 @@ leides <i>dicitur.</i> Pascua herbosa Nelei Ouid. Met. 2, 690.
 nec adhuc Pittheïa Troezen. Idem Met. 12, 558 Nelei sanguinis auctor.
 <hw>NELĒĬVS</hw>, a, um. <i>Aliud</i> Adi. [<gr>Νηλήϊος</gr>] Ouid. Epist. 1, 63
 Nos Pylon antiqui Neleïa Nestoris arua Misimus.
-<hw>NELĪDES</hw>, ae. m. Patronym. [<gr>Νηλείδης</gr>] <i>a</i> Neleo <i>Pyli rege et</i>
+<hw>NELĪDES</hw>, ae. m. Patronym. [<gr>Νηλεΐδης</gr>] <i>a</i> Neleo <i>Pyli rege et</i>

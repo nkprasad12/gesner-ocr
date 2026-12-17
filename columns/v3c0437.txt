@@ -92,7 +92,7 @@ ignorantiae tenebris.
 <hw>NIGREFĪO</hw>, fiĕri. [<gr>μελανοποιοῦμαι</gr>] <i>Nigrum fieri.</i> Oct. Hor.
 1, 5 Quamdiu oleum pinguescat et nigrifiat.
 <hw>NIGRĬCO</hw>, āre. [<gr>μελανίζω</gr>] <i>Aliquantum nigrum esse.</i> Plin. 10,
-3 Viribus praecipua, colore nigricans : <sic corr="sola">fola</sic> aquilarum foetus suos
+3 Viribus praecipua, colore nigricans : sola aquilarum foetus suos
 alit. <i>Conf.</i> 35, 16.
 <hw>NIGRICŎLOR</hw>, ōris. Adi. Nigricolor facies Solin. c. 2.
 <hw>NIGRIFĬCO</hw>, āre. Marcell. Emp. c. 35 Nigrificare dentes.

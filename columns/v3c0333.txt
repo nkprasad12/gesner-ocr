@@ -28,7 +28,7 @@ auctoritas proferatur: ne excitetur Verres, ne denudetur a pectore,
 ne cicatrices Populus Rom. adspiciat, ex mulierum morsu vestigia libi-
 dinis atque nequitiae. Cic. de Senect. 51 E quibus quum emerserit,
 fundit frugem spicae ordine structam, et contra auium minorum mor-
-sus munitur vallo aristarum. Canis morsus Scribon. <sic corr="210">2s0</sic>. 213. 266.
+sus munitur vallo aristarum. Canis morsus Scribon. 210. 213. 266.
 Et quadrupedum 266. Hominum 205. Serpentium 173. Serpen-
 tum Cic. de Diuin. 1 c. 10. Omnis ferae morsus Cels. 5, 27 <i>in. Sed</i>
 Morgagn. in Ep. 1 in Cels. <i>legit fere, et</i> Ep. 2 <i>MSti auctoritatem produ-</i>
@@ -88,7 +88,7 @@ Conf. 7, 5 <i>sub fin.</i>
 <hw>MORDACĬTAS</hw>, ātis. f. [<gr>τὸ δηκτικὸν</gr>] Plin. 21, 15 Iis enim
 omnibus foliis inest aculeata mordacitas. <i>De vrtica et similibus. Add.</i>
 Pallad. 2, 16.
-<hw>MORDACITER</hw>. Adu. Macrob. Saturn. 7, 9 Ait nimis ille
+<hw>MORDACITER</hw>. Adu. Macrob. Saturn. 7, 3 Ait nimis ille
 mordaciter. <i>Compar.</i> Ouid. ex Pont. 1, 5, 19 Scilicet incipiam lima
 mordacius vti. Alius eandem materiam mordacius Scripsit La-
 ctant. 5, 2.

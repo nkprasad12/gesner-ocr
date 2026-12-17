@@ -54,7 +54,7 @@ Cicero duo genera hominum <i>facit;</i> alterum agreste, quod vtilitate ac
 lucro; alterum vero vrbanum, quod honestate magis mouetur. <i>Quin</i>
 <i>et philosophicas disputationes appellat</i> Musas mansuetiores, <i>et pro qua-</i>
 <i>cunque doctrina</i> Musam <i>ponit. Vnde apud Graecos vir omni scientia de-</i>
-<i>stitutus,</i> <gr>ἄμουσος</gr> <i><sic corr="appellatur">apellatur</sic>, hoc est</i> (<i>vt</i> Cicero pro Arch. 20 <i>videtur inter-</i>
+<i>stitutus,</i> <gr>ἄμουσος</gr> <i>apellatur, hoc est (vt</i> Cicero pro Arch. 20 <i>videtur inter-</i>
 <i>pretari</i>) auersus a Musis. <i>Hinc illud prouerbium:</i> Indoctos a Musis
 atque a Gratiis abesse. <i>De quo</i> Quinct. 1, 10, 21. <i>Sic</i> Gell. 9, 3 A liberali
 musa et a studiis humanitatis nunquam abfuit. <i>Quoniam igitur apud</i>

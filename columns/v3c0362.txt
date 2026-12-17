@@ -10,7 +10,7 @@ ris siccitatem, vt neque spuerent, neque emungentur.
 <hw>MVNCTIO</hw>, ōnis. f. Munctiones muculentae Arnob. 3 p. 107.
 <hw>MVNIA</hw>, <hw type="alt">MVNICEPS</hw>, <i>vid.</i> MVNVS.
 <hw><sic corr="MVNIFEX">NVNIFEX</sic></hw>, <hw type="alt">MVNIFICENTIA</hw>, <i>vid.</i> MVNVS.
-<hw>MVNIO</hw>, īui, ītum, īre. [<gr>ἀσφαλίζω, ὀχυρόω, <sic corr="τειχίζω">τηχίζω</sic></gr>] <i>Firmum</i>
+<hw>MVNIO</hw>, īui, ītum, īre. [<gr>ἀσφαλίζω, ὀχυρόω, τειχίζω</gr>] <i>Firmum</i>
 <i>ac tutum facere aliquid. Veteres dixisse videntur</i> Moenire, <i>vt</i> Moenia.
 Plaut. Mil. 2, 2, 73 Magnum illic honorem incipis, si magna munis moe-
 nia. <i>Absolute, pro Muros ac</i> Moenia <i>struere</i> Nep. 2, 6, 5. Colu-

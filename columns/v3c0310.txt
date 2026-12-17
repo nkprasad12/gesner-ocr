@@ -13,7 +13,7 @@ serua. D. de iure dot. Ita res moderetur, vt, <i>etc.</i>
 leg. Iul. pecul. Sed moderanda poena est. Paul. in l. quamuis. D. de
 in ius voc. Labeo ait, moderandam iurisdictionem, si poeniteat li-
 bertum.
-<hw>MODĔROR</hw>, āri. Depon. [<gr>ἐυθύνω, πρυτανεύω, ἐπιστατέω</gr>] <i>Idem.</i>
+<hw>MODĔROR</hw>, āri. Depon. [<gr>εὐθύνω, πρυτανεύω, ἐπιστατέω</gr>] <i>Idem.</i>
 Moderari ex sua libidine Ter. Heaut. 2, 1, 4. <i>Promiscue Datiuo et</i>
 <i>Accusatiuo iungitur.</i> Cic. pro Cael. 7 Quod et pudor tuus modera-
 tur orationi meae. Idem in Partit. 15 Nam auditorum aures mode-
@@ -47,7 +47,7 @@ Plaut. Curc. 4, 1, 25. <i>i. Tacendum est mihi.</i> Cic. Verr. 3, 102 Sen-
 tio Iudices moderandum mihi esse iam orationi meae, fugiendamque
 vestram societatem. Actio vocis conformatione moderanda est Id.
 de Orat. 1, 18.
-<hw>MODĔRANS</hw>, antis. Partic. [<gr>ἐυθύνων</gr>] Mens diuina caelum
+<hw>MODĔRANS</hw>, antis. Partic. [<gr>εὐθύνων</gr>] Mens diuina caelum
 versans, terram tuens, Maria moderans Cic. N. D. 3 c. 39. Iuuen.
 Sat. 10, 127
 Saeuus et illum

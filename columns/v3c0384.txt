@@ -1,4 +1,4 @@
-<hw>MYOPĂRO</hw>, ŏnis. m. [<gr>μυοπάρων</gr>] Genus nauigii: ex duobus dis-
+<hw>MYOPĂRO</hw>, ōnis. m. [<gr>μυοπάρων</gr>] Genus nauigii: ex duobus dis-
 similibus formatum, <i>inquit</i> Festus. nam mydion (<i>leg.</i> Myon) et paron
 per se sunt. Nonius 13, 6 Myoparo, est nauicula piratarum. M.
 Tull. de Rep. 3 Nam quum quaereretur ex eo, quo scelere impulsus
@@ -22,7 +22,7 @@ stra Val. Max. 2, 8, 5. <i>Vid. Scheff. Milit. Nau.</i> 2, 2. <i>Conf.</i>
 singular. Vlpian. in l. Item Offilius. D. de aedil. edict.
 <hw>MYOPHŎNON</hw>, i. n. [<gr>μυόφονον</gr>] <i>Herba est muribus exitialis: vn-</i>
 <i>de et nomen accepit, eadem fortassis, quae</i> Myoctonon. <i>Meminit</i>
-Myophoni Plin. 11, 19.
+Myophoni Plin. 11, 9.
 <hw>MYOSOTA</hw>, ae. f. <i>vel</i> <hw type="alt">MYOSOTIS</hw>, f. <hw type="alt">MYOSOTON</hw>, i. n.
 [<gr>μυὸς ὦτα</gr>] <i>Herba est, quam verbum ex verbo exprimentes</i>, Muris auricu-
 lam <i>vocant.</i> Folia enim quum primum erumpunt, murinae auri habet

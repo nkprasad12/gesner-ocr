@@ -15,7 +15,7 @@ multu motus Aeneas Virg. Aen. 6, 317. Colubrae motae sonuere
 Ouid, Met. 4, 491. Fluctus motos componere Virg. Aen. 1, 139. Mens
 mota, <i>quod vulgo dicimus, Sensum turbatum</i> Senec. Epist. 94. ¶ 2
 <i>Confunditur in MSS. cum</i> Totus, <i>v. v.</i>
-<hw>MOTVRVS</hw> <sic corr="miles">nriles</sic> Lucan. 2, 528.
+<hw>MOTVRVS</hw> miles Lucan. 2, 528.
 <hw>MOTVS</hw>, ûs. m. [<gr>κίνησις, δόνησις, κίνημα, νώμησις, κινηθμὸς</gr>] <i>Ipse mo-</i>
 <i>vendi actus.</i> Virg. Aen. 5, 430 Ille pedum melior motu. Acutus
 Stat. Theb. 6, 789. Assidui Ouid. Met. 15, 179. Concitatissimus

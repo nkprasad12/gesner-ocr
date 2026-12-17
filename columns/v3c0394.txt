@@ -2,7 +2,7 @@ Ouid. ex Pont. 3, 2, 97. Narrata vulgo Plin. 11, 52. Magicis nar-
 rati artibus Idem 11, 37. <i>Conf.</i> Hor. Sat. 2, 5, 1.
 <hw>NARRĀTVS</hw>, ûs. m. [<gr>διήγημα</gr>] Ouid. Met. 6, 499 — veniet
 narratibus hora Tempestiua meis.
-<hw>NARRATV̄RVS</hw>, a, <sic corr="um"><gr>μ</gr>m</sic>. Part. [<gr>διηγησόμενος</gr>] Stat. Silu. 3, 3, 207
+<hw>NARRATV̄RVS</hw>, a, um. Part. [<gr>διηγησόμενος</gr>] Stat. Silu. 3, 3, 207
 Verbaque dilectae fert narraturus Hetruscae.
 <hw>NARRATIO</hw>, ōnis. f. [<gr>διήγησις, ἀφήγησις</gr>] <i>Est, Rerum gesta-</i>
 <i>rum, aut perinde vt gestarum expositio.</i> Cic. Attic. 6, 2 Is multis no-

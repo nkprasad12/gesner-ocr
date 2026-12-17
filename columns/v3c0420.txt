@@ -90,7 +90,7 @@ mam Hor. Epist. 1, 14, 17. Transigere susceptum Cic. pro Quint.
 negotia videbis. ¶ 3 <i>Adeo late patet hoc nomen, velut</i> <gr>χρῆμα</gr>
 <i>apud Graecos, vt etiam personas signet, v. g.</i> Cic. post Red. in Sen. 14
 c. 6 Tardum, inhumanum negotium. <i>Et</i> Att. 1, 12 Teneris illa
-lentum negotium. <i>Apud rhetoras ponitur</i> Negotium, <i>pro</i> <gr><sic corr="περιστάσει">πριστάση</sic></gr>.
+lentum negotium. <i>Apud rhetoras ponitur</i> Negotium, <i>pro</i> <gr><sic corr="περιστάσει">πριστάσει</sic></gr>.
 Quinctil. 3, 5 <i>extr.</i> Negotium est congregatio personarum, locorum,
 temporum, causarum, modorum, casuum, factorum, instrumento-
 rum, sermonum, scriptorum et non scriptorum. Causam nunc in-

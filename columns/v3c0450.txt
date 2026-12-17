@@ -67,7 +67,7 @@ sanis natabula, et aegris medicabula. Natabula, <gr>τὰ νηχεῖα</gr> Ono
 Vet.
 <hw>NOA</hw>, ae. f. Syenitarum oppidum est ad Nilum fluuium, <i>teste</i> Plin.
 6, 29.
-<hw>NŌBĬLIS</hw>, e. Adi. [<gr>εὐγενὴς, διαγενὴς, διάσημος, γνώριμος, ἐνγένειος</gr>]
+<hw>NŌBĬLIS</hw>, e. Adi. [<gr>εὐγενὴς, διαγενὴς, διάσημος, γνώριμος, εὐγένειος</gr>]
 <i>Quasi</i> Noscibilis, <i>a Nosco: pro Noto accipitur.</i> Virg. Aen. 7, 564 Est
 locus Italiae medio sub montibus altis Nobilis. Plaut. Pseud. 4, 7, 10
 Cum iis mihi nec locus, nec sermo conuenit, iis nunquam nobilis fui.

@@ -100,4 +100,4 @@ quennium postea.
 <hw>NONAGECV̆PLVS</hw>. <i>Nonagies tantum: ad analogiam dixeris. Et</i>
 <hw>NONAGECV̆PLEX</hw>. <i>Quod nonaginta modis factum est, vel Quod</i>
 <i>in nonaginta partes diuidi potest.</i>
-<hw>NONAGENARIVS</hw>, a, um. [<gr><sic corr="ἐννενηκονταετὴς">ἐννενηκον]αετὴς</sic></gr>] <i>Qui nonaginta</i>
+<hw>NONAGENARIVS</hw>, a, um. [<gr>ἐννενηκονταετὴς</gr>] <i>Qui nonaginta</i>

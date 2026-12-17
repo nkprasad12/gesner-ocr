@@ -20,7 +20,7 @@ tur. <i>h. e. Ex alia parte, alio loco, et velut puncto.</i> Plin. 30, 7 Prosunt
 et combustae, vt cinis illarum bibatur in vino, addito resinae momento
 <i>i. particula, portiuncula.</i>
 <hw>MOMENTILLVM</hw>, i. n. Celso <i>tribuitur.</i>
-<hw>MOMENTANEVS</hw>, a, um. Adi. [<gr><sic corr="πρόσκαιρος">πρέσκαιρος</sic></gr> Gloss. Lat. Gr.]
+<hw>MOMENTANEVS</hw>, a, um. Adi. [<gr>πρόσκαιρος</gr> Gloss. Lat. Gr.]
 <i>Quidquid est breue, siue singulis momentis mutationi obnoxium.</i> Felicitas
 momentanea Fulgent. Mythol. 2, 17. Ardor Tertull. adu. Marc. 3, 17.
 Motus momentaneus Id. ibid. 5, 10, 3. Liuio 2, 7 <i>vindicat hanc vo-</i>
