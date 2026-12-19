@@ -41,7 +41,7 @@ Cels. 5, 18, 18 Malagma ad Parotidas. <i>Conf.</i> s. 31. <i>Et</i> Macer. 1, 30
 <i>acerbatio</i>, <gr>παροξύνειν</gr> <i>enim est incitare. Hoc etiam nomine Graeci appel-</i>
 <i>lant Accessum febris, hoc est exasperationem, quae statis temporibus fieri</i>
 <i>consueuit, de quo multa Galen.</i>
-<hw><sic corr="PARRA">FARRA</sic></hw>, ae. f. [<gr>μύστης ὄρνεον, κορυδαλὸς ἢ ἀστραγαλινὸς</gr> Gloss. Lat.
+<hw>PARRA</hw>, ae. f. [<gr>μύστης ὄρνεον, κορυδαλὸς ἢ ἀστραγαλικὸς</gr> Gloss. Lat.
 Gr.] <i>Genus auis inauspicatae.</i> Hor. Carm. 3, 27, 1 Impios parrae
 recinentis omen Ducat. <i>Sic</i> Prudent. Symmach. 2, 570
 Cur Cremerae campis cornice vel oscine parra

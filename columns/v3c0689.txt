@@ -27,7 +27,7 @@ mo est: vt paratragoediat carnufex. <i>Gron.</i> paratragoedat.
 <i>nempe de illis constituitur: vt et</i> l. 6. 7. 15 <i>etc. eod. ne de</i> Iustinianei Co-
 dicis <i>pluribus locis dicamus. Add.</i> Cassiod. Varr. 5, 39. 11, 14.
 <hw>PARAVOLANI</hw>, <i>vid.</i> PARABOLANI.
-<hw>PARAZONIVM</hw>, i. n. [<gr><sic corr="παραζώνιον">παραζώνιαν</sic></gr>] <i>Pugio, qui tribunis ab Im-</i>
+<hw>PARAZONIVM</hw>, i. n. [<gr>παραζώνιον</gr>] <i>Pugio, qui tribunis ab Im-</i>
 <i>peratore dabatur: vt enim maioribus magistratibus gladius, eiusque pote-</i>
 <i>stas tribuebatur, sic tribunis</i> parazonium. <i>De hoc epigramma est</i> Mar-
 tial. 14, 32 Militiae decus hoc, et grati nomen honoris Arma tribuni-

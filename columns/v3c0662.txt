@@ -82,7 +82,7 @@ ab Aris Philaenorum ad Tritonem amnem, quam etiam Tritonidem
 paludem appellatam inuenimus: circa hanc paludem Palladem pri-
 mum apparuisse ferunt, vnde ex ea natam nonnulli putauerunt
 Plin. 5, 4.
-<hw>PALLANTIAS</hw>, ädis. s. <hw type="alt">PALLANTIS</hw>, ĭdis. f. <i>Pallantis gigan-</i>
+<hw>PALLANTIAS</hw>, ădis. s. <hw type="alt">PALLANTIS</hw>, ĭdis. f. <i>Pallantis gigan-</i>
 <i>tis filia, Aurora.</i> Ouid. Met. 15, 191 Cum praeuia luci Tradendum
 Phoebo Pallantias inficit orbem. Idem 15, 700 Sexto Pallantidos
 ortu, <i>i. die sexto. Sic</i> Fast. 6, 567 Pallantide eadem, <i>i. die eodem.</i>

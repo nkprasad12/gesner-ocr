@@ -9,7 +9,7 @@ ria collyria.
 <hw>PALPEBRO</hw>, āre. Cael. Aur. Acut. 2, 10, 70 <i>est mouere palpebras.</i>
 <hw>PALPEBRATIO</hw>, ōnis. f. Cael. Aur. Tard. 1, 5, 148. Id. Acut. 1, 3.
 <hw>PALPITO</hw>, <i>vid.</i> PALPO.
-<hw>PALPO</hw>, āre. [<gr>ψηλαφάω, θωπεύω, μηλίσσω</gr>] <i>et</i> <hw type="alt">PALPOR</hw>, āri. Dep.
+<hw>PALPO</hw>, āre. [<gr>ψηλαφάω, θωπεύω, μειλίσσω</gr>] <i>et</i> <hw type="alt">PALPOR</hw>, āri. Dep.
 <i>Leniter, blande, et quasi tentando tangere.</i> Palpaboque, ecquonam
 modo possim voluntate eius nullam reip. partem attingere Cic. Att. 9,
 9 <i>pr.</i> Palpari, <i>Adulari.</i> Plaut. Amph. 1, 3, 9 Obseruatote quam
@@ -67,7 +67,7 @@ Tartarino) Corpore tartarino prognata paluda virago. Paluda,
 <i>quod Latini sermonis consuetudo vix hoc patiatur, vt</i> Paludum <i>pro Palu-</i>
 <i>dato loquamur. Sed fas non sit, inquit, a tanti scriptoris senten-</i>
 <i>tia recedere.</i>
-<hw>PALVDAMENTVM</hw>, i. n. [<gr>χλαμὺς, ἐφεστρὶς, Φοινικὶς</gr>] Palu-
+<hw>PALVDAMENTVM</hw>, i. n. [<gr>χλαμὺς, ἐφεστρὶς, φοινικὶς</gr>] Palu-
 damenta Insignia et ornamenta militaria, (<i>praecipue tamen Imperato-</i>
 <i>rum</i>). Ideo ad bellum quum exit imperator, ac lictores mutant ve-
 stem, et signa incinuerunt, dicitur proficisci paludatus, <i>auctore</i> Varr.

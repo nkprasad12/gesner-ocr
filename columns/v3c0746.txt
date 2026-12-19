@@ -47,7 +47,7 @@ proprium patrimonium seruum suum habere quis voluit. Peculium
 re, non verbis augetur Pompon. ICt. <i>De filio familias</i> Liu. 2, 41
 <i>vbi pater</i> Sp. Cassii dicitur peculium filii Cereri consecrasse. <i>Sed vid.</i>
 <i>ad h. l. Drakenb.</i> Plin. 34, 4 Simulacrum ex aere factum Cereri ex
-peculio Sp. Cassii. Plaut. Merc. Prol. 95 Lucrum ingens facto,
+peculio Sp. Cassii. <sic corr="Plaut.">Plant.</sic> Merc. Prol. 95 Lucrum ingens facto,
 praeter quam mihi meus pater dedit aestimatas merces: ita peculium
 conficio grande. <i>Rursus de seruis.</i> Varro de R. R. 1, 2, 17 Tu,
 tibicen, non solum adimis domino pecus, sed etiam seruis peculium,
