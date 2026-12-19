@@ -26,7 +26,7 @@ les. <i>Tralate.</i> Plin. 16, 43 Obedientissima quocunque in opere fra-
 xinus, <i>i. Sequacissima, idonea omni generi. Sic</i>
 <hw>OBEDITV̄RVS</hw>, a, um. Part. Plin. 17, 19 Ramus oleae quam
 maxime sequax atque obediturus.
-<hw>OBEDIENTIA</hw>, ae. f. [<gr>ἐυπείθεια, ὑπακοὴ, πεῖσα</gr>] Cic. Off. 1,
+<hw>OBEDIENTIA</hw>, ae. f. [<gr>εὐπείθεια, ὑπακοή, πεῖσα</gr>] Cic. Off. 1,
 202 c. 29 Relinquunt enim et abiiciunt <sic corr="obedientiam">odedientiam</sic>, nec rationi
 parent, cui sunt subiecti lege naturae. Cic. in Parad. 5, 1 Si serui-
 tus sit (sicut est) obedientia fracti animi et abiecti, et arbitrio ca-

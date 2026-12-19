@@ -20,7 +20,7 @@ niique venditandi, et memoriae ostentandae causa. Idem 4, 29. La-
 bores suos Claud. Cons. Stil. 2, 14. Vires superbas Stat. Theb. 6,
 647. Se iactare et ostentare Auctor ad Heren. 4, 29 c. 21. Se
 ostentare Cic. Fam. 1, 4. Prae se ferre et ostentare Cic. Att. 2, 23.
-<hw>OSTENTANS</hw>, antis. Partic. [<gr><sic corr="ἐπιδεικνύμενος">ἐπιδεικνύμενας</sic></gr>] Frontem albam
+<hw>OSTENTANS</hw>, antis. Partic. [<gr>ἐπιδεικνύμενος</gr>] Frontem albam
 equus arduus ostentat Virg. Aen. 5, 567.
 <hw>OSTENTĀTVS</hw>, a, um. Partic. [<gr>προσεπιδεδειγμένος</gr>] Terent.
 Eun. 3, 5, 56 An ego occasionem mihi ostentatam tam breuem, tam
@@ -34,7 +34,7 @@ rem pecuniosum describere, <i>etc.</i>
 <hw>OSTENTATIO</hw>, ōnis. f. [<gr>ἀλαζονεία</gr>] <i>Iactantia.</i> Cic. de Fin.
 4, 68 Gloriosa ostentatio in constituendo summo bono. Caesar Bell.
 Ciuil. 1, 4 Ostentatio sui. Ingenii obseruationis vitanda est suspicio
-Cic. de Orat. 2, 533 c. 82 <i>pr.</i> Venditatio quaedam et ostentatio Id.
+Cic. de Orat. 2, 333 c. 82 <i>pr.</i> Venditatio quaedam et ostentatio Id.
 de Amicit. 88 c. 23. <i>Et</i> pro Rabir. Post. 38 Quod genus tandem
 est istud ostentationis et gloriae? Ostentatio <i>et</i> Veritas, <i>contraria.</i>
 Cic. de Finib. 2, 77 Aut etiam vt vestitum, sic sententiam habeas aliam

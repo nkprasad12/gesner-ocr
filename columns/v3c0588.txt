@@ -48,7 +48,7 @@ ea, quae magna sunt, etiam si mala, tamen miramur: quia libenter
 audiamus: et hoc pretium est operae; id est audiendi. <i>Caeterum</i>
 <i>est haec formula</i> Enniana, <i>vt obseruauit</i> Vet. Schol. ad Hor. Sat. 1, 2, 37:
 Audire est operae pretium procedere recte Qui rem Romanam, Lati-
-umque augescere vultis: <i>quae ita</i> <gr>παρῶδη</gr> <i>Horatius</i>, Audire est operae
+umque augescere vultis: <i>quae ita</i> <gr>παρῶδει</gr> <i>Horatius</i>, Audire est operae
 pretium, procedere recte Qui moechos non vultis, vt omni parte la-
 borent. <i>Sic idem</i> Serm. 2, 4, 63 Est operae pretium duplicis perno-
 scere iuris naturam. <i>Et</i> Epist. 2, 1, 229 Sed tamen est operae pretium

@@ -74,7 +74,7 @@ et ornata, et artificio quodam et expolitione distincta Cic. de Orat.
 nitas ornata Cic. de Clar. Orat. 286 <i>et</i> 325. Sententiam ornatissi-
 mam de me dixit Idem pro Domo 69. Versus ornatus elaboratus-
 que Idem in Orat. 36.
-<hw>ORNĀTVS</hw>, ûs. m. [<gr>κόσμος, <sic corr="κοσμιότης">κασμιότης</sic></gr>] <i>vel</i> <hw type="alt">Ornati</hw>, <i>antique, vt</i>
+<hw>ORNĀTVS</hw>, ûs. m. [<gr>κόσμος, κοσμιότης</gr>] <i>vel</i> Ornati, <i>antique, vt</i>
 <i>apud</i> Ter. Andr. 2, 2, 28 Nihil ornati. Dicitur (<i>auctore</i> Festo) Cul-
 tus ipse, quo quis ornatur: vt quum dicimus aliquem tragico vel co-
 mico ornatu prodire. Cic. Acad. 4, 119 c. 38 Nulla senectus diutur-

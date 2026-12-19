@@ -64,7 +64,7 @@ Pallad. 3, 11. Solin. c. 27 (17) <i>et</i> Vitruu. 9 <i>extr.</i>
 <hw>ORBICVLĀRIS</hw>, e. Adi. Orbicularis herba Apul. de Herb. c. 17.
 <i>Conf.</i> Marcell. Emp. Prouerb. c. 4 Non omnia oua orbicularia sunt.
 <i>Vid. Nouar. Apophth. Eccl. T.</i> 2 p. 275.
-<hw>ORBICV̆LO</hw>, āre. Gloss. Vet. Orbiculatur, <gr>κυκλεύη.</gr>
+<hw>ORBICV̆LO</hw>, āre. Gloss. Vet. Orbiculatur, <gr>κυκλεύει.</gr>
 <hw>ORBICVLĀTVS</hw>, a, um. Adi. [<gr>κυκλοτερὴς</gr>] <i>Quod in orbem</i>
 <i>et circuitum factum est, a figura orbis in rotundam figuram circumacti: vt</i>
 Mala orbiculata Scribon. 104. Poma orbiculata Columel. 5, 10.

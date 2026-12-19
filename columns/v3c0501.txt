@@ -1,6 +1,6 @@
 <hw>NVCAMENTVM</hw>, i. n. <i>Aliquid nuci simile.</i> Plin. 16, 10 Nu-
 camenta (abietis) squamatim compacta.
-<hw>NVCLEVS</hw>, i. m. <i>Quasi nuculeus, vt in MSS. Plauti legi <sic corr="narrat">narrut</sic></i>
+<hw>NVCLEVS</hw>, i. m. <i>Quasi nuculeus, vt in MSS. Plauti legi narrat</i>
 <i>Grut.</i> [<gr>πυρὴν</gr>] <i>Quod tenerum in nuce includitur.</i> Plin. 12, 9 Po-
 mum intus simile contortis nucleis. Idem 9, 35 Concidere nucleum
 dentibus, <i>vid.</i> CONCĪDO. Plaut. Capt. 3, 4, 122 Nucleum amisi,

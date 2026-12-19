@@ -1,2 +1,3 @@
 {"column": "v2c0032", "seg_line": 3, "text": "continetur id, quod dici Latine decorum potest. Graece enim <gap reason=\"damage\"/><gr>έπον</gr>", "reason": "possible gap before έπον, vs πρέπον", "source": "human-2026-11-20"}
 {"column": "v2c0051", "seg_line": 77, "text": "<hw>DEFLOCCATI</hw> Senes, [<gr>ἀνανθισθέντες</gr>] <i>apud</i> Plaut. in Epid.", "reason": "low confidence ἀνανθισθέντες", "source": "human-2026-11-20"}
+{"column": "v3c0621", "seg_line": 90, "text": "deminuti; hoc fortasse satis est. Oriundus, <i>aliquando sine Praepo-</i>", "reason": "Seems like the text was lost? we should flag this for the backup scans", "source": "human-2026-11-27c"}

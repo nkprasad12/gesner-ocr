@@ -47,7 +47,7 @@ speciem oculi exprimunt, <i>etc. Sed neque mythologian, neque physiolo-</i>
 <i>gian</i> Osiridis <i>persequi nostrum est. Verum testimoniis Latinorum Poëta-</i>
 <i>rum vsum vocis ostendere.</i> Iuuenal. 8, 29 Exclamare libet, populus
 quod clamat Osiri Inuento. <i>Vet. Schol.</i> Populus Aegypti Osiri inuento
-dixit, <gr><sic corr="εὑρήκαμεν">ἑρήκαμεν</sic> συγχαίρομεν</gr>. Horat. Epist. 1, 17, 60 <i>de mendico</i>
+dixit, <gr><sic corr="εὑρήκαμεν">ἐρήκαμεν</sic> συγχαίρομεν</gr>. Horat. Epist. 1, 17, 60 <i>de mendico</i>
 <i>plano,</i> Per sanctum iuratus dicat Osirin. Tibullus 1, 8, 29 <i>Ni-</i>
 <i>lum alloquens,</i>
 Te canit, atque suum pubes miratur Osirin,

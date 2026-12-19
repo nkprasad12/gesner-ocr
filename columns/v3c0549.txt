@@ -42,7 +42,7 @@ salis ramenta.
 <hw type="alt">OCYNVM</hw>, <i>et</i> <hw type="alt">OZINVM</hw>, i. n. [<gr>ὤκιμον</gr>] <i>Duarum plantarum</i>
 <i>nomen est: Primo odoratae illius, quae vulgo</i> Basilicon <i>vocatur. De</i>
 <i>hoc</i> Plin. 19, 7 s. 36 Nihil ocimo fecundius: cum maledictis ac pro-
-bris serendum praecipiunt: vt laetius <sic corr="proueniat">prouenuiat</sic>, sato pauitur terra.
+bris serendum praecipiunt: vt laetius prouenuiat, sato pauitur terra.
 <i>Hinc</i> Pers. 4, 22 Cum bene discincto cantauerit ocima vernae, <i>i. op-</i>
 <i>probria dixerit ingesseritque, quae solent cantari cum seruntur ocima. Ca-</i>
 <i>saubonus ad h. l. veram esse scripturam</i> ocimum, <i>auctoritate et ratione</i>

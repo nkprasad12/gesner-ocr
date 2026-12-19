@@ -68,7 +68,7 @@ phiae) studio veritatis excipiunt, <i>i. recte et constanter scribentes.</i>
 <hw>ORTHOMASTĬVS</hw>, a, um. Adi. Orthomastia Poma dicuntur ab
 effigie mammarum rectarum Plin. 15, 14.
 <hw>ORTHOMINIVM</hw>, i. n. <i>Lini species.</i> Plin. 19, 1.
-<hw>ORTHONNA</hw> <i>inter herbas ita <sic corr="commemoratur">commemoratar</sic> a</i> Plinio 27, 12 s. 85
+<hw>ORTHONNA</hw> <i>inter herbas ita commemoratur a</i> Plinio 27, 12 s. 85
 Orthonna in Syria nascitur, similis erucae, perforatis crebro foliis,
 flore croci, <i>etc.</i>
 <hw>ORTHOPNOĬCVS</hw>, i. m. [<gr>ὀρθοπνοϊκὸς</gr>] <i>Qui eam anhelitus</i>

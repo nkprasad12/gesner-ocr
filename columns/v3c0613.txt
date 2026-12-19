@@ -19,7 +19,7 @@ voque ac viridi et candido placet.
 minum, foeniculum, rutam, mentam, in orculam condito Id. c. 117.
 <hw>ORCĂDES</hw>, um. f. <i>Pl.</i> [<gr>Ὀρκάδες</gr>] <i>Insulae ad Scotiam in Ocea-</i>
 <i>no Boreali,</i> Triginta <i>numerat</i> Mela 3, 6.
-<hw><sic corr="ORCHADES">ORHADES</sic></hw>, <i>vid.</i> ORCHIS.
+<hw>ORHADES</hw>, <i>vid.</i> ORCHIS.
 <hw>ORCE</hw>, es. f. Auis inter apodas Plin. 11, 47.
 <hw>ORCHĂMVS</hw>, i. m. [<gr>Ὄρχαμος</gr>] <i>Assyriorum rex, Leucotheam fi-</i>
 <i>liam suam ab Apolline stupratam viuam defodit</i> Ouid. Met. 4, 221.
