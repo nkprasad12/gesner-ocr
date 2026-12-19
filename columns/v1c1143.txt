@@ -87,7 +87,7 @@ Quod si haec vox huius hortatu praeceptisque conformata, nonnullis
 aliquando saluti fuit, <i>etc.</i>
 <hw>CONFORMATOR</hw>, ōris. m. Apul. in Trismegisto p. 80 Do-
 minus et omnium conformator, quem recte Deum dicimus.
-<hw>CONFORNĬCO</hw>, āre. [<gr>καμαρόω, ὀροφόω</gr>] <i>In fornicem formare.</i>
+<hw>CONFORNĬCO</hw>, āre. [<gr>καμαρόω, ὁροφόω</gr>] <i>In fornicem formare.</i>
 <i>Vtitur</i> Vitruu. 5, 5.
 <hw>CONFORTO</hw>, āre. <i>Fortem facere, roborare.</i> Cyprian. Epist.
 62 (60) Religio instigare nos debet et confortare ad fratrum mem-
