@@ -22,7 +22,7 @@ Amer. 6 Vt quoniam in alienam pecuniam tam plenam atque praecla-
 ram nullo iure inuaserit. Plagae Martial. 1, 56. Pocula Virg.
 Georg. 4, 495. Praesepia Idem Georg. 3, 378. Catull. 13, 8
 Plenus sæculus est aranearum. <i>Homerum imitatus est, qui Odyss.</i>
-<i>scribit.</i> <gr>Ὀδυσσῆος δέ που εὐνὴ Χήτη ἐνευναίων κάκ᾽ ἀράχνια κεῖται ἔχουσα</gr>.
+<i>scribit.</i> <gr>Ὀδυσσῆος δέ που εὐνὴ χήτει ἐνευναίων κάκ’ ἀράχνια κεῖται ἔχουσα.</gr>
 <i>Nam arenis obsidentur et opplentur, quae inania solaque sunt, vt loculi</i>
 <i>iocose dicuntur araneosi, et cubilia Homerus dixit vidua et diserta. Tur-</i>
 <i>neb. Aduers. 2, 10.</i> Sententiae curtae <i>opponitur</i> Perfecta atque plena

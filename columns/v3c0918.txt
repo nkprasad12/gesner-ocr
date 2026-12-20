@@ -70,7 +70,7 @@ p. 79 <i>quod</i> Plegus <i>fideiussor sit, lineae autem hae in lateribus pro me
 ¶ 2 Caecilius Plinius, <i>cuius exstant</i> Epistolae <i>et</i> Panegyricus Traiano
 Caesari dictus, <i>quo gratias agit Consul ab eo factus.</i>
 <hw>PLINIANVS</hw>, a, um. Adi. Cerasa Pliniana Plin. 15, 25.
-<hw>PLINTHIS</hw>, ĭdis. f. <i>Forma apud Graecos diminuta</i> <gr>πλινθίς</gr>, later-
+<hw>PLINTHIS</hw>, ĭdis. f. <i>Forma apud Graecos diminuta</i> <gr>πλινθὶς</gr>, <i>later-</i>
 culus <i>est, lapis nempe aut truncus, aut cauum quiddam, ad eam figuram</i>
 <i>formatum, vt in descriptione</i> catapultae Vitruu. 10, 15 Latitudo in plin-
 thide, in qua statuitur columella. <i>vid. Turn. Adu.</i> 2, 4. <i>et</i> 29, 13. <i>Sic</i> Vi-

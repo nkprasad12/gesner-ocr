@@ -1,5 +1,5 @@
 <hw>PISCINENSIS</hw>, e. Adi. <i>Idem ac Piscinalis.</i> Res piscinensis, Lu-
-<sic corr="cilius">ciliHs</sic> <i>apud</i> Festum in Piscina.
+cilius <i>apud</i> Festum in Piscina.
 <hw>PISIDIA</hw>, ae. f. [<gr>Πισιδία</gr>] <i>Regio est in Asia Minori: de qua apud</i>
 Cic. de Diuin. 1, 94 Eademque et Pisidiae causa fuit, et huic nostrae
 Vmbriae: <i>de auguriis loquitur.</i>

@@ -77,7 +77,7 @@ Cantare credas Pegaseium melos.
 <hw>POËTIFĬCVS</hw>, a, um. Adi. [<gr>ποιητοποιὸς</gr>] <i>Quo vsus est</i> Ennius,
 <i>qui</i> Caballinum fontem Poëtificum <i>nominauit.</i>
 <hw>POETELIVS</hw>, <i>gentis Romanae nomen, de quo vid.</i> PETILIVS.
-<hw>POGONIA</hw>, <i>vel</i> <hw type="alt">POGONI[?]AS</hw>, ae. m. [<gr>πωγωνία</gr>] <i>Dici potest</i>
+<hw>POGONIA</hw>, <i>vel</i> <hw type="alt">POGONĬAS</hw>, ae. m. [<gr>πωγωνία</gr>] <i>Dici potest</i>
 <i>Barbatus, Genus cometae.</i> <gr>πώγων</gr> <i>enim barba Graecis dicitur.</i> Plin. 2,
 25 Pogonias vocant, quibus inferiore ex parte in speciem barbae
 longae promittitur iuba. <i>Conf. Gesner. Chrestom.</i> Plin. 12, 6 n. 3.

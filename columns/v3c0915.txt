@@ -20,7 +20,7 @@ equos plectripotentibus.
 <hw>PLECVSA</hw>, ae. f. [<gr>πλέκουσα</gr>] <i>Ornatrix ancilla, a</i> <gr>πλέκειν</gr>. Martial.
 2, 66 Et cecidit sectis icta plecusa comis.
 <hw>PLĒĬĂS</hw>, <i>s. dissyllabice</i> <hw type="alt">PLEIAS</hw>, <i>vel quod fere praeferunt libri</i>
-<i>optimi</i> <hw type="alt">PLĪAS</hw>, <i>et Plur.</i> <hw type="alt">PLEÏADES</hw> <i>s.</i> <hw type="alt">PLĪĂDES</hw> [<gr>Πληὰς,</gr>
+<i>optimi</i> <hw type="alt">PLĪAS</hw>, <i>et Plur.</i> <hw type="alt">PLEÏADES</hw> <i>s.</i> <hw type="alt">PLĪĂDES</hw> [<gr>Πλειὰς,</gr>
 <gr>πληϊὰς</gr>] <i>Sidus, alio nomine</i> Vergiliae <i>dictum. Audiamus primo</i> Scho-
 liasten vet. Germanici in Arato v. 243 Pleiades a pluritate (<gr>πλείονες</gr>)
 Graeci vocant. Latini eo, quod vere exoriantur, Vergilias di-
@@ -42,7 +42,7 @@ Non tulit; ante oculos opposuitque manum.
 <i>Easdem Atlantis ac Pleiones filias enumerat Apollodorus Bibl.</i> 3, 10. Ser-
 uius <i>ad</i> Virg. Georg. 1, 137 Pleiades signum est ante genua Tauri, quod
 ortu suo primae nauigationis tempus ostendit. Vnde Graece Pleiades
-dicuntur, <gr>ἀπὸ τοῦ <sic corr="πλέειν">πλέην</sic></gr>. Latine Vergiliae, a verni temporis signi-
+dicuntur, <gr>ἀπὸ τοῦ πλέειν.</gr> Latine Vergiliae, a verni temporis signi-
 ficatione, quo oriuntur. <i>Iam exempla ponamus, et primo Singularis</i>
 <i>numeri.</i> Ouid. Met. 1, 670 <i>de Mercurio, Maiae filio,</i> Quem lucida partu
 Pleïas enixa est. <i>Sed etiam totum sidus Singulari numero indicatur</i>

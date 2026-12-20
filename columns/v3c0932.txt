@@ -65,10 +65,10 @@ cen vocat.
 <hw>POLLA</hw>, ae. f. [<gr>Πόλλα</gr>] <i>Vxor Lucani Poëtae, cuius meminit</i>
 Stat. Silu. 2, 7, 62 Tu castae titulum, decusque Pollae Iucunda dabis
 allocutione. <i>Paulloque infra eam commendat ab eruditione.</i>
-<hw>POLLEN</hw>, ĭnis. n. <i>vel</i> <hw type="alt">POLLIS</hw>, ĭnis. m. [<gr>γῦρις, παιπάλη</gr>]
+<hw>POLLEN</hw>, ĭnis. n. <i>vel</i> <hw type="alt">POLLIS</hw>, ĭnis. m. [<gr>γύρυς, παιπάλη</gr>]
 <i>Puluis tenuissimus a</i> poliendo, <i>i. leuigando, comminuendo.</i> Ter. Adelph.
 5, 3, 60 Ego istuc videro: atque ibi, fauillae plena, fumi, ac polli-
-nis coquendo sit saxo, et molendo. <i>Marcellus Dioscoridis interpres di-</i>
+nis coquendo sit faxo, et molendo. <i>Marcellus Dioscoridis interpres di-</i>
 <i>cit esse</i> Pollinem, <i>Tenuissimum puluerem magis quam farinam, qualis</i>
 <i>circa molas plerumque et loca, in quibus panis pinsitur, parietibus haerens,</i>
 <i>inuenitur, vnde fit panis omnium infirmissimus.</i> Turis pollen Scribon.

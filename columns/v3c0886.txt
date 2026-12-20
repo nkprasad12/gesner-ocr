@@ -18,7 +18,7 @@ in scenis pilariorum ac ventilatorum, vt ea, quae emiserint, vltro ve-
 nire in manus credas, et qua iubentur decurrere. Pilarium omnium
 eminentissimum <i>ex Fabretti</i> Inscr. 4 p. 25 <i>laudat Burm.</i>
 <hw>PILICRĔPVS</hw>, i. m. <i>Minister aliquis ludentium pila in balneis,</i>
-<i>numerandis credo pilis praefectus, vt <sic corr="hodie">bodie</sic> quoque fieri solet in simili ge-</i>
+<i>numerandis credo pilis praefectus, vt hodie quoque fieri solet in simili ge-</i>
 <i>nere.</i> Seneca Epist. 56 <i>pr. cum enarrat strepitum, quem exaudiat</i> super
 ipsum balneum habitans, Si vero, <i>inquit</i>, pilicrepus superuenerit, et
 numerare coeperit pilas, actum est. <i>In balneis pila ludi, supra vidi-</i>
@@ -96,7 +96,7 @@ Martial. 14, 1 <i>in descriptione Saturnalium,</i> Dumque decent nostrum
 pilea sumta Iouem. <i>de Domitiano.</i> Gell. 7, 4 Pileatos seruos ve-
 num ire solitos, quorum nomine venditor nihil praestaret. Cael.
 Sabin. Iurisperitus scriptum reliquit. <i>Causam indicat Gellius.</i>
-¶ 2 Fileati, <gr>πιλοφόροι</gr> <i>natio Dacica apud</i> Victor. Caes. 13, 3.
+¶ 2 Pileati, <gr>πιλοφόροι</gr> <i>natio Dacica apud</i> Victor. Caes. 13, 3.
 <hw>PILEARIVS</hw>, i. <i>s.</i> <hw type="alt">PILEO</hw>, ōnis. m. <i>Qui pileos conficit.</i>
 <hw>PILO</hw>, āre. <i>ex Graeco</i> <gr>πιλόω</gr> <i>cogo, etiam ductum esse tum</i> pileus <i>in-</i>
 <i>dicat, tum, quae de</i> PILATVS <i>post ponemus sub</i> PILVM. ¶ 2

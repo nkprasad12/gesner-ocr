@@ -1,5 +1,5 @@
 Zostera. <i>Et</i> 6, 9 In Piraeea cum exissem. <i>Et</i> 7, 1 <i>hoc ipsum repe-</i>
-<i>tens</i> E naui egressum in <sic corr="Piraeeum">Piraceum</sic> <i>etc.</i>
+<i>tens</i> E naui egressum in Piraeeum <i>etc.</i>
 <hw>PIRĀTA</hw>, ae. m. [<gr>πειρατὴς</gr>] <i>Nomen latronis secundum quosdam,</i>
 <i>qui primus mare infestauit, a quo omnes spoliatores et praedones,</i> piratae
 <i>dicti sint. Alii forte malint a verbo</i> <gr>πειρᾷν</gr>, <i>tentare, explorare dictos</i>

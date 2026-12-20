@@ -3,7 +3,7 @@
 ¶ 2 <i>Variegatur textoria arte</i>, Laberius <i>apud</i> Petron. 55 Pauo — plu-
 mato amictus aureo Babylonico <i>de pennis quidem sermo, sed cum respectu</i>
 <i>tamen ad artem plumariorum.</i> Lucan. 10, 125 <i>de stratis, i. veste stragula</i>
-<i>luxuriosa</i>, Pars auro plumata nitet; pars ignea cocco, vt mos est,
+<i>luxuriosa</i>, Pars auro plumata nitet; pars ignea <sic corr="cocco">coceo</sic>, vt mos est,
 Phariis miscendi licia telis. Telis, <i>inquam, quod non mutandum in</i> velis.
 Textile <i>enim fuisse plumariorum opus, superiora quoque suadent, et hic</i>
 <i>locus euincit.</i>

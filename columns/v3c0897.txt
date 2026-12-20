@@ -68,7 +68,7 @@ Carm. 2, 579.
 <hw>PISCŌSVS</hw>, a, um. Adi. [<gr>ἰχθυώδης</gr>] <i>Piscibus abundans.</i> Amnis
 piscosus Ouid. Fast. 3, 581. Illic piscoso modo vix educta profundo Mart.
 10, 37. Tagus piscosus Id. 10, 78. Vada piscosa Ouid. de Arte Am. 2, 82.
-<hw>PISCVLENTVS</hw>, a, um. Adi. [<gr><sic corr="ἰχθυόεις">ἰχθυέεις</sic></gr>] Locus pisculentus.
+<hw>PISCVLENTVS</hw>, a, um. Adi. [<gr>ἰχθυόεις</gr>] Locus pisculentus.
 Plaut. Rud. 4, 2, 2 Vbi multi pisces morantur, vel in quo est facile
 piscari. Cato, Fluuium magnum, pulchrum, pisculentum Non. 2, 634.
 Pachinum pisculentissimum Solin. c. 11 (Salm. 5.) Stagna pisculen-
