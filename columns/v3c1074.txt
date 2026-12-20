@@ -86,7 +86,7 @@ bamentum. Cod. Theod. l. vlt. <i>add.</i> Rufin. <i>ap.</i> Hieron. Ep. 63.
 <hw>PROBATĬCA</hw>, ae. f. [<gr>προβατικὴ</gr>] <i>Latine Ouilis dicitur. Erat</i>
 <i>piscina, vbi oues lauari solebant, quum sacerdotes eas litare vellent:</i>
 <gr>πρόβατον</gr> <i>Graece, Latine dicitur ouis. Vtitur</i> Vulg. Ioh. 5, 2.
-<hw>PROBATIOǸ</hw>, i. n. <i>Herba, al.</i> Arnoglossa s. plantago Apul. 1.
+<hw>PROBATION</hw>, i. n. <i>Herba, al.</i> Arnoglossa s. plantago Apul. 1.
 <hw>PROBATORIA</hw>, ae. f. l. 3 Cod. de agent. in reb. Nemo sine
 diuali probatoria, quam codices in sacro nostro scrinio memoriae po-
 siti debeant inserendam accipere, militaribus eiusdem deuotissimae

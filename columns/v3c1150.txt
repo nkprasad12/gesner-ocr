@@ -45,7 +45,7 @@ Cibum satis prouidenter exornare. <i>conf.</i> Plin. Panegyr. 1, 2 <i>et</i> Lac
 cit, ne vel aedificia, <i>etc. Superlat.</i> Cic. de Nat. Deor. 3, 95
 c. 40 Quae de prouidentia deorum ab illis sanctissime et prouidentis-
 sime constituta est.
-<hw>PROVÌDENTIA</hw>, ae. f. [<gr>πρόνοια, προμήθεια</gr>] <i>Prudentia proui-</i>
+<hw>PROVIDENTIA</hw>, ae. f. [<gr>πρόνοια, προμήθεια</gr>] <i>Prudentia proui-</i>
 <i>dendi futura.</i> Cic. in Hortens. . . Id enim sapientis est, prouidere:
 ex quo sapientia appellata est prouidentia. Id. de Inuent. 2, 160
 c. 53 Prouidentia, est per quam futurum aliquid videtur, ante quam

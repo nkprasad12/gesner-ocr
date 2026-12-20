@@ -59,7 +59,7 @@ fossorem immiseris, magnam partem vindemiae decusseris.
 <i>ptis suae virum.</i> Suet. August. c. 19 Luciliique Paulli progeneri sui,
 <i>etc.</i> Modestinus in l. 4 D. de gradibus et affinibus. <i>Conf.</i> Tacit. Hist.
 5, 9, 7. <i>et</i> Nepos 25, 12, 1. Sen. Ep. 21.
-<hw><sic corr="PROGENĔRO">PRO.GENĔRO</sic></hw>, āre. [<gr>παιδοποιέω, παιδοσπορέω</gr>] <i>Generatione ex</i>
+<hw>PROGENĔRO</hw>, āre. [<gr>παιδοποιέω, παιδοσπορέω</gr>] <i>Generatione ex</i>
 <i>se producere.</i> Plin. 11, 16 Fetus quonam modo progenerarent, ma-
 gna inter eruditos et subtilis fuit quaestio. Aquilae non progenerant
 columbam Hor. Carm. 4, 4, 31. <i>Pass.</i> Varro de L. L. 8, 22 Non

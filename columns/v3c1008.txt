@@ -49,7 +49,7 @@ praeiudicatissimus. <i>i. multorum iudiciis praecedentibus laudatissimus, de</i>
 catae auctoritatis ducier: <i>et</i> ex Hieron. epist. 1 ad Galatas Neque vero
 more Pythagorico quidquid responderam rectum putabat, nec sine ra-
 tione praeiudicata apud eum valebat auctoritas.
-<hw>PRAEIVDĪCATIO</hw>, ōnis. f. [<gr>προδιάγνωσις</gr>] <i>Laudatur</i> Quinct.
+<hw>PRAEIVDICATIO</hw>, ōnis. f. [<gr>προδιάγνωσις</gr>] <i>Laudatur</i> Quinct.
 4, 2, 25 Damnari praeiudicatione Senatus. <i>Sed ibi est</i> Praeiudicio.
 <hw>PRAEIVDICIVM</hw>, i, n. [<gr>πρόκριμα</gr>] <i>Iudicium, quod iudicibus</i>
 <i>exemplum praebet ad iudicandum in eadem causa, vel paribus causis: vti</i>

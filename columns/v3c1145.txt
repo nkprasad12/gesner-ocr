@@ -93,7 +93,7 @@ sitate formatae.
 quaedam vel syllaba apponitur ad principium dictionis: vt Gnate, pro
 nate: Tetulit, pro tulit. <i>Ex</i> Donato. <i>Al.</i> Prosthesis. <i>Conf.</i>
 Isidor. 1, 34.
-<hw>PROTHỲME</hw>. Adu. <i>Ex Graeco</i> <gr>προθύμως</gr>. Plaut. Pseud. 5, 1, 23
+<hw>PROTHȲME</hw>. Adu. <i>Ex Graeco</i> <gr>προθύμως</gr>. Plaut. Pseud. 5, 1, 23
 Diem prothyme sumere.
 <hw>PROTHYMIA</hw>, ae. f. [<gr>προθυμία</gr>] <i>Promtitudo, alacritas Latine</i>
 <i>dicitur.</i> Plaut. Stich. 4, 2, 53 Vides benignitates hominum perire et

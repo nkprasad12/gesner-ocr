@@ -16,7 +16,7 @@ clara Priene <i>etc.</i>
 Prienaee Bia, quod plus tibi turba malorum est. Idem Carm. 15, 48.
 <hw>PRIMNESIVS</hw>, Palus ad quem funis nauticus religatur, quem
 alii Tonsillam dicunt. Paullus Festi. <i>Melius</i> Prymnesius, <gr>πρυμνή-</gr>
-<gr>σιος</gr>, a <gr>πρύμνη</gr> <i>Puppis.</i>
+<gr>σιος</gr>, a <gr><sic corr="πρύμνη">πρύμνι</sic></gr> <i>Puppis.</i>
 <hw>PRIMAEVVS</hw>, <hw type="alt">PRIMANVS</hw>, <hw type="alt">PRIMARIVS</hw>, <hw type="alt">PRIMA-</hw>
 <hw type="alt">TES</hw>, <hw type="alt">PRIMITIAE</hw>, <hw type="alt">PRIMIPARA</hw>, <hw type="alt">PRIMIPILVS</hw>, <hw type="alt">PRIMOGENITVS</hw>,
 <hw type="alt">PRIMORDIVM</hw>, <i>etc. vid. mox sub</i> PRIMVS.
@@ -94,7 +94,7 @@ prima Caius in l. Aliquando D. ad Senat. Cons. Velleianum. Fax
 prima noctis Aul. Gell. 18, 1 <i>in fine.</i> Fronte prima, <i>vid.</i> FRONS,
 frontis. Ab Infantia prima Tacit. Ann. 1, 4. Introitu primo
 Plin. 12, 8. Iuuenta prima Plin. 10, 55. Luna prima Varr. de L.
-L. 5, 2. Labes prima mali Virg. Æn. 2, 97. Cic. de Nat. Deor.
+L. 5, 2. Labes prima mali Virg. Aen. 2, 97. Cic. de Nat. Deor.
 1, 20 Hunc censes primis, vt dicitur, Labris gustasse physiologiam, id
 est naturae rationem, qui quidquam quod ortum sit, putet aeternum
 esse posse? <i>Est, inquit Erasmus, Breuiter quippiam attingere. ductum ab</i>

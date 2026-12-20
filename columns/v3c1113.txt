@@ -6,7 +6,7 @@ Standum non esse quis non videt, quae coactus quis metu, quae dece-
 ptus dolo promiserit? Cic. Att. 12, 19 Iam quasi voto quodam et
 promisso me Teneri puto. Trahunt promissa puellas Ouid. de Arte
 Am. 1, 631.
-<hw>PROMISSIO</hw>, ōnis. f. [<gr>ἐγγυὴ, ἐπαγγελία, <sic corr="ὑπόσχεσις">ὑπόχεσις</sic></gr>] <i>Idem.</i> Cic. de
+<hw>PROMISSIO</hw>, ōnis. f. [<gr>ἐγγυὴ, ἐπαγγελία, ὑπόσχεσις</gr>] <i>Idem.</i> Cic. de
 Orat. 3, 203 Promissio, deprecatio, obsecratio. Idem Att. 8, 9
 Cum literis, cum mandatis, cum promissione prouinciae. Auxilii
 promissio Idem Fam. 4, 13. Cic. Philipp. 8, 10 Scelerum promissio,

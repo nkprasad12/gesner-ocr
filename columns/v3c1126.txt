@@ -40,7 +40,7 @@ propinques Augurium. Sil. 2, 281 Mortem licet arma propinquent.
 propinquantes iam amnem Tartanium.
 <hw>PROPIO</hw>, āre. Corpori sinat propiare Oct. Horat. 4.
 <hw>PROPIOR</hw>, <i>vid.</i> PROPE.
-<hw>PROPITIVS</hw>, <i>vel</i> <hw type="alt"><sic corr="PROPICIVS">FROPICIVS</sic></hw>, a, um. Adi. [<gr>ἵλεως, ἵλεος</gr>]
+<hw>PROPITIVS</hw>, <i>vel</i> <hw type="alt">PROPICIVS</hw>, a, um. Adi. [<gr>ἵλεως, ἵλεος</gr>]
 <i>Placidus, fauens; a</i> Prope, <i>et</i> Ito, as, <i>vt quidam aiunt: nam qui fauent,</i>
 <i>prope nos ire consueuerunt, vt ait Sipontinus. Vel dicitur</i> Propitius,
 Prorsus aut proprie pius: <i>aut</i> Porro <i>id est valde</i> pius: <i>auctore</i> Nonio 1,

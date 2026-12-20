@@ -23,7 +23,7 @@ aut clades.
 <hw>PROFLIGĀTOR</hw>, ōris. m. [<gr>κατακοπτὴς</gr>] <i>Prodigus.</i> Tacit.
 Ann. 16, 18, 1 Habebaturque non ganeo et profligator, vt plerique sua
 haurientium, sed erudito luxu.
-<hw>PROFLO</hw>, āre. [<gr>χωνεύω, ἐκπνέω</gr>] <i>Idem quod Flare, et flando</i>
+<hw>PROFLO</hw>, āre. [<gr>χωνεύω, ἐκπνεύω</gr>] <i>Idem quod Flare, et flando</i>
 <i>efficere, vel expellere adeo.</i> Plin. 34, 9 Massa proflatur in primis: mox
 in proflatum additùr tertia portio aeris collectanei, <i>etc.</i> Taurus
 immani proflauit turbine flammas Valer. Argon. 7, 571. Riuos san-
@@ -37,7 +37,7 @@ mnum Virg. Aen. 9, 326 <i>spiritum sonantiorem ducere s. ronchos, in dor-</i>
 <i>menh.</i> Massa Plin. 34, 9.
 <hw>PROFLĀTVS</hw>, ûs. m. [<gr>καταπνοὴ</gr>] <i>Ipse proflandi actus.</i> Columel.
 5, 9 Aestiuo proflatu refrigerentur.
-<hw>PROFLVO</hw>, xi, xum, ĕre. [<gr><sic corr="ἀποῤῥέω">ἀπαῤῥέω</sic>, προῤῥέω</gr>] <i>Fluendo in aper-</i>
+<hw>PROFLVO</hw>, xi, xum, ĕre. [<gr>ἀποῤῥέω, προῤῥέω</gr>] <i>Fluendo in aper-</i>
 <i>tum venire.</i> Plaut. Asin. 4, 1, 51 Quod illa autem simulet quasi gra-
 vedo profluat. Si lacus emissus lapsu et cursu ad mare profluxisset
 Cic. de Diuin. 1, 100 c. 44. Humor profluit Virg. Georg. 4, 25.

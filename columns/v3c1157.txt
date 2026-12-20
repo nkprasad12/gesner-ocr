@@ -52,7 +52,7 @@ tor Eoae Stat. Silu. 2, 4, 25. Ouid. Amor. 2, 6 <i>etiam est epitaphium</i>
 tacus, extremo munus ab orbe datum.
 <hw>PSITTACĪNVS</hw>, a, um. Adi. Scribon. Largus Comp. 27 Colly-
 rium psittacinum a colore ita dictum.
-<hw>PSOADĪCVS</hw>, a, um. Adi. [<gr>ψοαδικὸς</gr>] <i>Qui lumborum dolore affici-</i>
+<hw>PSOADĬCVS</hw>, a, um. Adi. [<gr>ψοαδικὸς</gr>] <i>Qui lumborum dolore affici-</i>
 <i>tur.</i> Cael. Aurel. Tard. 5, 1.
 <hw>PSOALGICVS</hw>, a, um. Adi. [<gr>ψοαλγικὸς</gr>] <i>Laborans lumbis, a</i> <gr>ψόα</gr>
 <i>lumbus, et</i> <gr>ἄλγος</gr> <i>dolor.</i> Theod. Prisc. 2, 34 <i>Male scribitur</i> Psi-
@@ -77,7 +77,7 @@ aceto acri illitis: <i>loquitur de brassicae crispatae viribus: multis quoque</i
 <hw>PSORĬCVS</hw>, a, um. Adi. Psoricum collyrium Scribon. 32. <i>et</i>
 Cels. 6, 6 <i>vbi docet ad oculos scabros collyria.</i> Psoricum medicamentum
 Plin. 34, 12.
-<hw>PSORANTHĔMIS</hw>, ĭdis. f. [<gr>ψωράνθεμις</gr>] <i>Infructuosa herba ros-</i>
+<hw>PSORANTHEMIS</hw>, ĭdis. f. [<gr>ψωράνθεμις</gr>] <i>Infructuosa herba ros-</i>
 <i>marini.</i> Apul. de Herb. c. 779.
 <hw>PSȲCHE</hw>, es. f. [<gr>ψυχὴ</gr>] <i>Anima.</i> Psychen <i>vt formosissimam puel-</i>
 <i>lam sistit</i> Apul. Met. 4. <i>Cuius fabulam allegórice ad animam retulit</i>

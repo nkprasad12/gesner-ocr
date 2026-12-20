@@ -28,7 +28,7 @@ Sublimem rapuit pedibus Iouis armiger vncis. <i>i. Auis armigera: sed</i>
 Ecce autem pauidae virgo de more columbae
 Quae super ingenti circumdata praepetis vmbra
 In quemcunque tremens hominem cadit, <i>etc.</i>
-<i>Nomen habere videntur</i> Praepetes <i>a</i> <gr>προπένεσθαι</gr>, <i>quod est praeuolare.</i>
+<i>Nomen habere videntur</i> Praepetes <i>a</i> <gr><sic corr="προπέτεσθαι">προπένεσθαι</sic></gr>, <i>quod est praeuolare.</i>
 <i>Hae aues a Latinis</i> Magnae <i>vocantur.</i> Plaut. Rud. 3, 4, 65 Teque
 ambustulatum obiiciam magnis auibus pabulum. Aues praepetes,
 <i>inquit</i> Festus, quidam dici aiunt, quia secundum auspicium faciunt.

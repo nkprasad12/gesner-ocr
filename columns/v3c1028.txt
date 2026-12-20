@@ -17,7 +17,7 @@ acetabula, et calculi, in quibus fallacia ipsa delectat. <i>Conuicium in</i>
 <hw>PRAESTIGIĀTRIX</hw>, īcis. f. [<gr>γοητεύτρια</gr>] Plaut. Amph. 2, 2,
 150 Aut pol haec praestigiatrix mulier multo maxima est, <i>etc.</i>
 <hw>PRAESTĬGIAE</hw>, ārum. [<gr>ψηφοπαιξίαι</gr> Cyrilli Lex. <i>it.</i> Praestigiis,
-<gr>παραλογισμοῖς, πανουργίαις</gr> Gloss. Vet. <i>it.</i> <gr>γοητεία, <sic corr="γοήτευμα">γυήτευμα</sic>, θαυματοποιΐα</gr>]
+<gr>παραλογισμοῖς, πανουργίαις</gr> Gloss. Vet. <i>it.</i> <gr>γοητεία, γοήτευμα, θαυματοποιΐα</gr>]
 <i>Delusiones, quae quadam manuum dexteritate aliae videntur, quam re vera</i>
 <i>sint; a</i> praestringendo, <i>quasi</i> Praestrigiae. <i>Secunda breuis est</i> Alcimo
 Au. 5, 471 Praestigiaeque diu nebulosa fraude peractae. Cic. Verr.

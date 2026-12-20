@@ -88,7 +88,7 @@ praespeculata.
 <hw>PRAESTAVRO</hw>, āre. <i>Idem quod Praestruere.</i> Diomed. Materi-
 am praestaurare dicenti. <i>Vid. Voss. Etymol.</i>
 <hw>PRAESTĔGA</hw>, ae. f. [<gr>προστέγιον</gr>] <i>Videtur quibusdam locus, vbi</i>
-<i><sic corr="otii">otit</sic> causa sumus sub tecto tantum, patula reliqua parte tanquam sub por-</i>
+<i>otii causa sumus sub tecto tantum, patula reliqua parte tanquam sub por-</i>
 <i>ticu.</i> Plaut. Pseud. 1, 2, 31 Facite vt offendam parata omnia, vorsa
 praestega, strata, lautaque, coctaque omnia vti sint. <i>Sed al.</i> Prae-
 sterga, <i>vid.</i> Praetersus <i>sub</i> PRAETERGEO.

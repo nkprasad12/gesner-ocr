@@ -25,7 +25,7 @@ lecti erant Paterc. 2, 57, 2. Virg. Aen. 6, 34 Quin protinus omnem
 Perlegerent oculis. Quinctil. in Aegro redemto, Traxerat ex fir-
 mitate mentis magnam protinus et in membra constantiam. Dein-
 ceps, exinde, <i>ait</i> Seruius, Virg. Georg. 4 <i>pr.</i> Protinus aërii mel-
-lis caelestia dona Exsequar. <i>Sed quidni hic quoque sit</i> iam statim?
+lis caelestia dona Exsequar. <i><sic corr="Sed">Sec</sic> quidni hic quoque sit</i> iam statim?
 <i>Sic</i> Hor. Epist. 1, 18, 67 Protinus vt moneam, <i>i. vt statim illud praece-</i>
 <i>ptum subiiciam.</i> Vlpianus, Etenim parui refert protinus libertus
 patrono cogatur dare, an per interpositam fideiussoris vel rei perso-
