@@ -198,3 +198,4 @@
 {"id": "hq-v3c0743-L037", "readings": {"A": "<i>fila in telis figat.</i> Insecti dentes pectine Ouid. Met. 6, 58. Vnci", "B": "<i>fila in telis figat.</i> Infecti dentes pectine Ouid. Met. 6, 58. Vnci"}, "choice": "A", "date": "2026-12-17a"}
 {"id": "hq-v3c0747-L014", "readings": {"A": "testamentariis, furibus, peculatoribus hoc loco disserendum est.", "B": "testamentariis, furibus, peculatoribus hoc loco differendum est."}, "choice": "A", "date": "2026-12-17a"}
 {"id": "smps1-v3c0762-L025", "readings": {"A": "<hw>PENDĬTVR</hw>, <i>Imperf.</i> [<gr>σταθμίζεται</gr>] Plin. 12, 14 Iterumque im-", "B": "<hw>PENDĬTVR</hw>, <i>Impers.</i> [<gr>σταθμίζεται</gr>] Plin. 12, 14 Iterumque im-"}, "choice": "B", "date": "2026-12-17a"}
+{"id": "smps1-v3c0826-L012", "readings": {"A": "Cic. de Inuent. 1, 68 Ergo in hoc quoque iudicio desinite literas legis", "B": "Cic. de Inuent. 1, 68 Ergo in hoc quoque iudicio definite literas legis"}, "choice": "A", "date": "2026-12-20a"}

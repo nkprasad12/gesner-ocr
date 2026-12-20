@@ -16,8 +16,8 @@ perat. Celeritas percipiendi Quinctil. 1, 10. Fructus percipien-
 dus auribus Ouid. Trist. 4, 2, 68. Philosophia oratori necessario
 percipienda Cic. de Orat. 1, 219 c. 51. Voluptas percipienda oculis
 Ouid. ex Pont. 4, 9, 38.
-<hw>PERCEPTVS</hw>, a, um. Partic. [<gr>κατειλημμένος</gr>] Voluptas perce-
-pta breuis Ouid. ex Pont. 1, 2, 55. Philosophorum percepta habere
+<hw>PERCEPTVS</hw>, a, um. Partic. [<gr><sic corr="κατειλημμένος">κατειλημένος</sic></gr>] Voluptas perce-
+pta breuis Ouid. ex Pont. 1, 2, 53. Philosophorum percepta habere
 praecepta Nep. 25, 17, 3.
 <hw>PERCEPTIO</hw>, ōnis. f. [<gr>κατάληψις</gr>] Cic. Off. 2, 12 c. 3 Neque
 agricultura, neque frugum, fructuumque reliquorum perceptio et

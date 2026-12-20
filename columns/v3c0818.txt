@@ -14,7 +14,7 @@ Praeurigas <i>vel</i> praeuricas <i>praefectos</i> vricae <i>s.</i> vrigini <i>e
 <i>bus ignotos;</i> Aurigas <i>autem, qui ex pronuntiandi ratione etiam</i> Origae
 <i>dici potuere, quatuor locis, quibus solis nituntur illi</i> Perorigae, <i>commode,</i>
 <i>et assentientibus libris antiquis, posse legi et intelligi. Huc etiam propen-</i>
-<i>dere videtur Pontedera</i> Epist. <i>50 p. 435 qui tamen in eo a nobis diuersum</i>
+<i>dere videtur Pontedera Epist. 50 p. 435 qui tamen in eo a nobis diuersum</i>
 <i>sentit, quod</i> aurigam <i>ab</i> origa <i>distinguere videtur, illumque ab</i> aurea <i>hunc</i>
 <i>ab</i> orea, <i>freno vtroque, sed diuersi generis, et verbo</i> ago, <i>vel probabilius,</i>
 <i>nomine</i> iugum (<i>et</i> iungo <i>adeo</i>) <i>deriuat. Nobis vt</i> orea <i>et</i> aurea, <i>ita</i> au-
@@ -97,7 +97,7 @@ quod dicendum hic siet, tu quoque perparce nimium.
 <hw>PERPĂRVM</hw>. Adu. [<gr>πολυολίγον</gr>] Cic. Verr. 5 (3) 130 c. 57
 Perparum ex illis magnis lucris ad sese peruenire. <i>Quidam legunt</i> Per-
 paruum.
-<hw>PERPARVVS</hw>, a, um. Adi. [<gr><sic corr="πολύμικρος">παλύμικρος</sic></gr>] Cic. de Legib. 1, 52
+<hw>PERPARVVS</hw>, a, um. Adi. [<gr>πολύμικρος</gr>] Cic. de Legib. 1, 52
 Quae et quum adsunt, perparua sunt: et quamdiu affutura sint, certum
 sciri nullo modo potest. Ciuitas perparua et tenuis Idem Verr. 5, 86
 c. 38 <i>pr.</i> Controuersia Cic. de Legib. 1, 54. Culpa Idem pro

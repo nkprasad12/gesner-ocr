@@ -1,7 +1,7 @@
 <hw>PERFORMATVS</hw>, a, um. Partic. <i>Laudatur</i> Quinctil. Declam.
 62, 7 Performata materia. <i>Sed legendum est</i> Praeformata, <i>et ita ha-</i>
 <i>bent boni codices.</i>
-<hw>PERFŎRO</hw>, āre. [<gr>διατρέω, τρήπτω, περιπηκράω</gr>] <i>Foramine facto</i>
+<hw>PERFŎRO</hw>, āre. [<gr>διατρέω, τρήπτω, περιπεικράω</gr>] <i>Foramine facto</i>
 <i>traiicere.</i> Colum. 5 Sed aliud est ferramentum, quo priores vitem
 perforabant. Cic. Fam. 7, 1 Neque tamen dubito, quin tu ex il-
 lo cubiculo tuo, ex quo tibi Stabianum perforasti, et patefecisti Seia-
