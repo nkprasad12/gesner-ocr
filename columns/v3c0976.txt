@@ -8,7 +8,7 @@ stes Tibul. 1, 1, 73. Intulisti parietibus, tectis et postibus meis
 bellum Cic. pro Domo 60 c. 23. Procumbunt emoti cardine postes
 Virg. Aen. 2, 493. Pulsare postes Ouid. Met. 2, 467. Rece-
 pit clauso poste se Stat. Silu. 4, 1, 44. Apul. Met. 1 p. 107, 16 Re-
-pente impulsu maiore, quam vt latrones crederes, ianuae referantur,
+pente impulsu maiore, quam vt latrones crederes, ianuae reserantur,
 immo vero fractis et euulsis funditus cardinibus prosternuntur. <i>De-</i>
 <i>inde</i> p. 108, 22 Fores ad pristinum statum resurgunt, cardines ad fora-
 mina resident, postes ad repagula redeunt: <i>pro eo, quod debebat</i> re-
@@ -32,7 +32,7 @@ stulionem postulare, id est, ciuem fortissimum eodem mitti. <i>Turne-</i>
 fortissimum <i>adumbrare vult. In</i> postulione <i>autem nullum figurae inuo-</i>
 <i>lucrum huius significationis reperias. Haec Turnebus.</i>
 <hw>POSTLATVS</hw>, <i>vid.</i> POSTFERO.
-<hw>POSTLIMINIVM</hw>, i. n. [<gr>ὑποστροφή</gr>] <i>ex</i> Post <i>et</i> Limen <i>compo-</i>
+<hw>POSTLIMINIVM</hw>, i. n. [<gr>ὑποστροφὴ</gr>] <i>ex</i> Post <i>et</i> Limen <i>compo-</i>
 <i>nitur.</i> Paullus, De captiuis, et de postliminio, l. Postliminium, Post-
 liminium est ius amissae rei recipiendae ab extraneo, et in statum pri-
 stinum restituendae, inter nos ac liberos populos, regesque, legibus

@@ -4,7 +4,7 @@ queris spumas, pompile nitentes Ouid. Hal. v. 101. <i>Add.</i> Plin. 9, 29.
 <i>Add.</i> Id. 9, 15. <i>et</i> 32, 11.
 <hw>POMPONIA</hw> <i>gens Romae, e qua v. g.</i> Pomponia [<gr>Πομπωνία</gr>]
 <i>Mater Scipionis, a Ioue in anguem mutato compressa. Vid.</i> Sil. 13, 670.
-<i>Item</i> <sic corr="Pomponius">Poniponius</sic> Atticus, <i>nobilis Eques Romanus, excellenti ingenio, et</i>
+<i>Item</i> Pomponius Atticus, <i>nobilis Eques Romanus, excellenti ingenio, et</i>
 <i>amicus Ciceronis in primis: vnde</i> Atticus Ciceronis <i>est appellatus. Ha-</i>
 <i>bemus vitam eius a Nepote scriptam. Est etiam, vt alios taceamus, nobilis</i>
 Pomponius Secundus <i>Consularis, Poëta tragicus, Plinii maioris ami-</i>

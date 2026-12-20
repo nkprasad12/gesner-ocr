@@ -94,7 +94,7 @@ nomine accepto a Claudii Caesaris liberto, <i>vt ait</i> Plin. 31, 2.
 <i>dem</i> Plin. 5, 20. <i>Est item</i> Posidium Ioniae promontorium, cum
 oppido eiusdem nominis, quod olim Branchidarum, et postea Di-
 dymaei Apollinis oraculum fuit appellatum Plin. 5, 29.
-<hw>POSIDONIA</hw>, ae. f. [<gr>Ποσειδωνία</gr>] Oppidum in litore Lucaniae,
+<hw>POSIDONIA</hw>, ae. f. [<gr><sic corr="Ποσειδωνία">Ποσειδονία</sic></gr>] <i>Oppidum in litore Lucaniae,</i>
 postea Paestum appellatum Plin. 3, 5. <i>Troezen quoque Peloponnesi</i>
 <i>vrbs eo nomine appellata est, quod</i> <gr>τῷ Ποσειδῶνι</gr>, <i>id est Neptuno sacra</i>
 <i>esset.</i> Strab. 8.

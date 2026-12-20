@@ -69,7 +69,7 @@ Valer. 1, 4 Porriginosum caput.
 <hw>PORRĬMA</hw>, ae. f. [<gr>Πόῤῥιμα</gr>] <i>Soror, siue comes Carmentae matris</i>
 <i>Euandri.</i> Ouid. Fast. 1, 633
 Porrima placatur, Postuentaque siue sorores
-Siue fugae comites, <sic corr="Maenali">Maeuali</sic> Nympha, tuae
+Siue fugae comites, Maenali Nympha, tuae
 Altera quod porro fuerat cecinisse putatur
 Altera versurum postmodo quidquid erat.
 <i>Probabiliora de his sororibus</i> Varro <i>apud</i> Gell. 16, 16.

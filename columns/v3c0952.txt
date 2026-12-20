@@ -22,7 +22,7 @@ tractus, cum illa saltatrice tonsa, Senatum Reipublicae occasum atque
 interitum lugere vetuisti. Tepidae Martial. 1, 125. Cic. in
 Pison. 13 Et quum isto ore foetido teterrimam nobis popinam inhalasses.
 Ambulare per tabernas, Latitare per popinas Adrian. Imp. ap. Spart. c. 16.
-<hw>POPĪNO</hw>, ōnis. m. [<gr>λαφίστιος, ἄσωτος</gr>] <i>Qui in popinis versatur,</i>
+<hw>POPĪNO</hw>, ōnis. m. [<gr>λαφύστιος, ἄσωτος</gr>] <i>Qui in popinis versatur,</i>
 <i>et heluatur.</i> Suet. de Clar. Grammat. 15 Lurconem, et nebulonem, po-
 pinonemque appellans, et vita scriptisque monstrosum. Hor. Serm.
 2, 7, 39 Imbecillus, iners: sim quiduis, adde popino. Popino, Ta-
@@ -41,7 +41,7 @@ tabernarios. <i>Vid.</i> Lamprid. in Alex. c. 49. <i>et Casaub. ad</i> c. 33.
 <hw>POPINĀLIS</hw>, e. Adi. [<gr>καπηλικὸς</gr>] <i>Quod ad popinam spectat.</i>
 Columel. 8, 16 Iam enim celebres erant deliciae popinales, quum ab
 mari deferrentur viuaria. Luxuria popinalis Apul. Met. 8 <i>pr.</i>
-<hw>POPLES</hw>, ïtis. m. [<gr>ἰγνὶς, ἰγνύα</gr>] <i>Pars opposita genu. Dicta vi-</i>
+<hw>POPLES</hw>, ĭtis. m. [<gr>ἰγνὶς, ἰγνύα</gr>] <i>Pars opposita genu. Dicta vi-</i>
 <i>deri potest, quod post s. retro</i> plicetur <i>et curuetur: Sed prima corripitur a</i>
 Lucret. 4, 950 Brachia palpebraeque cadunt poplitesque cubanti.
 Columel. 6, 12 Si dolore neruorum claudicat, oleo et sale genua, po-

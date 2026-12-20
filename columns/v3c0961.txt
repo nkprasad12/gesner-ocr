@@ -27,7 +27,7 @@ as quasdam a medio intestino vsque ad portas iecoris. Venam por-
 tae <i>vulgus vocat, vel</i> Venas portarum. Portam <i>pro Femineis genita-</i>
 <i>libus dici volunt</i> Prop. 4, 8, 48 Cantabant surdo, nudabant pectora cae-
 co. Lanuuii ad portas, hei mihi, solus eram. <i>Sed refellerunt</i>
-<i>viri docti spurcum commentum. <sic corr="vid.">via.</sic> Brouckh. Neque tamen non in obsce-</i>
+<i>viri docti spurcum commentum. vid. Brouckh. Neque tamen non in obsce-</i>
 <i>nis est</i> Porta. Catull. 15 <i>extr.</i> Quem attractis pedibus patente porta
 Percurrent raphanique mugilesque. <i>Et</i> Priap. 52 Porta te faciet pa-
 tentiorem: <i>quamquam hic cum</i> porta <i>tantum comparatur</i> <gr>ὁ πρωκτός</gr>.
@@ -41,7 +41,7 @@ induceret, parte alia portam Temenitida adiret Annibal <i>etc.</i> Liu. 25,
 24. Prope hexapylon est portula magna vi refringi coepta. Aperi-
 tur portula Liu. 25, 9.
 <hw>PORTELLA</hw>, ae. f. <i>Aliud</i> Dimin. Gloss. Lat. Gr. Portella,
-<gr>θυμοπύλιον</gr>.
+<gr>ῥυμοπύλιον</gr>.
 <hw>PORTARIVS</hw>, i. m. <i>Ianitor.</i> Vulg. Interpr. 2 Reg. 7, 11.
 <hw>PORTENDO</hw>, di, tum, ĕre. [<gr>προσημαίνω, ἐπισημαίνω, προφαίνω</gr>]
 Porro, <i>hoc est e longinquo, certe ante</i> tendere, <i>praedicere, praemon-</i>

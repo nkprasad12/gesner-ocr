@@ -89,7 +89,7 @@ haurire. Idem 5, 8.
 <hw>PRACTICVS</hw>. Adi. <i>vid.</i> PRAXIS.
 <hw>PRACTORES</hw>, [<gr>πράκτορες</gr>] in Nouellis Iustiniani <i>sunt Exacto-</i>
 <i>res tributorum. Suidas,</i> <gr>Φορολόγος ὁ τὰς εἰσφορὰς συλλέγων, οὓς πράκτορας</gr>
-<gr>καλεῖν ἔθος τοῖς πολλοῖς</gr>.
+<gr>καλεῖν ἔθος τοῖς πολλοῖς.</gr>
 <hw>PRAE</hw>. [<gr>πρὸ</gr>] Praepositio, <i>Ablatiuo Casui seruit, significat Ante.</i>
 Liu. 1, 7 Prope Tiberim fluuium, qua prae se armentum agens nan-
 do traiecerat. Lucret. 4, 287 Prae se propellere. <i>Aliquando ab-</i>

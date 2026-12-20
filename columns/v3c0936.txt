@@ -26,7 +26,7 @@ caestibus Senec. Med. 2. Polluces <i>etiam pro Pollux.</i> Plaut. Bacch.
 4, 8, 53 Castor, Polluces, Mars, <i>etc.</i> Varr. de L. L. 4, 20 p.
 20, 26 <gr>Πολυδεύκης</gr> Polluces, non vt nunc Pollux. <i>Vid.</i> Seru. <i>ad</i>
 Virg. Georg. 3, 89.
-<hw>POLVBRVM</hw>, <i>vel</i> <hw type="alt">POLLVBRVM</hw>, i. n. [<gr>πυδάνιπτρον</gr> Gloss. Lat.
+<hw>POLVBRVM</hw>, <i>vel</i> <hw type="alt">POLLVBRVM</hw>, i. n. [<gr>ποδάνιπτρον</gr> Gloss. Lat.
 Gr.] Vas pelluuium, quod nos peluim vocamus, <i>inquit</i> Festus. Non. 15, 11
 Polubrum, quod Graeci <gr>χέρνιβα</gr>, (<i>in quo manus lauantur</i>) nos trullam
 vocamus. Liuius, Argenteo polubro, et aureo gutto. Fabius
