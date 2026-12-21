@@ -27,7 +27,7 @@ Rota <i>pro rotatione et circumactu. Sic etiam</i> Prop. 3, 4, 26 Staminea
 rhombi ducitur ille rota. <i>Sic</i> Fortunae rota <i>etiam videtur accipienda</i>
 <i>apud</i> Cic. Pison. 22 c. 10 Ne tum quidem cum illum suum saltatorium
 versaret orbem, fortunae rotam pertimescebat. <i>Sic apud Hesych.</i> <gr>ῥόμβῳ</gr>
-<gr>περιφορᾷ, κινήσει.</gr> <i>Respicit ad Appollon. Rhod.</i> Argon. 1, 1139. <i>vbi conf.</i>
+<gr>περιφορᾷ, κινήσει.</gr> <i>Respicit ad <sic corr="Apollon.">Appollon.</sic> Rhod.</i> Argon. 1, 1139. <i>vbi conf.</i>
 <i>Schol.</i> Versa rota Fortunae ante vesperum potest esse miserrimus
 Ammian. 26, 25. ¶ 2 Rota, <i>pro Solis orbe a Latinis vsur-</i>
 <i>patur, sicut</i> <gr>δίσκος</gr> <i>pro eodem a Graecis.</i> Sidonius . . . Inde patefecit ra-

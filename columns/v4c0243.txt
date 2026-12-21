@@ -93,7 +93,7 @@ Sustentare ruentem Virg. Aen. 10, 338. Nilus Idem Georg. 4, 292.
 Fulcire ruentem Sil. 11, 234.
 <hw>RVTVS</hw>, a, um. Partic. Pass. <i>cuius vsus praesertim, et forte solus</i>
 <i>est, in formula</i> ruta caesa, <i>quam ita interpretantur cum</i> Scaeuola <i>suo ICti</i>
-<sic corr="l.">i.</sic> 66 D. de contrah. emtion. Quae neque aedium, neque fundi sunt.
+l. 66 D de contrah. emtion. Quae neque aedium, neque fundi sunt.
 <i>Et</i> l. 241 de V S. Quae terra non tenerentur, quaeque opere structili
 tectorioue non continerentur. Festus Ruta caesa dicuntur, quae ven-
 ditor possessionis sui vsus gratia concidit, ruendo contraxit. <i>Prioris</i>

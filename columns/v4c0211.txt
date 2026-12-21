@@ -45,7 +45,7 @@ quod postea semper humor descendit <gr>ῥυάδα</gr> Graeci vocant.
 <hw>RHYNTON</hw>, (<i>quod primis fere editoribus placuit, s. vt post emen-</i>
 <i>datum est</i>) <i>seu</i> <hw type="alt">RHINTON</hw>, [<gr>Ῥίντων</gr>] <i>Poëta hilaro tragoedus pa-</i>
 <i>tria Tarentinus, cuius versum citat</i> Cic. Att. 1 <i>extr.</i> Nam vt ait Rhin-
-ton, vt quinor, <gr>Οἱ μὲν παρ᾽ οὐδέν εἰσιν, οἷς δ᾽ οὐδὲν μέλει.</gr> Mihi vero
+ton, vt <sic corr="opinor">quinor</sic>, <gr>Ὁι μὲν παρ᾽ οὐδέν εἰσιν, οἷς δ᾽ οὐδὲν μέλει.</gr> Mihi vero
 vt inuideant piscinarii nostri. <i>Hortensium et Lucullum in primis tan-</i>
 <i>git. Huc allusisse putatur, agens de piscinis</i> Varro de R. R. 3, 3, 9
 Quis contra nunc Rhinton non dicit sua nihil interesse, vtrum his

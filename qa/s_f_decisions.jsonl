@@ -239,3 +239,6 @@
 {"id": "hq-v4c0187-L026", "readings": {"A": "<hw>RESTIO</hw>, īui, ītum, īre. <i>est, Ad reserendum, laborandum, colen-</i>", "B": "<hw>RESTIO</hw>, īui, ītum, īre. <i>est, Ad referendum, laborandum, colen-</i>"}, "choice": "A", "date": "2026-12-21d"}
 {"id": "smps1-v4c0168-L007", "readings": {"A": "<i>Conf.</i> Isidor. 9, 8. Repudium Verrius ait dictum quod sit ob rem", "B": "<i>Conf.</i> Isidor. 9, 8. Repudium Verrius ait dictum quod fit ob rem"}, "choice": "B", "date": "2026-12-21d"}
 {"id": "smps1-v4c0186-L041", "readings": {"A": "dotal. Si eundem fundum Titio reddiderit sine restauratione seruitutis.", "B": "dotal. Si eundem fundum Titio reddiderit <sic corr=\"sine\">fine</sic> restauratione seruitutis."}, "choice": "A", "date": "2026-12-21d"}
+{"id": "hq-v4c0198-L050#s1", "readings": {"A": "siet", "B": "fiet"}, "choice": "A", "date": "2026-12-21e"}
+{"id": "hq-v4c0232-L032", "readings": {"A": "officulo, quod sit in dextro latere, in aquam feruentem deiecto re-", "B": "ossiculo, quod sit in dextro latere, in aquam feruentem deiecto re-"}, "choice": "B", "date": "2026-12-21e"}
+{"id": "hq-v4c0242-L057", "readings": {"A": "<i>quae verba statim damus in</i> RVMPOTINETVM. <i>Sed</i> Plin. 14, 1 f. 3 <i>vi-</i>", "B": "<i>quae verba statim damus in</i> RVMPOTINETVM. <i>Sed</i> Plin. 14, 1 s. 3 <i>vi-</i>"}, "choice": "B", "date": "2026-12-21e"}

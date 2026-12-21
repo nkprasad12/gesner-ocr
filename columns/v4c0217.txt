@@ -4,7 +4,7 @@ culari, <i>i. per rimam.</i>
 quitatis indagatione rimator. Morum Cassiodor. Varr. 3, 6.
 <hw>RIMABVNDVS</hw>, a, um. <i>Intente contemplans.</i> Apul. Met. 2
 p. 116 Dum haec identidem rimabundus eximie delector.
-<hw>RINGO</hw>, rictum, ĕre.[<gr>σήρω</gr>] <i>vel certius</i>, <hw type="alt">RINGOR</hw>, ĕris. Deponens :
+<hw>RINGO</hw>, rictum, ĕre.[<gr>σήρω</gr>] <i>vel certius,</i> <hw type="alt">RINGOR</hw>, ĕris. Deponens:
 <i>Os torquere, vt dentes appareant, quod canes faciunt latraturi, vel quum</i>
 <i>ex ira in rugas deducunt os. Hinc</i> Ringi, Irasci, et tacitum stoma-
 chari, <i>vt ait</i> Donatus. Ter. Phorm. 2, 2, 27 Quum ille et cura et

@@ -42,7 +42,7 @@ tior exitus.
 <hw>ROBORASCO</hw>, ĕre. Naeuius <i>apud</i> Nonium 2, 368 Cuius vox gal-
 lulascit, eius iam ramus roborascit, <i>i. nerui rigere in Venerem</i>
 <i>incipiunt.</i>
-<hw>ROBORARIVM</hw>, i. n. [<gr><sic corr="παράδεισος">παρώδεισος</sic></gr>] <i>Audiamus</i> Gell. 2, 20 Ro-
+<hw>ROBORARIVM</hw>, i. n. [<gr>παράδεισος</gr>] <i>Audiamus</i> Gell. 2, 20 Ro-
 boraria aliquot Romae doctos viros dicere audiui id significare, quod
 nos viuaria dicimus, appellataque esse a tabulis roboreis, quibus se-
 pta essent — <i>Ponit deinde verba</i> Scipionis — Vbi agros optime
