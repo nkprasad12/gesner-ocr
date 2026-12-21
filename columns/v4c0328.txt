@@ -98,7 +98,7 @@ componantur. <i>De hoc genere vid. Rittershusius l. c. Voss. de Histori-</i>
 concussionib. Aduocator. ¶ 5 <i>Denique propter quorundam</i>
 <i>mores, iniuriae et contumeliae nomen factum est</i> Scholasticus, <i>non apud</i>
 <i>Graecos modo v. g. Epictetus Arriani 1, 11 vocat</i> <gr>ζῶον, οὗ πάντες καταγε-</gr>
-<gr>λῶσι</gr>, <i>et 3, 26</i> <gr>Ἆρον ἐκεῖνα τὰ τῶν σχολαστικῶν καὶ τῶν μωρῶν·</gr> <i>et Hiero-</i>
+<gr>λῶσι</gr>, <i>et 3, 26</i> <gr>Ἆρον <sic corr="ἐκεῖνα">ἐυκεῖνα</sic> τὰ τῶν σχολαστικῶν καὶ τῶν μωρῶν·</gr> <i>et Hiero-</i>
 <i>clis facetiae sunt de ridiculo</i> Scholasticorum <i>stupore narratiunculae : sed</i>
 <i>ita etiam accipit illa</i> Apuleiana Fotis Metam. 2 p. 119 8 Heus tu scho-
 lastice <i>etc. Nec, puto, aliud voluit</i> Petronii Trimalchio c. 39 <i>cum tri-</i>

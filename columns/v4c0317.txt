@@ -20,7 +20,7 @@ los <i>volunt esse tibias, quas Germani</i> Schalmeyen <i>vocant, quod nomen po-
 riorum Theatri: <i>aut</i> <hw type="alt">SCABELLARII</hw>, <i>vt in Doniano lapide</i> p. 325,
 42. <i>legendum contendit Gorius, videntur artifices rythmici et saltatores,</i>
 <i>qui motus illos decoros sonorosque ederent.</i>
-<hw>SCANDÅLVM</hw>, i. n. [<gr>σκάνδαλον, πρόσκομμα</gr>] <i>Graeca vox est,</i>
+<hw>SCANDĂLVM</hw>, i. n. [<gr>σκάνδαλον, πρόσκομμα</gr>] <i>Graeca vox est,</i>
 <i>quam</i> Offendiculum, <i>vel offensionem dicas. Vox religionis nostrae</i>
 <i>propria, etc. Vtuntur tamen antiquissimi, vt</i> Tertull. de Virg. ve-
 land. c. 3. <i>et alibi saepe.</i> Vulg. Exod. 32, 33.

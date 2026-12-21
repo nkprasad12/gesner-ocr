@@ -102,5 +102,5 @@ de Diaeta c. 9.
 <i>pellauit.</i> Catull. 63, 357 Testis erit magnis virtutibus Vnda Scaman-
 dri. Parui Scamandri frigida flumina Hor. Epod. 13, 14.
 <hw>SCAMANDRIA</hw>, ae. f. [<gr>Σκαμάνδρια</gr>] <i>Vrbs parua, a portu Ili-</i>
-<i><sic corr="ensi">əusi</sic> parum remota.</i> Plin. 4, 30.
+<i>ensi parum remota.</i> Plin. 4, 30.
 <hw>SCAMANDRVS</hw>, i. m. [<gr>Σκάμανδρος</gr>] <i>Hectoris et Andromaches</i>

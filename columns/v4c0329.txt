@@ -50,7 +50,7 @@ vitate Dei.
 <i>citur 2, 76. i. Vmbrae indagatorium.</i> <i>Est autem</i> Solarium, <i>quo hodie</i>
 <i>vtimur, ad horas aequales aequinoctialesque colligendas : antiqui autem</i>
 <i>multum operosiore ac difficiliore, ad inaequales et temporales.</i> Alii Scio-
-thericon <i>legunt apud Plinium, vel</i> Scioptericon.
+thericon <i>legunt apud Plinium, vel</i> Sciotericon.
 <hw>SCIATHERAS</hw>, ae. m. <i>siue</i> <hw type="alt">SCIOTHERON</hw>, i. n. [<gr>σκιαθή-</gr>
 <gr>ρας ἢ σκιόθηρον</gr>] <i>Instrumentum gnomonicum, quo vmbras indagamus.</i>
 Vitruu. 1, 6 p. 13 Collocetur ad libellam marmoreum amussium, aut

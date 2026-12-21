@@ -18,7 +18,7 @@ screatus, tussis, <i>etc. amantis indicia. De Neronis circa screatum diligen-</i
 <hw>SCRIBA</hw>, <i>vid.</i> SCRIBO.
 <hw>SCRIBLĪGO</hw>, <i>vid.</i> STRIBLIGO.
 <hw>SCRIBLĪTA</hw>, <i>s.</i> <hw type="alt">STRIBLITA</hw>, ae. f. <i>Genus cibi appellatum,</i>
-<i>vt quidem volunt, quibus</i> striblita <i>placet, a</i> <gr>στρέφω</gr> (<i>vid.</i> STREBOLA <i>s.</i>
+<i>vt quidem volunt, quibus</i> striblita <i>placet, a</i> <gr>στράφω</gr> (<i>vid.</i> STREBOLA <i>s.</i>
 STRIBVLA) <i>torqueo, vnde et</i> Tortae <i>nostrae: quod in circuitu ad re-</i>
 <i>stis modum torqueretur. Sed cum</i> Scriblita <i>magno consensu sit in libris</i>
 Catonis, Petronii, Plauti: <i>malunt alii</i> Scriblitam <i>veluti</i> scribillitam

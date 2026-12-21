@@ -27,7 +27,7 @@ Nunquam plures scapo quam vicenae. <i>Etiam hic cogitanda est</i>
 <i>mile telae linteae vel laneae, quod in bacillum deinde conuoluitur, et sic</i>
 <i>formam cylindri accipit. Hinc apparet, cur</i> scapus chartae <i>vulgo</i>
 <i>dicatur, hodie, qui Germanis</i> liber, manus <i>autem Gallis est, vid. Scal.</i>
-<i>Auson. Lect. 2, 31. Salmas. ad Vopisc. p. 699 Hack. vid.</i> CHARTA.
+<i>Auson. Lectt. 2, 31. Salmas. ad Vopisc. p. 699 Hack. vid.</i> CHARTA.
 ¶ 5 Scapi, <i>Instrumenta textoris, vel quorum pulsu tela coarctatur et</i>
 <i>condensatur, vel quibus inuoluta sunt fila, apud</i> Lucret. 5, 1352 Insu-
 bula, ac fusi, radii, scapique sonantes: <i>illud Lambinus in locum tuetur,</i>
@@ -38,7 +38,7 @@ bula, ac fusi, radii, scapique sonantes: <i>illud Lambinus in locum tuetur,</i>
 <hw>SCAPVLVM</hw>, <i>s.</i> <hw type="alt">SCAPOLVM</hw>, <i>in</i> Gl. Isid. <i>est</i> fustis longus.
 <i>Barth. Adu. 55, 9</i> Scapulium <i>legi vult; quod probat Reines. V. L. 1, 8</i>
 <i>extr. p. 29. et firmat loco Chronici Constantinop. ap. Meurs. Glossar. p. 636</i>
-<gr>Φέρουσα ἐπὶ τῶν ὤμων σκαπέλιον, καὶ πτύον ἐν τῇ χειρί:</gr> <i>vt sit flagellum tri-</i>
+<gr>Φέρουσα ἐπὶ τῶν ὤμων σκαπούλιον, καὶ πτύον ἐν τῇ χειρί</gr>: <i>vt sit flagellum tri-</i>
 <i>turantium, fustis breuis et crassior alligatus ad longurium, excu-</i>
 <i>tiendis granis.</i>
 <hw>SCAPOSOLIDVS</hw>. <i>Fecerunt monstrosum nomen ex illo</i> Apul. de Herb.

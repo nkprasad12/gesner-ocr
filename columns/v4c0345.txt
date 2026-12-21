@@ -30,7 +30,7 @@ multumque scriptitarit, etiam si vehementissime se in his subitis di-
 ctionibus exercuerit, consequetur. <i>Conf.</i> Ibid. 2 c. 23. Ora-
 tiones Cic. in Bruto c. 46. <i>Add.</i> Gell. 11, 8. Lactant. 1, 6.
 Macrob. Sat. praef.
-<hw>SCRIPTIO</hw>, ōnis. f. [<gr>συγγραφὴ, σημειώσις</gr>] <i>Actus scribendi.</i>
+<hw>SCRIPTIO</hw>, ōnis. f. [<gr>συγγραφὴ, <sic corr="σημείωσις">συμειώσις</sic></gr>] <i>Actus scribendi.</i>
 Varro <i>apud</i> Nonium 2, 807 Auarus foenerator spe lucri rem scriptio-
 ne duplicarat. <i>Add.</i> Idem 8, 16. Nulla res tantum ad di-
 cendum proficit, quantum scriptio Cic. de Cl. Orat. c. 24. Idem

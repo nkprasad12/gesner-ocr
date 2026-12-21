@@ -50,7 +50,7 @@ media sit licet ille via. ¶ 2 <i>Ventus Caurus, spirans a</i>
 <i>saxis Scironiis haud procul Athenis.</i> Sen. Quaest. Nat. 5, 17 Athe-
 nas infestat, Sciron. <i>vid. et Dalechamp. ad</i> Plin. 2, 47.
 <hw>SCIRONIVS</hw>, a, um. Adi. Scironia saxa, [<gr>Σκειρωνίδες πέτραι</gr>]
-<i>Scopuli non procul Megeris et Athenis, de quibus Strabo 9. Post Crom-</i>
+<i>Scopuli non procul <sic corr="Megaris">Megeris</sic> et Athenis, de quibus Strabo 9. Post Crom-</i>
 <i>myonam igitur Scironides Atticis finibus imminent petrae, iuxta mare</i>
 <i>transitum non relinquentes. Super eas autem via est in Atticam atque</i>
 <i>Megara ab Isthmo ducens. Adeo autem magis ac magis via petris</i>

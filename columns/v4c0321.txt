@@ -23,7 +23,7 @@ est, teque non piget, Scazon, <i>etc. alloquitur epigramma suum hoc versu</i>
 <i>scriptum. Sic</i> 7, 25 Apollinarem conueni meum, Scazon. Plin.
 Epist. 5, 11 Caue, ne illos libellos, quos tibi hendecasyllabi nostri
 blanditiis elicere non possunt, conuicio Scazontes extorqueant.
-<hw>SCELĔTVS</hw>, i. m. [<gr>σκελετὸς</gr> Vet. Gl.] <i>Vt <sic corr="finiunt">siniunt</sic> post Galenum medici,</i>
+<hw>SCELĔTVS</hw>, i. m. [<gr>σκελετὸς</gr> Vet. Gl.] <i>Vt finiunt post Galenum medici,</i>
 <i>omnium humani corporis ossium commissorum et colligatorum coordinatio:</i>
 <i>quare libros suos de ossibus</i> <gr>περὶ σκελετοῦ</gr> <i>veteres inscribebant. Hinc accu-</i>
 <i>satus est</i> Apuleius Apol. p. 313 <i>fin.</i> Sigillum habere ad magica maleficia
@@ -84,7 +84,7 @@ virtus Sen. Herc. Fur. 251. Regia res, scelus est Ouid. Fast.
 6, 595. Saeuum scelus Lucan. 7, 766. O semper Timidum
 scelus! Stat. Theb. 2, 690. Non Vsitatum scelus Sen. Phoen. s. 2.
 ¶ 3 <i>Verba:</i> Abesse ab aliquo scelere, <i>vid.</i> ABSVM. Ouid. Fast.
-3, 510. Abuti scelere, <i>vid.</i> ABVTOR. Abuti scelere et
+3, 310. Abuti scelere, <i>vid.</i> ABVTOR. Abuti scelere et
 perfidia ad alicuius exitium, <i>vid.</i> ABVTOR. Accepi scelus maius
 pretium sceleris Sen. Phoen. s. 1. Addere scelus in scelus, <i>vid.</i>
 ADDO. Admittere scelus Hor. Serm. 2, 3, 212. Affluere scelere
