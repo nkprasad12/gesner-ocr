@@ -39,7 +39,7 @@ alta Chionem deducere sella.
 <hw>SELLARIŎLVS</hw>, a, um. Dimin. [<gr>ἑδραϊκὸς</gr>] Martial. 5, 71 In
 sellariolis vagus popinis. <i>In quibus desident homines ignaui ad libidi-</i>
 <i>nem et luxum.</i>
-<hw>SELLISTERNIVM</hw>, i. n. [<gr>σελλάστρωσις</gr> Gloss. Gr. Lat.] <i>Caeri-</i>
+<hw>SELLISTERNIVM</hw>, i. n. [<gr>σελλάστροσις</gr> Gloss. Gr. Lat.] <i>Caeri-</i>
 <i>monia publica, quae cum</i> lectisternio, <i>conuenit, v. v. DI enim accumbunt,</i>
 <i>his lecti sternuntur: assident Deae, in sellis.</i> Festus ait, Solla sternere
 dicuntur, qui sellisternium habent. <i>al.</i> sollisternium.
@@ -99,4 +99,4 @@ meles Tibul. 3, 4, 45.
 <hw>SEMELEIVS</hw>, a, um. Adi. [<gr>Σεμελήϊος</gr>] <i>Bacchi epitheton. vt</i>,
 Thyoneus Semeleius Hor. Carm. 1, 17, 23. Proles Semeleia Ouid.
 Met. 5, 329.
-<hw>SEMEN</hw>, ĭnis. n. [<gr>σπέρμα, γόνος, γονή, θορὸς</gr>] <i>a Sero, quasi Seri-</i>
+<hw>SEMEN</hw>, ĭnis. n. [<gr>σπέρμα, γόνος, γονὴ, θορὸς</gr>] <i>a Sero, quasi</i> Seri-
