@@ -37,7 +37,7 @@ vulgo <i>Reuerberatio</i> dicitur Plin. 5, 5. Repercussus ventorum Idem
 5, 9. Repercussu vox intumescit Tacit. Germ. 3, 2.
 <hw>REPERCVSSIO</hw>, ōnis. f. Sen. Nat. Quaest. 7, 19 Per repercus-
 sionem vicinorum siderum. <i>conf.</i> Vlp. Dig. t. 2 l. 17 §. 2.
-<hw>REPERCVSSIBILIS</hw>, e. Adi. <i>Vt</i>, Repercussibilis vsus Cael.
+<hw>REPERCVSSIBĬLIS</hw>, e. Adi. <i>Vt</i>, Repercussibilis vsus Cael.
 Aurel. Tard. 1, 1. Repercussibilis sphaera Idem ibid. 3, 6.
 <hw>REPĔRIO</hw>, repĕri, <i>vel Poëtice</i>, reppĕri, repertum, ire. [<gr>εὑρίσκω</gr>]
 <i>Idem quod inuenire siue casu, siue quaesitum : cognatum verbo</i> Aperire,

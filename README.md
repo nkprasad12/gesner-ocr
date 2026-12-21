@@ -5,10 +5,10 @@ Diplomatic digital edition of Johann Matthias Gesner, *Novus Linguae et Eruditio
 ## Progress Summary
 
 - **Total dictionary columns**: 4,962
-- **Processed (`columns/`)**: 3,784 (3,504 human-reviewed + 280 awaiting review)
+- **Processed (`columns/`)**: 3,784 (3,554 human-reviewed + 230 awaiting review)
 - **Missing scans**: 26
 - **Remaining**: 1,152
-- **Exported at**: 2026-12-21T14:48:17Z
+- **Exported at**: 2026-12-21T15:03:25Z
 
 ## Directory Layout
 

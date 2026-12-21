@@ -60,7 +60,7 @@ Cic. pro Arch. 1 Nam quoad longissime potest mens mea respicere spa-
 tium praeteriti temporis, et pueritiae memoriam recordari vltimam,
 inde vsque repetens hunc video, <i>etc.</i>
 <hw>REPETENS</hw>, entis. Virg. Aen. 1, 376. <i>et</i> 12, 439.
-<hw>REPETENDVS</hw>, a, um. Partic. [<gr><sic corr="ἐπαιτητέος">ἐπαιτητέης</sic></gr>] <i>vt,</i> Terra nunquam
+<hw>REPETENDVS</hw>, a, um. Partic. [<gr>ἐπαιτητέος</gr>] <i>vt,</i> Terra nunquam
 repetenda Ouid. Met. 13, 947. Vulnera repetenda Sil. 6, 320. <i>vid.</i>
 <i>mox</i> REPETVNDARVM.
 <hw>REPETĪTVS</hw>, a, um. <i>aliud</i> Partic. [<gr>ἐπαναληφθεὶς</gr>] <i>vid. supra.</i>
