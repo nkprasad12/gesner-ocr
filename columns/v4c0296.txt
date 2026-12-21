@@ -57,7 +57,7 @@ tus potusque medetur coeliacis.
 <hw>SAPROPHĂGVS</hw>, i. m. [<gr>σαπροφάγος</gr>] <i>Qui</i> saprum, <i>i. putridum</i>
 <i>deuorat, quod</i> <gr>σαπροφαγεῖν</gr> <i>vno verbo Graeci dicunt, quo verbo vtitur</i>
 Martial. 3, 27 Nescio quod stomachi vitium secretius esse Suspicer:
-vt quid enim Baetice, <gr>σαπροφαγᾶς</gr>.
+vt quid enim Baetice, <gr>σαπροφαγεῖς</gr>.
 <hw>SAPSA</hw>, <i>a veteribus dictum esse pro</i> Ipsa, <i>vel</i> sua ipsa, <i>colligas ex</i>
 Festo <i>voce</i> SAS. <i>Post ea enim, quae damus voce</i> SAS, <i>ita pergit.</i>
 Idem cum ait Sapsam pro ipsa : nec alia (<i>f.</i> aliter) ponit in libro

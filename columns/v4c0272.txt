@@ -16,7 +16,7 @@ Columel. 8, 2, 9.
 <hw>SALE</hw>, Stagnum est Maeoniae eodem in loco, in quo olim Sypilum
 totius regionis caput, terrae hiatu desedit Plin. 5, 29.
 <hw>SALEBRA</hw>, ae. f. [<gr>ἐκρήγματα</gr> Gloss.] <i>a</i> Saltu dicta, <i>vt ait</i> No-
-nius 2, 828. <i>Loca inaequalia et aspera, quae quasi sine saltu <sic corr="praeteriri">praeterirl</sic></i>
+nius 2, 828. <i>Loca inaequalia et aspera, quae quasi sine saltu praeteriri</i>
 <i>non possunt. Metaphor.</i> Martial. 11, 91 Carmina nulla probas, molli
 quae limite currunt, Sed quae per salebras, altaque saxa cadunt. <i>Pro-</i>
 <i>prie</i> Propert. 3, 15, 15 Luna ministrat iter, demonstrant astra salebras.

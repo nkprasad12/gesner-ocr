@@ -55,7 +55,7 @@ Satisdationem implere non potuit Papinian. in l. 2 ff. de custod. reor.
 Vlpian. in l. si fideiussor. §. si necessaria ff. qui satisd. cog. Si neces-
 saria satisdatio fuerit, et non facile possit reus ibi praestare, vbi con-
 venitur: potest audiri, si in alia eiusdem prouinciae ciuitate satisda-
-tionem praestare paratus <sic corr="sit">fit</sic>. Si autem satisdatio voluntaria est, non
+tionem praestare paratus sit. Si autem satisdatio voluntaria est, non
 in alium locum remittitur.
 <hw>SATISDĂTVM</hw>, i. n. [<gr>ἱκανοδοθὲν</gr>] Cic. Att. 16, 15 Sed et illi
 turpe arbitror, eo nomine, quod satisdato debeat, procuratores eius

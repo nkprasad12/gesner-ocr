@@ -60,7 +60,7 @@ praesertim quum scribas, ad optimum et electissimum verbum deue-
 nire? Est quum non est satius, si <i>etc.</i> Auctor ad Herenn. 4, 37.
 Multo satius est Lucret. 5, 1126. Nimio satius, <i>vid.</i> NIMIS.
 <hw>SATOR</hw>, <hw type="alt">SATIVVS</hw>, <i>vid.</i> SERO, seui.
-<hw>SATRĂPES</hw>, <i>vel</i> <hw type="alt"><sic corr="SATRĂPA">3ATRĂPA</sic></hw>, ae. m. [<gr>σατράπης</gr> Gloss. Gr. Lat.]
+<hw>SATRĂPES</hw>, <i>vel</i> <hw type="alt">SATRĂPA</hw>, ae. m. [<gr>σατράπης</gr> Gloss. Gr. Lat.]
 <i>Dictio Persica, quae apud nos Praefectum significat.</i> Ter. Heaut. 3,
 1, 43 Satrapes si siet amator, nunquam sufferre eius sumtus queat.
 Mardonius satrapes regius natione Medus, regis gener Nep. 4, 1, 2.

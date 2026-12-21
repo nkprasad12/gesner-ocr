@@ -57,7 +57,7 @@ nis, et quod Ciliciam a Pamphilia distinguit Mela 1, 13.
 <i>ro in S transeunte, vt in</i> <gr>ἕρπω</gr> <i>serpo, et multis aliis.</i> Pallad. 1, 43, 2 <i>in</i>
 <i>instrumentis ruri necessariis memorat</i> Serrulas manubriatas minores ma-
 ioresque — quibus facile est, quod per sarpam fieri non potest
-etc. <i>Sic Mediceus Codex a Politiano tractatus pro vulg.</i> Serram. Sarpa
+<i>etc. Sic Mediceus Codex a Politiano tractatus pro vulg.</i> Serram. Sarpa
 <i>hodie in vsu est Italorum et Gallorum.</i>
 <hw>SARPO</hw>, ĕre. <i>Idem quod</i> Putare. Festus, Sarpuntur vineae, id est
 putantur, vt in duodecim : quandoque sarpta, donec demta erunt. <i>Et</i>
@@ -88,7 +88,7 @@ L. Aquil. <i>Nonnulli scriptum esse potius</i> Soracum <i>volunt, ducentes</i>
 lum habeo plenum soracum : — Dabuntur dotis tibi inde sexcenti
 logi. Necnon et Festus. Soracum est, Quo ornamenta portan-
 tur scenicorum.
-<hw>SARRASTES</hw>. [<gr>Σαῤῥάστιοι</gr>] <i>Populi Campaniae, Sarno amni vicini,</i>
+<hw>SARRASTES</hw>. [<gr>Σαράστιοι</gr>] <i>Populi Campaniae, Sarno amni vicini,</i>
 <i>a quo et nomen accepisse putantur.</i> Virg. Aen. 7, 738 — Late iam
 tum ditione premebat Sarrastes populos, et quae rigat aequo-
 ra Sarnus.

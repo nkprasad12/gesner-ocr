@@ -103,4 +103,4 @@ acutum ; <i>sed</i> Lucilii testam Samiam, <i>quam modo dedimus ex</i> Nonio,
 <i>praecidere potuerit, ille</i> Lucilianus <i>homo, quam alii Galli, quos testa ad</i>
 <i>eam rem vsos constat.</i>
 <hw>SAMIŎLVS</hw>, a, um. Adi. Dimin. [<gr>Σαμίδιον</gr>] Plaut. Stich. 5, 4,
-12 Nos nostro Samiolo potorio tamen <sic corr="viuimus">viuiwus</sic>.
+12 Nos nostro Samiolo potorio tamen viuimus.

@@ -39,7 +39,7 @@ quibus satullem corpora, et famem ventris.
 <hw>SATVRANTER</hw>. Adu. <i>Idem. Compar.</i> Fulgent. Mytholog. 3
 Haec saturantius Apuleius enarrauit.
 <hw>SATVRATIO</hw>, ōnis. f. <gr>χορτασία τροφῆς</gr> Gloss. Vet. Lat. Gr.
-<hw>SATVRABĬLIS</hw>, e. <gr>χορτάσικος</gr> Gloss. Vet. Lat. Gr.
+<hw>SATVRABĬLIS</hw>, e. <gr>χορτάστικος</gr> Gloss. Vet. Lat. Gr.
 <hw>SATVREIA</hw>, ae. f. [<gr>θύμβρα</gr> Gloss. Lat. Gr.] <i>Herba fragrantis</i>
 <i>odoris, quae et</i> Cunila <i>quibusdam dicitur, et</i> Origanum Heracleoticum:
 Scribon. 124. Colum. 10, 233 Et satureia thymi referens thymbraeque

@@ -242,3 +242,7 @@
 {"id": "hq-v4c0198-L050#s1", "readings": {"A": "siet", "B": "fiet"}, "choice": "A", "date": "2026-12-21e"}
 {"id": "hq-v4c0232-L032", "readings": {"A": "officulo, quod sit in dextro latere, in aquam feruentem deiecto re-", "B": "ossiculo, quod sit in dextro latere, in aquam feruentem deiecto re-"}, "choice": "B", "date": "2026-12-21e"}
 {"id": "hq-v4c0242-L057", "readings": {"A": "<i>quae verba statim damus in</i> RVMPOTINETVM. <i>Sed</i> Plin. 14, 1 f. 3 <i>vi-</i>", "B": "<i>quae verba statim damus in</i> RVMPOTINETVM. <i>Sed</i> Plin. 14, 1 s. 3 <i>vi-</i>"}, "choice": "B", "date": "2026-12-21e"}
+{"id": "hq-v4c0258-L105", "readings": {"A": "dem ordinis: quod affirmat M. Cato in ea (<i>f. oratione</i>) quam scripsit", "B": "dem ordinis: quod affirmat M. Cato in ea <i>(s. oratione)</i> quam scripsit"}, "choice": "A", "date": "2026-12-21f"}
+{"id": "hq-v4c0294-L005#s2", "readings": {"A": "su-", "B": "fu-"}, "choice": "A", "date": "2026-12-21f"}
+{"id": "hq-v4c0297-L041", "readings": {"A": "<i>consulitur, si legamus cum primis editt.</i> farturae <i>vel</i> sarsurae <i>a</i>", "B": "<i>consulitur, si legamus cum primis editt.</i> farturae <i>vel</i> farsurae <i>a</i>"}, "choice": "B", "date": "2026-12-21f"}
+{"id": "hq-v4c0304-L058", "readings": {"A": "tionem praestare paratus sit. Si autem satisdatio voluntaria est, non", "B": "tionem praestare paratus <sic corr=\"sit\">fit</sic>. Si autem satisdatio voluntaria est, non"}, "choice": "A", "date": "2026-12-21f"}
