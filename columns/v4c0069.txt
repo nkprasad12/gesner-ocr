@@ -1,7 +1,7 @@
 bor. 20 Arbores et radicata semina Autumno serito. <i>i. surculos suis</i>
 <i>cum radicibus, plantas. Vid.</i> Sidon. Epist. 7, 8. <i>et</i> 5, 10.
 <hw>RADICŌSVS</hw>, a, um. Adi. [<gr>ῥιζώδης</gr>] <i>Quod multas radices</i>
-<i>habet.</i> Plin. 16, 34 Omnium ederarum generi radicos<gap reason="damage"/> brachia.
+<i>habet.</i> Plin. 16, 34 Omnium ederarum generi radicos<gap reason="damage"/>rachia.
 <hw>RADICĬTVS</hw>. Adu. [<gr>ῥιζόθεν</gr>] <i>A radice, vel Vsque ad radicem.</i>
 Cato c. 50 Herbasque malas omnes radicitus effodito. Plin. 21, 11
 Eruitur post Aequinoctium vernum radicitus. Arbores radicitus
@@ -92,7 +92,7 @@ rasile buxum.
 sunt, ferreis lampadibus ardentibus calefiunt: et quum picem in fun-
 dum distillauit, sublata lampade rutabulo ligneo et ferrea curuata ra-
 dula ducitur quod distillauit, aut quod in lateribus haesit.
-<hw>RADVLANVS</hw>, a, um. Adi. [<gr>ξυστρινὸς</gr>] Radulana pix <i>dicta,</i>
+<hw>RADVLANVS</hw>, a, um. Adi. [<gr>ξυστρικὸς</gr>] Radulana pix <i>dicta,</i>
 <i>quae radula educitur e doliis.</i> Plin. 14, 19 Radulana pice ac resina con-
 dire musta. <i>Hermolaus apud</i> Plinium <i>legit</i> Rabulana pice. <i>Sic enim</i>
 <i>ait in Prioribus castigationibus: Quidam ex L. Columella malunt</i> Radu-

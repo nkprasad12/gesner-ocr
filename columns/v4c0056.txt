@@ -100,6 +100,6 @@ quod <i>proferri solitis: ita tamen, puto, vt videatur</i> <gr>τὸ ἄμετρ
 <i>quantum pugnaret ambitiosius) post Scioppium quidem in Auctario Gram-</i>
 <i>maticae, ficto Mariangeli nomine, edito Ep. 6 p. 45 seq. Vossium de</i>
 <i>constructione c. 20 et 62, vt alios praetermittamus; non deest igitur his</i>
-<i>triumuiris, quod pro tuenda aut excusanda <sic corr="certe">eerte</sic> barbarorum illa ratione</i>
+<i>triumuiris, quod pro tuenda aut excusanda certe barbarorum illa ratione</i>
 <i>dicant. Diligenter consideraui loca Ciceronis quidem et aureae aetatis</i>
 <i>aliorum, tum ad quae prouocatum est omnia, tum alia nondum, quod</i>

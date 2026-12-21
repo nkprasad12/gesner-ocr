@@ -51,7 +51,7 @@ sculanam villam quingentis millibus, Formianum H-S ducentis quin-
 quaginta millibus. Quid si me stultior ipso quingentis emto
 drachmis deprenderis Horat. Serm. 2, 7, 43. Hinc quoque quin-
 gentos in se Mezentius armat Virgil. Aen. 10, 204.
-<hw><sic corr="QVINGENTESĬMVS">QVINGENTBSĬMVS</sic></hw>, a, um. Adi. [<gr>πεντακοσιοστὸς</gr>] Plin.
+<hw>QVINGENTESĬMVS</hw>, a, um. Adi. [<gr>πεντακοσιοστὸς</gr>] Plin.
 15, 1 Anno vrbis quingentesimo quinto. <i>add.</i> Cic. pro Flacco c. 1.
 <hw>QVINGENTIES</hw>. Adu. [<gr>πεντακοσιάκις</gr>] Cic. Verr. 2, 93 c. 38
 Ob eam rem H-S quingenties Veneri Erycinae de Sthenii bonis ex-
