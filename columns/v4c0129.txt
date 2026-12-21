@@ -10,7 +10,7 @@ bes ac oppida cognomento velut appellantur Regiae in Vet. Inscript.
 sic, ALBA REGIA, BACTRA REGIA: COLONIA
 AELIA HADRIANA REGIA: ZAMA REGIA.
 <hw>REGIVM</hw> Lepidi, <i>Galliae Cisalpinae oppidum, cuius</i>
-REGIENSES <i>incolae apud</i> Plin. 3, 15.
+<hw>REGIENSES</hw> <i>incolae apud</i> Plin. 3, 15.
 <hw>REGIE</hw>. Adu. [<gr>βασιλικῶς</gr> Gloss. Cyrill.] <i>Vt decet regem, vel vt</i>
 <i>solet rex.</i> Cic. in Catil. 1, 30 c. 12 Si in hunc animaduertissem, cru-
 deliter et regie factum esse dicerent. Correctius exemplar habet,

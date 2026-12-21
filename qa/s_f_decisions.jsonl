@@ -232,3 +232,7 @@
 {"id": "hq-v4c0084-L035", "readings": {"A": "Plin. 25, 13 Creduntque ea rursus sata rebellare, quae curauerit vitia:", "B": "Plin. 25, 13 Creduntque ea rursus fata rebellare, quae curauerit vitia:"}, "choice": "A", "date": "2026-12-21b"}
 {"id": "smps1-v4c0072-L072", "readings": {"A": "si vero cum oliuis drupis, rarior ructus fit, minusque foetidus. Ca-", "B": "si vero cum oliuis drupis, rarior ructus sit, minusque foetidus. Ca-"}, "choice": "B", "date": "2026-12-21b"}
 {"id": "smps1-v4c0043-L002", "readings": {"A": "<i>non, quo non, quasi non)</i> populi et boni et strenui sient. Idem, Ne-", "B": "<i>non, quo non, quasi non</i>) populi et boni et strenui fient. Idem, Ne-"}, "choice": "A", "date": "2026-12-21b"}
+{"id": "hq-v4c0130-L093#s2", "readings": {"A": "<i>sorte</i>", "B": "<i>forte</i>"}, "choice": "A", "date": "2026-12-21c"}
+{"id": "hq-v4c0091-L086", "readings": {"A": "Milonem. Metius Iurisconf. tit. De receptoribus, Pessimum, in-", "B": "Milonem. Metius Iuriscons. tit. De receptoribus, Pessimum, in-"}, "choice": "B", "date": "2026-12-21c"}
+{"id": "hq-v4c0094-L001", "readings": {"A": "8, 144 Infernas reseret sedes, et regna recludat Pallida. Artus", "B": "8, 144 Infernas referet sedes, et regna recludat Pallida. Artus"}, "choice": "A", "date": "2026-12-21c"}
+{"id": "hq-v4c0131-L085", "readings": {"A": "ad Senatuscons. Maced. Quia et ipsi mandati habent regressum, <i>i. con-</i>", "B": "ad Senatusconf. Maced. Quia et ipsi mandati habent regressum, <i>i. con-</i>"}, "choice": "A", "date": "2026-12-21c"}

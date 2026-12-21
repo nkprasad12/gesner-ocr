@@ -50,7 +50,7 @@ erat et coma relicinus, et barba squalidus, et pectore hirsutus. Ibidem
 p. 344, 19 <i>de imaginibus Alexandri,</i> Et tabulis et toreumatis idem vigor
 acerrimi bellatoris, idem ingenium maximi honoris, eadem forma vi-
 ridis iuuentae, eadem gratia relicinae frontis cerneretur. <i>Vid. supra</i>
-Licinus. <i>Nescio quid sibi velit</i> Vet. Gloss. Relicinus <gr>ὑποδεδυκώς</gr>.
+Licinus. <i>Nescio quid sibi velit</i> Vet. Gloss. Relicinus <gr>ὑποδεδυκῶς</gr>.
 <hw>RELICTVS</hw>, <i>vid.</i> RELINQVO.
 <hw>RELIGENS</hw> <i>Participiali forma, tanquam a verbo</i> RELIGO <i>est apud</i>
 Gell. 4, 9 <i>vbi post</i> Nigidium Figulum <i>adfert</i> versum ex antiquo car-
@@ -84,7 +84,7 @@ ta, <i>i. diligentia. Sed mox</i> Religioni, <i>quae est scrupulosa quaedam</i>
 <i>supremae naturae siue Deo debetur, omnique adeo officio, vbi exa-</i>
 <i>cta quadam cura et obseruatione, cum metu peccandi coniuncta opus esse</i>
 <i>videbatur. Contrarium</i> religioni <i>non minus quam</i> diligentiae est negli-
-tia <i>s.</i> neglectus. <i>Cum in</i> religione <i>sit metus peccandi, pro ipsa inter-</i>
+<sic corr="gentia">tia</sic> <i>s.</i> neglectus. <i>Cum in</i> religione <i>sit metus peccandi, pro ipsa inter-</i>
 <i>dum</i> formidinem <i>dici, non mirum est. Vid. Dan. Heins. ad</i> Sil. 2, 82.
 Virg. Aen. 7, 60 Multosque metu seruata per annos <i>Laurus.</i> Stat.
 Theb. 3, 661 Primus in orbe Deos fecit timor. <i>Sed videamus de</i> Religione,
