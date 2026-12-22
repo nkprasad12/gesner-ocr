@@ -270,3 +270,6 @@
 {"id": "smps1-v4c0626-L010", "readings": {"A": "factis. Trunco succisa fagus Senec. Herc. Oet. f. 13. Nemus", "B": "factis. Trunco succisa fagus Senec. Herc. Oet. s. 13. Nemus"}, "choice": "B", "date": "2026-12-22d"}
 {"id": "smps1-v4c0742-L032#s1", "readings": {"A": "fient", "B": "sient"}, "choice": "B", "date": "2026-12-22f"}
 {"id": "smps1-v4c0745-L044", "readings": {"A": "<i>quod tendunt, vt se defendant ab iniuria caeli.</i> Lucan. 1, 396 Deserue-", "B": "<i>quod tendunt, vt se defendant ab iniuria caeli.</i> Lucan. 1, 396 Deferue-"}, "choice": "A", "date": "2026-12-22f"}
+{"id": "hq-v4c0774-L041", "readings": {"A": "gis et quartis, postremis etiam genu nixis, fastigiatam sicut tecta aedi-", "B": "gis et quartis, postremis etiam genu nixis, fastigiatam <sic corr=\"sicut\">ficut</sic> tecta aedi-"}, "choice": "A", "date": "2026-12-22g"}
+{"id": "hq-v4c0805-L008", "readings": {"A": "cadauerum s. Decl. 12, . . Sed iugulasti vulneratum, titubantem", "B": "cadauerum <sic corr=\"s.\">f.</sic> Decl. 12, . . Sed iugulasti vulneratum, titubantem"}, "choice": "A", "date": "2026-12-22g"}
+{"id": "smps1-v4c0789-L001", "readings": {"A": "Plin. 17, 10 s. 11 Sic et spinas sepis causa serunt, tomice moris spina-", "B": "Plin. 17, 10 s. 11 Sic et spinas sepis causa ferunt, tomice moris spina-"}, "choice": "A", "date": "2026-12-22g"}

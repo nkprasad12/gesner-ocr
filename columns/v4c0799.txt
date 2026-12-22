@@ -64,7 +64,7 @@ quam sus Calidonius timetur. Bello timeri Sil. 15, 649. Ti-
 metur argentum Martial. 3, 41. Sen. Ep. 13 Nulla causa vitae est,
 nullus miseriarum modus, si timetur quantum potest. Damnum
 de ea re timetur Vlpian. in l. 1 D. quib. ex causs. in poss. eatur.
-<hw>TIMENS</hw>, entis. Partic. [<gr>φωβούμενος</gr>] Ouid. Met. 14, 215 Mor-
+<hw>TIMENS</hw>, entis. Partic. [<gr><sic corr="φοβούμενος">φωβούμενος</sic></gr>] Ouid. Met. 14, 215 Mor-
 temque timens, cupidusque moriri. Mortis timens Lucret. 6,
 1237. Comiti timens Virg. Aen. 2, 729. Timentes poe-
 nam grauiorem Petron. c. 102.

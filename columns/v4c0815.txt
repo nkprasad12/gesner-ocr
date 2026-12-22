@@ -7,7 +7,7 @@ aut Hemitonium, aut quartam partem toni, quae Diesis appellatur:
 <i>parte quadam vocis velut intenditur, id est, altius sonat, vt chorda ten-</i>
 <i>sior. Hos</i> tonos <i>etiam</i> tenores <i>appellat</i> Quinctil. 1, 5, 22 <i>vbi addit</i>, Quos
 quidem ab antiquis dictos, tonores comperi, vt videlicet declinato a
-Graecis verbo, qui <gr>τόνους</gr> dicunt: vel accentus, quas Graeci <gr>προσῳδίας</gr>
+Graecis verbo, qui <gr><sic corr="τόνους">τίνους</sic></gr> dicunt: vel accentus, quas Graeci <gr>προσῳδίας</gr>
 vocant <i>etc.</i> ¶ 2 Pythagoras interdum ex musica ratione
 appellat tonum, quantum absit a terra luna <i>etc.</i> Plin. 2, 22 <i>quo agit de</i>
 <i>siderum musica. Vid.</i> Censorin. 13 <i>et quos ibi magno numero excitat</i>

@@ -96,7 +96,7 @@ Tingere <i>saepe poni, s. l. dictum.</i>
 <hw>TINGENS</hw>, entis. Partic. [<gr>βάπτων</gr>] Plin. 9, 38 Sed id tingentium
 officinae ignorant, quum summa vertatur in eo. Tela suo tingen-
 tes sanguine Lucret. 5, 1326.
-<hw>TINCTVS</hw>, a, um. <i>Aliud.</i> Partic. [<gr>βαφὰς, βαπτὸς</gr>] <i>Vt,</i> Spicula
+<hw>TINCTVS</hw>, a, um. <i>Aliud.</i> Partic. [<gr>βαφεὶς, βαπτὸς</gr>] <i>Vt,</i> Spicula
 tincta venenis Ouid. ex Pont. 4, 10, 31. Lana tincta murice Ouid.
 de Arte Am. 1, 151 Tincta fuco lana Quinct. 12, 10, 75. Pal-
 lor tinctus viola Hor. Carm. 3, 10, 14. Tincta in aceto Spongia

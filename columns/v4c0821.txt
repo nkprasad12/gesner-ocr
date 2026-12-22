@@ -71,7 +71,7 @@ tum, <gr>τορευτὸν</gr>, (turundae <i>simile)</i> notasse, <i>nominatim 
 <i>quibus acquiescerent; vt hodieque solent</i> puluinos, <i>cylindrorum instar ef-</i>
 <i>fultos capiti subiicere: hinc</i> Torus <i>sollemni quadam et dominante velut</i>
 <i>significatione lectum notare coepit. Huc pertinet locus</i> Varronis de Vita
-<sic corr="Pop.">Rop.</sic> Rom. <i>seruatus a</i> Nonio 1, 35 Quod fronte lecticas struebant, (<i>sic</i>
+<sic corr="Pop.">Rop.</sic> Rom. <i>seruatus a</i> Nonio 1, 35 Quod fronte lecticas struebant, <i>(sic</i>
 <i>legendum putamus, pro vulgato</i> Quod frontem lecticae struebant, <i>mode-</i>
 <i>stius aliquanto quam Vossius in Etymol.</i> Quod fronde lecticam ster-
 nebant) ex ea herba torta torum appellatum: hoc quod iniicitur, et-

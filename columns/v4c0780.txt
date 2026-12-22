@@ -78,7 +78,7 @@ Tapsus. Thapsus <i>etiam Africae ciuitas, vt ait</i> Plin. 5, 4. <i>Vid. et</i>
 Dion. lib. 43.
 <hw>THAPSIA</hw>, ae. f. [<gr>θαψία</gr>] Frutex <i>de quo</i> Plin. 13, 22 Semen ferulae
 Thapsiam quidam vocauere, decepti eo, quoniam ferula sine dubio est
-Thapsia, sed sui generis, foliis <sic corr="foeniculi">eniculi</sic>, inani caule, nec excedente ba-
+Thapsia, sed sui generis, foliis <sic corr="feniculi">eniculi</sic>, inani caule, nec excedente ba-
 culi longitudinem; semen quasi ferulae, radix candida, incisa lacte ma-
 nat, et contusa succo, nec corticem abdicant. Omnia ea venena: quip-
 pe etiam fodientibus nocet, <i>etc. Sunt enim pluscula etiam de succo, et ex</i>

@@ -56,7 +56,7 @@ ronam tonsilem dicit, vt Cicero, cum saltatrice tonsa (in Pison. 18 c. 8)
 <i>Nimirum hoc videtur dicere</i> Tonsam <i>hic esse ornatus causa attonsam, et</i>
 <i>resectam, non plane rasam.</i> Valles tonsae, <i>Arboribus et siluis vi-</i>
 <i>duatae</i> Virg. Georg. 4, 277.
-<hw>TONSA</hw>, ae. f. <i>et frequentius</i> Pl. <hw type="alt"><sic corr="TONSAE">TONSAF</sic></hw>, [<gr>κῶπαι</gr> Gloss. Lat. Gr.]
+<hw>TONSA</hw>, ae. f. <i>et frequentius</i> Pl. <hw type="alt">TONSAE</hw>, [<gr>κῶπαι</gr> Gloss. Lat. Gr.]
 Remi, a decutiendis fluctibus. Virg. Aen. 7, 28 Et in lento luctantur
 marmore tonsae. Seruius. Lucret. 2, 554 Antennas, proram, ma-
 los, tonsasque natantes. Reuocatae ad pectora tonsae Percussere
