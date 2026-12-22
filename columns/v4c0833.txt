@@ -69,7 +69,7 @@ literarum salutaris fuit Idem de Clar. Orat. 15 c. 4. Idem in
 Orat. 201 Est enim in vtroque et materia et tractatio: materia in ver-
 bis, tractatio in collocatione verborum. Tractatio varia esse de-
 bet Cic. de Orat. 1, 177.
-<hw>TRACTABĬLIS</hw>, e. Adi. [<gr>ἐυμεταχείραστος</gr>] <i>Quod tractari potest.</i> Cic.
+<hw>TRACTABĬLIS</hw>, e. Adi. [<gr><sic corr="εὐμεταχείριστος">εὐμεταχείραστος</sic></gr>] <i>Quod tractari potest.</i> Cic.
 de Vniuers. 11 Corporeum autem et adspectabile, itemque tractabile
 omne necesse est esse quod natum est. Virg. Aen. 4, 439. Non
 tractabile caelum, <i>pro Inquieto, impacato, procelloso.</i> Idem Aen. 4, 53.

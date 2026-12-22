@@ -100,7 +100,7 @@ nus, truci vultu Salomo in Lexico. Non formidaui faciem trucu-
 lentem tortorum Basilius, a Goldasto editus, in Admonitionibus <i>sub fin.</i>
 Homines truculentes et barbari Ekkehard. in Casib. Monasterii
 S. Galli.
-<hw><sic corr="TRVCVLENTER">TRVCVLFNTER</sic></hw>, ius, issime. Adu. [<gr>ἀπηνῶς</gr>] Cic. de Lege
+<hw>TRVCVLENTER</hw>, ius, issime. Adu. [<gr>ἀπηνῶς</gr>] Cic. de Lege
 Agr. 2, 13 c. 5 Truculentius se gerebat quam caeteri. Truculen-
 tius sibi minitans Val. Max. 3, 8, 5. Adspicere aliquem truculen-
 tissime Quinctil. 6, 1.
