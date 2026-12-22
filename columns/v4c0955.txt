@@ -16,7 +16,7 @@ Aug. c. 19. <i>et</i> Claud. c. 13. Rusticum opus et venatorium Pallad.
 1, 43. Galea venatoria Nepos 12, 3, 2.
 <hw>VENATV̄RA</hw>, ae. f. <i>Venatio.</i> Plaut. Mil. 4, 1 <i>extr.</i> Viden’ tu il-
 lam oculis venaturam facere, atque aucupium auribus ?
-<hw>VENO[?]SVS</hw>, <i>vid.</i> VENA.
+<hw>VENOSVS</hw>, <i>vid.</i> VENA.
 <hw>VENTER</hw>, tris. m. [<gr>γαστὴρ, κοιλία, νηδὺς</gr>] <i>Pars trunci corporis a</i>
 <i>pectore ad pubem, tam in animalibus brutis quam hominibus.</i> Iuuen.
 Sat. 4, 107 Montani quoque venter adest, abdomine tardus. Plin.

@@ -1,4 +1,4 @@
-<hw>VALERIA</hw>, ae. f. [<gr><sic corr="Οὐαλερία">Οὐαλεοία</sic></gr>] <i>Ptolemaeo</i> 3, 3. <i>Oppidum Hispa-</i>
+<hw>VALERIA</hw>, ae. f. [<gr><sic corr="Οὐαλερία">Οὐαλεοία</sic></gr>] <i>Ptolemaeo 3, 3. Oppidum Hispa-</i>
 <i>niae, a qua</i> <hw type="alt">VALERIENSES</hw> populi Plin. 3, 3.
 <hw>VALERIA</hw> <i>Gens inter antiquissimas Romanarum et nobilissimas, cui</i>
 <i>praesertim libertatem populus ab oppressione Patriciorum debebat, a qua re</i>
@@ -61,7 +61,7 @@ tis vallibus fluat: ac sibi viam, si quando non acceperit, faciat. <i>de</i>
 <i>eloquentia.</i> Seclusum reducta in valle nemus Virg. Aen. 6, 703.
 Catul. in Rufum 67, 6 Laedit te quaedam mala fabula, qua tibi fertur
 Valle sub alarum trux habitare caper.
-<hw>VALLECV̆LA</hw>, <i>vel</i> <hw type="alt"><sic corr="VALLICVLA">VAILICVLA</sic></hw>, ae. f. Dimin. [<gr>κοιλάδιον</gr>]
+<hw>VALLECV̆LA</hw>, <i>vel</i> <hw type="alt">VALLICVLA</hw>, ae. f. Dimin. [<gr>κοιλάδιον</gr>]
 <i>vt legitur apud</i> Festum. <i>Vid.</i> Vulg. Interpr. Leuit. 14, 37 <i>vbi fossu-</i>
 <i>lam significat.</i>
 <hw>VALLESTRIS</hw>, e. Adi. Ambros. Epist. 12 In vallestribus subterra-

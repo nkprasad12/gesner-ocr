@@ -97,7 +97,7 @@ Cic. pro Milon. c. 29. Sen. de Ira 2, 23. <i>et</i> Controu. 4, 27.
 ctil. 7, 3 Tyrannicidium est occidere tyrannum. <i>conf.</i> Sen. Contr. 2,
 13. <i>et</i> 4, 27. Val. Max. 3, 3, 5. Quinct. 7, 7, 5.
 <hw>TYRANNOCTŎNVS</hw>, i. m. [<gr>τυραννοκτόνος</gr>] <i>Idem quod Ty-</i>
-<i>rannicida: a Tyranno,</i> et <gr>κτάνω</gr> <i>interficio.</i> Cic. Att. 14, 15 Sustu-
+<i>rannicida: a Tyranno</i>, et <gr>κτείνω</gr> <i>interficio.</i> Cic. Att. 14, 15 Sustu-
 lisse mihi videtur simulationem desiderii adhuc quae serpebat indies,
 et inueterata, verebar ne periculosa nostris tyrannoctonis esset. <i>conf.</i>
 Fam. 12, 22.
