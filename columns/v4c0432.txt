@@ -101,5 +101,5 @@ sint riguae. <i>Al.</i> Siccaneas.
 siccatorium.
 <hw>SICCIFĬCVS</hw>, a, um. Adi. Macrob. Saturn. 7, 16 Inest aeri vis
 quaedam remedialis et siccifica. <i>i. vt loquuntur Desiccatiua.</i>
-<hw>SICELION</hw>, [<gr>ψύλλιον</gr>] <i>Herba, quae alio nomine</i> Pulicaria <i>dicitur,</i>
+<hw>SICELION</hw>, [<gr>ψύλλιον</gr>] <i>Herba, quae alio nomine</i> Pulicari<gap reason="damage"/> <i>dicitur,</i>
 <i>a semine pulicis similitudinem referente, vid.</i> Plin. 25, 11 <i>vbi describitur.</i>

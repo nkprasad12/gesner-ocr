@@ -57,7 +57,7 @@ est, vxori semper adhaeret Qui, Menedore, tuae. Simula, silena,
 ac satira est Lucret. 4, 1162. <i>Haec ad nasi formam pertinent. Sed</i>
 <i>proprium est,</i> Simulus exigui cultor cum rusticus agri Virgil.
 Moret. v. 3.
-<hw>SIN</hw>. [<gr>ἢν δὲ, κἂν, εἰ</gr>] <i>Conditionalis Coniunctio, a</i> Si <i>non multûm</i>
+<hw>SIN</hw>. [<gr>ἢν δὲ, κᾄν, εἰ</gr>] <i>Conditionalis Coniunctio, a</i> Si <i>non multúm</i>
 <i>diuersa, nisi quod fere, fere inquam, non plane semper, in apodosi post</i>
 <i>aliam conditionem ponitur.</i> Ter. Hec. 4, 4, 13 Ego Pamphile esse in-
 ter nos, si fieri potest, affinitatem hanc sane perpetuam volo : sin est

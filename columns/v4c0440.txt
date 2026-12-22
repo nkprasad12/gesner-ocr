@@ -11,7 +11,7 @@ Pecora signis notare. Paullus <i>apud</i> Fest.
 <hw>SIGNANS</hw>, antis. Partic. Cera Vitr. 9,3. Stella signans vias
 Virgil. Aen. 2, 697. Gentes notis signantes corpora Plin. 6, 4.
 <i>Vid.</i> Quinctil. 5, 7, 3.
-<hw>SIGNANDVS</hw>, a, um. Partic. [<gr>σικτέος</gr>] <i>vt,</i> Iura signanda
+<hw>SIGNANDVS</hw>, a, um. Partic. [<gr>στικτέος</gr>] <i>vt,</i> Iura signanda
 Propert. 3, 19, 5. <i>quod hodie dicunt contractum scribere.</i>
 <hw>SIGNĀTVS</hw>, a, um. Partic. [<gr>σφραγισθεὶς</gr>] Vlpianus, De rebus
 eorum, qui sub tutela vel cura sunt. l. Ad testium. Argentum signa-

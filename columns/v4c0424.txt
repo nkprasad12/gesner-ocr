@@ -37,7 +37,7 @@ ad seueritatem <i>iudices debet orator</i> Cic. de Orat. 2, 72. Idem in
 Brut. 148 Crassus in summa comitate Habebat etiam seueritatis satis.
 Mitigare seueritatem Cic. Qu. Fratr. 1, 1. Reuocare ad seueritatem
 Idem Att. 1.
-<hw>SEVERITV̆DO</hw>, ĭnis. f. [<gr>σκυθρωπασμὸς</gr>] <i>Idem.</i> Plaut. Epid.
+<hw>SEVERITV̄DO</hw>, ĭnis. f. [<gr><sic corr="σκυθρωπασμὸς">σκυθρωτασμὸς</sic></gr>] <i>Idem.</i> Plaut. Epid.
 5, 1, 5 Quid illuc est, quod illi caperat frons seueritudine? Morum
 Apul. Met. 1 p. 113.
 <hw>SEVĒRE</hw>. Adu. [<gr>σεμνῶς</gr>] <i>Grauiter, aspere.</i> Diligenter seue-
@@ -61,7 +61,7 @@ rissime fructum quem meruerunt, retribuam.
 <hw>SEVERĬTER</hw>. <i>Aliud</i> Adu. [<gr>ἀποτόμως</gr>] <i>Idem.</i> Titinnius <i>apud</i>
 Non. 11, 5 Seueriter hodie sermonem amica mecum contulit. <i>conf.</i>
 Idem Non. 11, 16. Apul. Met. 2 p. 126.
-<hw>SEVERIĂNVS</hw>, a, um. Adi. <i>a</i> Seuero <i>cognomine</i>, Seueriana
+<hw>SEVERIĀNVS</hw>, a, um. Adi. <i>a</i> Seuero <i>cognomine</i>, Seueriana
 <i>pira a</i> Seuero <i>insitore dicta,</i> Plin. 15, 15. ¶ 2 <i>De</i> Seue-
 rianis <i>Haereticis, matrimonio penitus abstinendum praedicantibus,</i> Hiero-
 nym. et Sophronius, <i>vid.</i> Isid. 8, 5.

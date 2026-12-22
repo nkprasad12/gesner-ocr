@@ -7,7 +7,7 @@ seuocatus animus a societate et contagione corporis, <i>etc.</i>
 <hw>SEVOCATVS</hw>, a, um. Seuocatum decoro exornauit capilla-
 mento Petron. c. 110.
 <hw>SEVOCATOR</hw>, ōris. m. <gr>ἀποχωριστὴς</gr> Gloss. Gr. Lat.
-<hw>SEVVM</hw>, i. n. <i>quod et</i> SEBVM, <i>vel</i> SEPVM <i>dicitur.</i> [<gr>στέαρ</gr>]
+<hw>SEVVM</hw>, i. n. <i>quod et</i> <hw type="alt">SEBVM</hw>, <i>vel</i> <hw type="alt">SEPVM</hw> <i>dicitur.</i> [<gr>στέαρ</gr>]
 <i>Pinguedo ex animalium omentis detracta, et elota ac curata, vt in vsum</i>
 <i>nostrum conuertatur: v. g. cum e seuo candelas concinnamus et compo-</i>
 <i>nimus.</i> Plin. 15, 15 Seuum ex omento pecudis. Idem 28, 9
