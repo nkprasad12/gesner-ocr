@@ -73,14 +73,14 @@ Seruius <i>explicans illum</i> Virgilii <i>locum</i> Georg. 3, 115 Frena Pelethr
 Lapithae, <i>etc.</i>
 <hw>PELEVS</hw>, ei. m. Disyllabum. [<gr>Πηλεὺς</gr>] <i>Aeaci regis filius, ma-</i>
 <i>ritus Thetidis, et pater Achillis. De quo plura</i> Ouid. Met. 11, 267
-<i>et</i> 350 <i>etc.</i> <sic corr="Aemonius">Aemonins</sic> Tibull. 1, 5, 45. Optimus hasta Valer.
+<i>et</i> 350 <i>etc.</i> Aemonius Tibull. 1, 5, 45. Optimus hasta Valer.
 Argon. 1, 143.
 <hw>PELĪDES</hw>, ae. m. Patronym. [<gr>Πηλείδης</gr>] <i>a</i> Peleo <i>patre dictus</i>
 <i>est</i> Achilles. Ouid. Epist. 8, 83 Pelides vtinam vitasset Apollinis
 arcus. Fortis Virg. Aen. 5, 808. Idem Aen. 12, 350.
 <hw>PĒLĬAS</hw>, ädis. f. [<gr>Πηλιὰς</gr>] Pelias hasta, <i>Qua Achilles vtebatur</i>
 Ouid. Epist. 3, 126.
-<hw>PÈLĒĬVS</hw>, a, um. Adi. Sil. 13, 803 Aequantem Peleïa facta,
+<hw>PĒLĒĬVS</hw>, a, um. Adi. Sil. 13, 803 Aequantem Peleïa facta,
 <i>i. Achillis.</i>
 <hw>PĔLIAS</hw>, ae. m. [<gr>Πελιὰς</gr>] <i>Filius Neptuni ex Tyro nympha, filia</i>
 <i>Salmonei regis, frater Nelei, quem e Thessalia expulit.</i> Valer. Argon.

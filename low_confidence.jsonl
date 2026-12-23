@@ -156,3 +156,5 @@
 {"column": "v4c0216", "line_num": 36, "text": "<hw>RIGESCO</hw>, ĕre. [<gr>ῥιγοῦμαι</gr>] <i>Indurari.</i> Virg. Georg. 3, 363", "status": "low_confidence"}
 {"column": "v4c0404", "line_num": 89, "text": "<hw>SERVLA</hw>, ae. f. Ignem Prometheus in serula detulit in terras Hy-", "status": "low_confidence"}
 {"column": "v4c0415", "line_num": 3, "text": "habuisti viros fortes nouem. Ex his tres erant, <sic corr=\"quos\">quas</sic> tu quotidie scie-", "status": "low_confidence"}
+{"column": "v4c1015", "line_num": 105, "text": "Dirigere visus aliquo Claud. in Eutrop. 2, 133. Duc<gap reason=\"damage\"/> visus per", "status": "low_confidence"}
+{"column": "v4c1016", "line_num": 23, "text": "riam ipso die quo contingit n<gap reason=\"damage\"/>ntiauere, visus, et numinum fuere", "status": "low_confidence"}

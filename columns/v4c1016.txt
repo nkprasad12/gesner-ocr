@@ -20,7 +20,7 @@ bratus visus Sil. 13, 342. <i>Plural.</i> Nostris nempe omnes pereunt
 sub nocte colores Visibus Prudent. Hamart. v. 883. ¶ 3 <i>Pro</i>
 Visis, <i>s. his quae videntur, extraordinariis praesertim ponitur.</i> Plin. 7,
 22 Nam Cimbricae victoriae, Castoresque Romani qui Persicam victo-
-riam ipso die quo contingit nuntiauere, visus, et numinum fuere
+riam ipso die quo contingit n<gap reason="damage"/>ntiauere, visus, et numinum fuere
 praesagia Liu. 26, . . . Nocturnos visus dixit. Virg. Aen. 3, 36
 Rite secundarent visus. Defixus acerbo visu Val. Argon. 8, 369.
 Obstupuit visu Aeneas Virg. Aen. 5, 90. Tremefactus visu Idem
@@ -74,7 +74,7 @@ ginam visere Hor. Carm. 1, 37, 25. Quum laxati curis sumus,
 spectare aliquid volumus et visere Cic. Tusc. 1, 44. Ad aegros
 Lucret. 6, 1263. Gell. 2, 26. Ter. Hec. 3, 2, 4 Nunc ad eam visam.
 <i>add.</i> Plaut. Capt. 4, 2, 113. Tac. <i>saepe.</i> Plaut. Bacch. 4, 10, 9 Nunc
-Mnesilochum, quod mandaui, viso ecquid cum ad virtutem aut ad fru-
+Mnesilochum, quod mandaui, viso ecquid <sic corr="eum">cum</sic> ad virtutem aut ad fru-
 gem opera sua compulerit. Ter. Eun. 3, 4, 7 Idque adeo visam si
 domi est. Vise redieritne iam, an nondum domum Ter. Phorm.
 2, 4 (3) 5. Viso, Ad videndum venio, <i>interprete</i> Donato Ter.
