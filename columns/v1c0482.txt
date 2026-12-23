@@ -28,7 +28,7 @@ lugo <i>dicitur,</i> sed foliis asperioribus. Plin. 26, 10 s. 65.
 <hw>ASPHALTION</hw>. [<gr>ἀσφάλτιον</gr>] <i>Trifolii species.</i> Plin. 21, 9 s. 30
 Folio coronat et trifolium. Tria eius genera, minyanthes vocant,
 alii asphaltion, maiore folio, quo vtuntur coronarii. Alterum acuto.
-oxytriphyllon. Tertium ex omnibus minutissimum. <i>Plura <sic corr="ibi">ibl</sic></i>
+oxytriphyllon. Tertium ex omnibus minutissimum. <i>Plura ibi</i>
 <i>et</i> 21, 17.
 <hw>ASPHALTĪTES</hw>. [<gr>Ἀσφαλτίτης</gr>] <i>Lacus Syriae, de quo</i> Plin.
 5, 16 Asphaltites nihil praeter bitumen gignit: vnde et nomen. Nul-

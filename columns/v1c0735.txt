@@ -48,7 +48,7 @@ metriae, — quae ad aures pertinet, <gr>κανονικὴ</gr> vocatur, qua Mus
 vt fundamento artis suae vtuntur. — <gr>Κανονικὴ</gr> longitudines et alti-
 tudines vocis emetitur: longior mensura vocis <gr>ῥυθμὸς</gr> <i>(rhythmus, nu-</i>
 <i>merus</i>) dicitur, altior <gr>μέλος</gr>. Est et alia species <gr>κανονικῆς</gr>, quae voca-
-tur <gr><sic corr="μελικὴ">μεφικὴ</sic></gr>, per quam Syllabarum longarum et breuium, et medio-
+tur <gr><sic corr="μετρικὴ">μεφικὴ</sic></gr>, per quam Syllabarum longarum et breuium, et medio-
 crium iunctura, et modus congruens cum principiis geometriae, au-
 rium mensura examinatur. <i>Rationem appellationis e Graecis declarat</i>
 <i>Vossius de Scientiis Mathem. 19, 5. Add.</i> Boëth. de Mus. 1, 9. <i>Nempe</i>

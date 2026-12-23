@@ -2,7 +2,7 @@
 quod illarum gentium lingua significat aquam e tenebris profluentem.
 <i>Deinde de eodem Nilo circa</i> Meroën, <hw type="alt">ASTABORES</hw> laeuo alueo dictus,
 hoc est, ramus aquae venientis e tenebris: dextro vero
-ASTVSASPES, quod latentis significationem adiicit.
+<hw type="alt">ASTVSASPES</hw>, quod latentis significationem adiicit.
 <hw>ASTARTE</hw>. [<gr>Ἀστάρτη</gr>] <i>Dea Syrorum nobilis, de qua illud modo huc</i>
 <i>pertinet, quod est</i> Cic. de Nat. Deor. 3, 59 c. 23 Quarta Venus Syria
 Tyroque concepta, quae Astarte vocatur, quam Adonidi nupsisse pro-

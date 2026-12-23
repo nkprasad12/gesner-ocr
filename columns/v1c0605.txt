@@ -70,7 +70,7 @@ l. 4 p. 126.
 habet bibliopola Tryphon. <i>Vtitur et</i> 14, 194. <i>it.</i> Plin. Ep. 9, 11.
 Quinctiliani libris de Institutione oratoria <i>praemissa epistola ad</i> Trypho-
 nem Bibliopolam : <i>vbi tamen</i> Bibliopolae <i>nomen e glossa videtur.</i>
-<hw>BIBLIOTHĒCA</hw>, ae. f. [<gr>βιβλιοθήκη</gr>] Festus; <sic corr="Bibliothecae">Bibiiothecae</sic>, et
+<hw>BIBLIOTHĒCA</hw>, ae. f. [<gr>βιβλιοθήκη</gr>] Festus; Bibliothecae, et
 apud Graecos, et apud nos tam Librorum magnus per se numerus,
 quam Locus ipse, in quo libri collocati sunt, appellantur. Et libri ipsi,
 et armaria, et locus, vbi repositi libri asseruantur l. 32 ff. t. 1 l. 52 §. 7

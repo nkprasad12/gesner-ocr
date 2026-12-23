@@ -22,7 +22,7 @@ Plin. 14, 3.
 <hw>BVCCVLA</hw>, <hw type="alt">BVCCVLARIVS</hw>, <i>vid.</i> BVCCA.
 <hw>BVCEA</hw>, <i>per simplex</i> C, Folliculus grani fabae interior, qui albus
 est. <i>Sic Calepinus nescio vnde.</i>
-<hw><sic corr="BV̄CĔPHĂLVS">BV̄CF̆PHĂLVS</sic></hw>, i. m. [<gr>Βουκέφαλος</gr>] <i>Equus Alexandri Magni,</i>
+<hw>BV̄CĔPHĂLVS</hw>, i. m. [<gr>Βουκέφαλος</gr>] <i>Equus Alexandri Magni,</i>
 <i>de quo</i> Plin. 8, 42 s. 64 Eidem Alexandro et equi magna raritas con-
 tigit: Bucephalon eum vocarunt, siue ab aspectu toruo, siue ab in-
 signi taurini capitis armo impressi. Tredecim (<i>sic. Hard. al.</i> Sedecim)
