@@ -29,7 +29,7 @@ de Herb. c. 7.
 <hw>LATIFOLIVM</hw>, <hw type="alt">LATIFVNDIVM</hw>. <i>Vid.</i> LATVS, Adi.
 <hw>LATINE</hw>, <hw type="alt">LATINVS</hw>, <i>vid.</i> LATIVM.
 <hw>LATINI</hw>, ōrum. m. [<gr>Λατῖνοι</gr>] <i>Populi Italiae in Latio: de qui-</i>
-<i>bus</i> Cato in Originibus <i><sic corr="apud">apua</sic></i> Seru. <i>ad</i> Aen. 1, 10 Primo Italiam tenuisse
+<i>bus</i> Cato in Originibus <i>apud</i> Seru. <i>ad</i> Aen. 1, 10 Primo Italiam tenuisse
 quosdam, qui appellabantur Aborigines: hos postea aduentu Aeneae
 Phrygiis iunctos, Latinos vno nomine nuncupatos. <i>Addit</i> Seruius,
 Aeneam victis Latinis, vt eorum fauorem sibi conciliaret, nomen La-

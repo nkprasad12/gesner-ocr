@@ -88,7 +88,7 @@ audis in praesepibus, audis in stupris, audis in Cibo et vino. In
 Ciuem rubuere genae Claudian. quart. Cons. Hon. 617. <i>i. ab alapa eru-</i>
 <i>buit seruus, sed vt statim et eo ipso ictu liber fieret.</i> Lucan. 1, 306
 In Classem cadit omne nemus, <i>recisum ad aedificandam classem. Ita</i>
-Claudian. Paneg. de quart. Cons. Honor. 624 In lintres pegere nemus.
+Claudian. Paneg. de quart. Cons. Honor. 624 In lintres <sic corr="fregere">pegere</sic> nemus.
 <i>Et</i> Propert. 3, 3, 35 Haec hederas legit in thyrsos. Ter. Andr.
 2, 2, 35 Olera, et pisciculos minutos ferre obolo in Coenam seni.
 Gell. 2, 24. Idem 2, 24 Non amplius in singulas Coenas sumtus

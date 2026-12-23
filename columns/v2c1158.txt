@@ -22,7 +22,7 @@ quam facillime possit. Idem 4, 2 Iudex notitia rerum instruendus
 videtur. <i>i. Docendus.</i>
 <hw>INSTRVENS</hw>, entis. Partic. Vitruu. 2, 8 Longitudinem in
 crassitudines instruentes. Catul. 21, 7. <i>Vid.</i> Insidias supra.
-<hw>INSTRVENDVS</hw>, a, um. Part. Quinctil. 4, 2 Iudex <sic corr="notitia">notitiæ</sic>
+<hw>INSTRVENDVS</hw>, a, um. Part. Quinctil. 4, 2 Iudex notitia
 rerum instruendus videtur.
 <hw>INSTRVCTVS</hw>, a, um. Part. [<gr>πεπαιδευμένος</gr>] Instructus arti-
 bus ingenuis. <i>h. e. Bene edoctus et institutus</i> Cic. de Orat. 1, 13. In-

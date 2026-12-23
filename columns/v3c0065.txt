@@ -1,7 +1,7 @@
 <hw>LEVCOCOMVS</hw>, a, um. [<gr>λευκοκόμος</gr>] <i>Albas comas habens.</i> Punica
 mala leucocoma Plin. 13, 19.
 <hw>LEVCOGAEA</hw>, ae. f. <i>Gemma.</i> Plin. 37, 10.
-<hw>LEVCOGRĂPHIS</hw>, ïdis. f. [<gr>λευκογραφὶς</gr>] <i>Lapis Aegyptiacus, a</i>
+<hw>LEVCOGRĂPHIS</hw>, ĭdis. f. [<gr>λευκογραφὶς</gr>] <i>Lapis Aegyptiacus, a</i>
 <i>lacteo colore nominatus.</i> Plin. 27, 11.
 <hw>LEVCOGRAPHIA</hw>, ae. f. [<gr>λευκογραφία</gr>] <i>Gemma, quae et Ga-</i>
 <i>lactites.</i> Plin. 37, 10.

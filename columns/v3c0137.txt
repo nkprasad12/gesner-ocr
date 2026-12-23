@@ -68,7 +68,7 @@ lacrymaeque mordent, turba quas fletu simili frequentat. Plin.
 Epist. 3, 16 Quo maius est, sine praemio aeternitatis abdere lachrymas,
 operire luctum, amissoque filio matrem adhuc agere. <i>Moerorem et</i>
 <i>tristitiam dissimulare, et celare.</i> Percipere luctum Cic. Fam. 14, 1.
-Quinctil. 2, 10 Affici vero, et ira vel luctu permouere, cuius est <sic corr="ludi-">hidi-</sic>
+Quinctil. 2, 10 Affici vero, et ira vel luctu permouere, cuius est ludi-
 brii, <i>etc.</i> Lucan. 5, 795
 Non moesti pectora Magni
 Sustinet amplexu dulci, non colla tenere,
@@ -100,5 +100,5 @@ Luctificus Titan, nunquam magis aethera contra
 Egit equos. Verba Senec. Phoen. 132.
 <hw>LVCTIFICABĬLIS</hw>, e. Adi. <i>Tristis, in luctu versans.</i> Pers. 1, 78
 Antiope aerumnis cor luctificabile fulta.
-<hw>LVCTĬFER</hw>, ĕra, ĕrum. Adi. [<gr>πενθοφόρος</gr>] <i>Qui <sic corr="luctum">luctam</sic> fert</i>
+<hw>LVCTĬFER</hw>, ĕra, ĕrum. Adi. [<gr>πενθοφόρος</gr>] <i>Qui luctum fert</i>
 <i>vel nuntiat.</i> Senec. Herc. fur. v. 687 Hic vultur, illic luctifer bubo

@@ -286,3 +286,7 @@
 {"id": "hq-v2c0243-L096", "readings": {"A": "Seu ratio dederit, seu sors obiecerit, illa", "B": "Seu ratio dederit, seu fors obiecerit, illa"}, "choice": "neither", "date": "2026-12-23d"}
 {"id": "hq-v2c0287-L088", "readings": {"A": "<i>Haec, inquam, nescio vnde adferat. Addit</i> Tertull. ad vxor. 2, 8 f.", "B": "<i>Haec, inquam, nescio vnde adferat. Addit</i> Tertull. ad vxor. 2, 8 s."}, "choice": "B", "date": "2026-12-23d"}
 {"id": "smps1-v2c0660-L073", "readings": {"A": "120. <i>vid.</i> CANORVS. Adhibere fides epulis Quinctil. 1, 10. Af-", "B": "120. <i>vid.</i> CANORVS. Adhibere fides epulis Quinctil. 1, 10. As-"}, "choice": "B", "date": "2026-12-23e"}
+{"id": "hq-v2c1106-L053#s1", "readings": {"A": "<i>sit</i>", "B": "<i>fit</i>"}, "choice": "B", "date": "2026-12-23f"}
+{"id": "hq-v2c1110-L040", "readings": {"A": "Detrectat liuor ingenium Homeri Idem de Rem. Amor. 365. Diffi-", "B": "Detrectat liuor ingenium Homeri Idem de Rem. Amor. 365. Dissi-"}, "choice": "B", "date": "2026-12-23f"}
+{"id": "hq-v2c1064-L090", "readings": {"A": "<hw>INDEBĬTVS</hw>, a, um. Adi. [<gr>ἀνόφλητος</gr>] Sen. Herc. Oet. s. 14", "B": "<hw>INDEBĬTVS</hw>, a, um. Adi. [<gr>ἀνόφλητος</gr>] Sen. Herc. Oet. f. 14"}, "choice": "A", "date": "2026-12-23f"}
+{"id": "smps1-v2c1074-L068", "readings": {"A": "Apul. Met. 4 p. 154. Mors Sen. Troad. f. 5. <i>Dialectici</i> Indiuiduum", "B": "Apul. Met. 4 p. 154. Mors Sen. Troad. s. 5. <i>Dialectici</i> Indiuiduum"}, "choice": "B", "date": "2026-12-23f"}

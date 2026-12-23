@@ -6,7 +6,7 @@ ciae Hor. Carm. 3, 5, 62. Vrbes Lyciae Ouid. Met. 4, 296. Fer-
 tilis agris Lycia Id. ibid. 6, 317. Virg. Aen. 4, 143 Qualis vbi hi-
 bernam Lyciam, Xantique fluenta Deserit, ac Delum maternam inui-
 sit Apollo.
-<hw>LYCII</hw>, orum. n. Pl. <i>Incolae</i> Lyciae <i>regionis.</i> Virg. Aen. 1, 117.
+<hw>LYCII</hw>, orum. <sic corr="m.">n.</sic> Pl. <i>Incolae</i> Lyciae <i>regionis.</i> Virg. Aen. 1, 117.
 <hw>LYCIVS</hw>, a, um. Adi. [<gr>Λύκιος</gr>] Cateruae Lyciae Hor. Carm. 1,
 8, 16. Coma Lycia, <i>pro Ea, quae promissior sit et comtior: prouerbium</i>
 <i>est inde natum, quod Lycii consueuerant studiose fouere comam, atque adeo,</i>

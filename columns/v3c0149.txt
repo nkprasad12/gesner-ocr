@@ -75,7 +75,7 @@ Possessio lustralis <i>apud ICtos est</i> quinquennii praescriptio. <i>vid. Iac.
 <i>Gothofr. ad</i> l. vn. C. Th. de quinquennii praescript. Vota lustralia
 Valer. Argon. 3, 414. <i>de sacrificio nocturno.</i>
 <hw>LVSTRIFĬCVS</hw>, a, um. Adi. [<gr>καθαρτήριος</gr>] <i>Idem.</i> Cantus
-<sic corr="Lustrificus">Iustrificus</sic> Valer. Argon. 3, 448.
+lustrificus Valer. Argon. 3, 448.
 <hw>LVSTRĬCVS</hw>, a, um. Adi. [<gr>ἁγνευτικὸς</gr>] Lustrici dies infan-
 tium appellantur, puellarum octauus, puerorum nonus: quia iis in-
 fantes lustrantur, et nomina eis imponuntur Fest. Macrob. Saturn. 1, 16

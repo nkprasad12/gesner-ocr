@@ -42,7 +42,7 @@ Lupi, quem irpum dicunt Samnites: eum enim ducem secuti, agros
 occupauere. Festus. Hirpinos <i>cum aspiratione vocat</i> Seruius <i>ad</i> Aen.
 11, 785. <i>Vid.</i> HIRPIAE.
 <hw>IRPĪNVS</hw>, a, um. Adi. <i>vt,</i> Irpinus fundus Cic. de L. Agr. 3, 8.
-<hw>IRRĂDIO</hw>, āre. [<gr><sic corr="ἀκτινοβολέω">ἀκτιβυλέω</sic></gr>] <i>Illustrare, et quasi radios immitte-</i>
+<hw>IRRĂDIO</hw>, āre. [<gr><sic corr="ἀκτινοβολέω">ἀκτιβολέω</sic></gr>] <i>Illustrare, et quasi radios immitte-</i>
 <i>re.</i> Plaut. . . . Faciunt, quod consueuerunt, irradiant salibus men-
 sam, omnes ad risum prouocant. Stat. Theb. 6, 64 Hoc vndique
 gemmae Irradiant. <i>Passiue.</i> Quinctil. Trib. Mar. c. 8 p. 81.
@@ -55,7 +55,7 @@ luminis irradiati refulsere Diui.
 <hw>IRRADO</hw> <i>vel</i> <hw type="alt">INRADO</hw>, ĕre. Cato R. R. c. 157 Eodem Silphi-
 um inradito. <i>Hinc</i>
 <hw>IRRASVS</hw>, <i>vel</i> <hw type="alt">INRASVS</hw>, a, um. Part. <i>Rasus. vt,</i> Laser-
-pitium <sic corr="inrasum">iurasum</sic> Cato <i>ibid. Sed</i> ¶ 2 Irrasus, [<gr>ἀκηρεκόμης</gr>]
+pitium <sic corr="inrasum">iurasum</sic> Cato <i>ibid. Sed</i> ¶ 2 Irrasus, [<gr>ἀκειρεκόμης</gr>]
 Adi. Raso <i>contrarium.</i> Plaut. Rud. 5, 2, 16 Dî te ament cum irraso
 capite. <i>Sic certe Pistoris. Lambino placet, pro raso poni.</i> Claua
 Sil. 8, 586 <i>Rudis, et impolita.</i>
