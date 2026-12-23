@@ -293,3 +293,6 @@
 {"id": "hq-v3c0317-L082#s1", "readings": {"A": "fit,", "B": "sit,"}, "choice": "B", "date": "2026-12-23g"}
 {"id": "hq-v3c0494-L050", "readings": {"A": "posse. <i>Apud</i> Cic. Att. 1, 14 Fufius in concionem produxit Pompe-", "B": "posse. <i>Apud</i> Cic. Att. 1, 14 Fusius in concionem produxit Pompe-"}, "choice": "B", "date": "2026-12-23g"}
 {"id": "hq-v3c0692-L001", "readings": {"A": "Cons. 28. Cic. in Orat. 84 Sunt enim pleraeque aptae huius ipsius", "B": "Conf. 28. Cic. in Orat. 84 Sunt enim pleraeque aptae huius ipsius"}, "choice": "A", "date": "2026-12-23h"}
+{"id": "hq-v4c1030-L036", "readings": {"A": "pecuniae aut aestimationis, quam amittat, ni sua <sic corr=\"sit\">fit</sic> hereditas, de qua", "B": "pecuniae aut aestimationis, quam amittat, ni sua sit hereditas, de qua"}, "choice": "B", "date": "2026-12-23i"}
+{"id": "hq-v4c1049-L086", "readings": {"A": "hac lege tenetur, et tertia parte bonorum multatur, et infamis sit.", "B": "hac lege tenetur, et tertia parte bonorum multatur, et infamis fit."}, "choice": "B", "date": "2026-12-23i"}
+{"id": "smps1-v4c1072-L031", "readings": {"A": "Certent et cygnis vlulae, sit Tityrus Orpheus. Plin. 10, 12 Vncos", "B": "Certent et cygnis vlulae, fit Tityrus Orpheus. Plin. 10, 12 Vncos"}, "choice": "A", "date": "2026-12-23i"}

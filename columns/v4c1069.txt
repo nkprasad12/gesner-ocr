@@ -90,7 +90,7 @@ ria, alter citeriorem. Ripa vlterior, <i>Quae trans flumen est.</i> Liu.
 42, . . Paterc. 2, 107, 1. Virg. Aen. 6, 314. In vlteriora Curt.
 8, 10, 2. Mirari vlteriora, praesentia sequi Tacit. Hist. 4, 59.
 Loqui vlteriora Ouid. Fast. 5, 532.
-<hw>VLTERIVS</hw>. Adu: [<gr>ἐντιπέρως, προσωτέρω</gr>] Ouid. Met. 2, 875
+<hw>VLTERIVS</hw>. Adu. [<gr><sic corr="ἀντιπέρας">ἐντιπέρας</sic>, προσωτέρω</gr>] Ouid. Met. 2, 875
 Inde abit vlterius: mediique per aequora ponti Fert praedam.
 Ouid. Met. 6, 470 Quotiesque rogabat Vlterius iusto, Prognen ita
 velle ferebat. Tendere Virg. Aen. 12, 938. Tentare Idem
