@@ -7,7 +7,7 @@ aut Hispanis, aut Gallis praefecisset, immanibus ac barbaris nationi-
 bus, <i>etc.</i> Cic. de Inuent. 1, 1 Primo propter insolentiam recla-
 mantes, deinde propter rationem atque orationem studiosius audien-
 tes ex feris et immanibus mites reddidit et mansuetos. Cic. de
-Arusp. Resp. 4 Videbam illud scelus tam importunum, <sic corr="audaciam">audaciiam</sic> tam
+Arusp. Resp. 4 Videbam illud scelus tam importunum, audaciam tam
 immanem adolescentis furentis. Belua Cic. de N. D. 2, 161. <i>et</i>
 Tusc. 4 c. 20. Bestiae, hydra Lernaea, et Draco Hesperidum
 Varro <i>ap.</i> Non. 4, 236. Coeptis immanibus effera Virg. Aen. 4,
@@ -51,7 +51,7 @@ v. 265. Immane dictu Sallust. de Repub. Ord. 1, 2. <i>i. Incredibile.</i>
 Immane, <i>pro Immane dictu, vel Incredibile dictu</i> Hor. Carm. 1, 27, 6
 Vino et lucernis Medus acinaces Immane quantum discrepat. Sal-
 lust. 2 (Fragm. Hist. c. 16) Immane quantum animi exarsere. Im-
-mane quanto angori quantaeque inuidiae fuit Apul. Apol. p. 451. <i>Fla-</i>
+mane quanto angori quantaeque inuidiae fuit Apul. Apol. p. 451. <i>Flo-</i>
 <i>ridi. Vid. Vechner. Hellenolex. 1, 17.</i>
 <hw>IMMANĬTAS</hw>, ātis. f. [<gr>ἀπήνεια, ἀγριότης</gr>]. <i>Saeuitia.</i> Cic. de
 Amicit. 87 Quin etiam si quis asperitate ea est, et immanitate naturae,
@@ -101,4 +101,4 @@ immaturum mortis Propert. 3, 7, 2. Mors immatura, <i>Qua quis an-</i>
 <i>te confectam aetatem senio eripitur ac moritur. Vid.</i> Cic. Philipp. 2,
 110. <i>Et</i> Catil. 4 c. 2 Neque enim turpis mors forti viro potest acci-
 dere, neque immatura consulari, nec misera sapienti. Idem de
-Clar. Orat. 125 c. 33 <sic corr="Damnum">Damaum</sic> enim illius immaturo interitu res Ro-
+Clar. Orat. 125 c. 33 Damnum enim illius immaturo interitu res Ro-

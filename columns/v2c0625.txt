@@ -1,6 +1,6 @@
 Quando autem homo tanta luxuria atque desidia, nisi Februario men-
 se adspirabit in curiam?
-<hw><sic corr="FEBRVLIS">FÆBRVLIS</sic></hw>, <i>item</i> <hw type="alt">FEBRVALIS</hw>, is. <i>et</i> <hw type="alt">FEBRVATA</hw>, ae. f.
+<hw>FEBRVLIS</hw>, <i>item</i> <hw type="alt">FEBRVALIS</hw>, is. <i>et</i> <hw type="alt">FEBRVATA</hw>, ae. f.
 Iuno, <i>a Romanis dicta,</i> quod ipsi mense Februario sacra fiebant: eius-
 que feriae erant Lupercalia, quo die mulieres februabantur a Luper-
 cis amiculo Iunonis, i. e. pelle caprina. Festus. <i>Conf.</i> Varro de L. L.
