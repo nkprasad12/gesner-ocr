@@ -29,7 +29,7 @@ Sessilis obba, <i>Quae sedere videtur, quum sit fundo latiore.</i> Pers. 5, 148.
 <i>Conf.</i> Tertul. Apol. c. 13. <i>et Casaub. ad</i> Pers. l. c.
 <hw>OBBATVS</hw>, a, um. Adi. <i>Instar obbae.</i> Apul. Met. 10 p. 254 Cassi-
 des obbatae. <i>i. Formam obbarum habentes.</i>
-<hw>OBBĬBO</hw>, ĭbi, <sic corr="ĭtum">stum</sic>, ĕre. [<gr>καταπίνω</gr>] <i>Idem quod Bibere.</i> Cic.
+<hw>OBBĬBO</hw>, ĭbi, ĭtum, ĕre. [<gr>καταπίνω</gr>] <i>Idem quod Bibere.</i> Cic.
 Tusc. 1, 96 c. 40 Qui quum coniectus in carcerem, triginta iussu ty-
 rannorum venenum vt sitiens obbibisset, reliquum sic e poculo eiecit,
 vt id resonaret. <i>Sed Victorius Gruterusque leg.</i> obduxisset.

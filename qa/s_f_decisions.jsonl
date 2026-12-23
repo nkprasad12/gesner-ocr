@@ -290,3 +290,5 @@
 {"id": "hq-v2c1110-L040", "readings": {"A": "Detrectat liuor ingenium Homeri Idem de Rem. Amor. 365. Diffi-", "B": "Detrectat liuor ingenium Homeri Idem de Rem. Amor. 365. Dissi-"}, "choice": "B", "date": "2026-12-23f"}
 {"id": "hq-v2c1064-L090", "readings": {"A": "<hw>INDEBĬTVS</hw>, a, um. Adi. [<gr>ἀνόφλητος</gr>] Sen. Herc. Oet. s. 14", "B": "<hw>INDEBĬTVS</hw>, a, um. Adi. [<gr>ἀνόφλητος</gr>] Sen. Herc. Oet. f. 14"}, "choice": "A", "date": "2026-12-23f"}
 {"id": "smps1-v2c1074-L068", "readings": {"A": "Apul. Met. 4 p. 154. Mors Sen. Troad. f. 5. <i>Dialectici</i> Indiuiduum", "B": "Apul. Met. 4 p. 154. Mors Sen. Troad. s. 5. <i>Dialectici</i> Indiuiduum"}, "choice": "B", "date": "2026-12-23f"}
+{"id": "hq-v3c0317-L082#s1", "readings": {"A": "fit,", "B": "sit,"}, "choice": "B", "date": "2026-12-23g"}
+{"id": "hq-v3c0494-L050", "readings": {"A": "posse. <i>Apud</i> Cic. Att. 1, 14 Fufius in concionem produxit Pompe-", "B": "posse. <i>Apud</i> Cic. Att. 1, 14 Fusius in concionem produxit Pompe-"}, "choice": "B", "date": "2026-12-23g"}

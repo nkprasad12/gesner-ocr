@@ -60,7 +60,7 @@ Lucan. 3, 202. Prudent. contra Symmach. 2, 773. Linguae Valer.
 Argon. 1, 61. <i>De dracone.</i> Quercus Stat. Theb. 10, 837. Timauus
 Martial. 8, 28 <i>quod in multa, nempe in nouem ostia fissus prorumpat</i>
 <i>in mare.</i>
-<hw><sic corr="MVLTIFLVVS">MVLTIFIVVS</sic></hw>, a, um. Iuuenc. in Matth. c. 6 Multifluisque
+<hw>MVLTIFLVVS</hw>, a, um. Iuuenc. in Matth. c. 6 Multifluisque
 diem verbis ducendo fatigant. Sermo multifluus Arator. in Act. A-
 post. c. 26.
 <hw>MVLTIFORABĬLIS</hw>, e. Adi. Apul. Met. 10 p. 254, 40 Iam

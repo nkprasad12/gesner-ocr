@@ -30,7 +30,7 @@ quandam adducerentur et patefierent — <i>Hunc</i> mundum <i>signare vide-</i>
 <i>tur Plutarchus in Romulo</i> p. 23 <gr>Βόθρος ὠρύγη περὶ τὸ νῦν Κομίτιον κυκλοτε-</gr>
 <gr>ρὴς ἀπαρχαί τε πάντων, ὅσοις νόμῳ μὲν ὡς καλο͂ις ἐχρῶντο, φύσει δ' ὡς ἀναγ-</gr>
 <gr>καίοις, ἀπέθησαν ἐνταῦθα. Καὶ τέλος ἐξ ἧς ἀφῖκτο γῆς ἕκαστος ὀλίγην κο-</gr>
-<gr>μίζων μο͂ιραν, ἔβαλον εἰς ταῦτα καὶ συνεμέγνυον. Καλοῦσι, δὲ βόθρον τοῦτον</gr>
+<gr>μίζων μοῖραν, ἔβαλον εἰς ταῦτα καὶ <sic corr="συνεμίγνυον">συνεμέγνυον</sic>. Καλοῦσι, δὲ βόθρον τοῦτον</gr>
 <gr>ὧ καὶ τὸν ὄλυμπον ὀνόματι Μοῦνδον. Εἶτα ὥσπερ κύκλον κέντρῳ περιέγραψαν</gr>
 <gr>τὴν πόλιν.</gr> <i>Nempe in hanc fossam rotundam eorum velut specimina con-</i>
 <i>iecere, quibus vel necessitas vel luxuria pretium facit. His deos manes</i>

@@ -76,7 +76,7 @@ mipedem longitudinis, alba quasi mitrula lineatus caput. <i>De basi-</i>
 don. Carm. 9, 204. Arabes mitrati Plin. 6, 28.
 <hw>MITTO</hw>, mīsi, missum, ĕre. [<gr>πέμπω, ἀποστέλλω, ἐπιστέλλω, ἵημι, ἰάλ-</gr>
 <gr>λω, πεμπάζω, βάλλω</gr>] <i>Non tantum sollemni illa significatione est ablegare;</i>
-<i>sed latissime fuso intellectu motum in alia re efficere, siue manu, vt</i> <sic corr="Lapidem">Lapldem</sic>,
+<i>sed latissime fuso intellectu motum in alia re efficere, siue manu, vt</i> Lapidem,
 <i>siue imperio, vt</i> nuntium <i>etc.</i> Ter. Eun. 3, 3, 22 Misit porro orare, vt
 venirem, serio. Cic. Att. 1, 13 Ego tibi aliquid de meis scriptis mit-
 tam. Id. de Senect. 3 Hunc vero librum de senectute ad te misimus,

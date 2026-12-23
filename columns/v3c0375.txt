@@ -44,7 +44,7 @@ arte reddendam. Pollio de XXX Tyr. n. 24 Aurelianus pictus est
 MVSEO EXORNAVIT. Paullin. Epist. 12 Camera musiuo illusa.
 <i>Plurima ex</i> Anastasii vitis Pontiff. <i>Salmas. l. c. qui idem opus esse ait</i> pa-
 vimentatum <i>et</i> musiuum, <i>tessellatione, i. cubicis lapillis vtrumque contex-</i>
-<i>tum, hoc discrimine, vt pauimentum non nisi ad solum,</i> musiuum <i>non nisi</i>
+<i><sic corr="tum">sum</sic>, hoc discrimine, vt pauimentum non nisi ad solum,</i> musiuum <i>non nisi</i>
 <i>ad</i> cameram, trullam, absida s. apsidam <i>referatur. De re</i> ipsa <i>vid. Io.</i>
 <i>Iusti Ciampini Vetera Monimenta, in quibus praecipue</i> musiua opera, <i>sa-</i>
 <i>crarum profanarumque aedium structura, — dissertationibus iconibusque</i>

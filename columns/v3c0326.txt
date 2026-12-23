@@ -33,7 +33,7 @@ das vnius vocis habeat, nisi panniculi nexu distinguantur.
 <gr>Κλὼν</gr> <i>enim</i> caulis <i>est</i> s. ramus. <i>Vid.</i> Apul. de Herb. c. 10. n. 1. <i>et</i> 2.
 Plin. 25, 7.
 <hw>MONOCHROMĂTOS</hw>. [<gr>μονοχρώματος</gr>] <i>Latine Vnius coloris di-</i>
-<i>citur. Vnde et</i> Monochromata Plinio <i>dicuntur, Singulis <sic corr="coloribus">colori us</sic> de-</i>
+<i>citur. Vnde et</i> Monochromata Plinio <i>dicuntur, Singulis coloribus de-</i>
 <i>picta</i> 35, 8 Quod si recipi necesse est, simul apparet multo vetustiora
 principia esse, eosque, qui monochromatis pinxerint, quorum aetas non
 traditur. Id. 35, 3 Pictura Monochromatos dicta Idem 33, 7 Cinna-
@@ -80,7 +80,7 @@ mi ab Epicuro <i>dicuntur,</i> de Nat. Deor. 2, 59 c. 23. Monogrammi
 dicti sunt homines macie pertenues ac decolores Non. 1, 168. <i>Add.</i>
 Lucil. <i>ap.</i> eund. ibid. <gr>Μονόγραμμον</gr> sublestum <i>interpretatur Scal. ad</i>
 Copam <i>vbi de</i> Vappa.
-<hw>MONOLINVM</hw>, i. n. [<gr>μονέλινον</gr>] <i>Monile, quasi dicas Vnifilum.</i>
+<hw>MONOLINVM</hw>, i. n. [<gr>μονόλινον</gr>] <i>Monile, quasi dicas Vnifilum.</i>
 Capitol. in Maximin. Iun. c. 1 Monolinum ex albis. <i>Alii legunt</i> Mo-
 nolium. <i>Vid. Salmas. ad</i> Hist. Aug. p. 255.
 <hw>MONOLITHVS</hw>, a, um. Adi. Columnae Laber. <i>ap.</i> Non. 15, 13

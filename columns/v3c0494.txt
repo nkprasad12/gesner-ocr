@@ -28,7 +28,7 @@ ferias esse: si quidem Flaminica omnibus nundinis in regia Ioui arie-
 tem soleat immolare: sed lege Hortensia effectum, vt fastae essent:
 vti rustici, qui nundinandi causa in vrbem veniebant, lites compone-
 rent. Nefasto enim die Praetori fari non licebat. Ergo, qui ferias
-dicunt, a mendacio vindicantur patrocinio vetustatis; qui <sic corr="contra">contræ</sic>
+dicunt, a mendacio vindicantur patrocinio vetustatis; qui contra
 sentiunt, aestimatu aetatis, quae legem secuta est, vera depromunt.
 Harum originem quidam Romulo assignant <i>etc. Affinis huic est quae-</i>
 <i>stio, vtrum Comitia habere nundinis licitum fuerit. Negat</i> Plinius 18, 3
@@ -47,7 +47,7 @@ beri non licebat, <i>videtur esse a Criticis, qui vellent Plinium in concor-</i>
 <i>Post mutata omnia. Antiqua igitur tempora respicit</i> Iulius Caesar apud
 Macrob. l. c. <i>cum</i> negat, nundinis concionem aduocari posse, id est,
 cum populo agi: ideoque nundinis Romanorum haberi comitia non
-posse. <i>Apud</i> Cic. Att. 1, 14 Fufius in concionem produxit Pompe-
+posse. <i>Apud</i> Cic. Att. 1, 14 Fusius in concionem produxit Pompe-
 ium. Res agebatur in circo Flaminio, et erat in eo ipso loco illo die
 nundinarum <gr>πανήγυρις</gr>. ¶ 2 Nundinae <i>mercatus, quisque</i>
 <i>dictus videtur, non habita ratione stati diei, aut interualli.</i> Plin. Epist.
