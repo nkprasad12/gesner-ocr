@@ -91,9 +91,9 @@ Tum, si qua Sonum procul arma dedere. Sopori aliquem, <i>pro</i>
 <i>Occidere</i> Plaut. Amph. 1, 1, 150. Hor. Serm. 2, 2, 80 Alter, vbi
 dicto citius, curata Sopori Membra dedit, vegetus praescripta ad
 munia surgit. Patri Soporem medicos dare coëgit Nep. 10, 2, 5.
-<i>i. medic<gap reason="damage"/>entum soporiferum.</i> Hor. Serm. 1, 1, 2
+<i>i. medicamentum soporiferum.</i> Hor. Serm. 1, 1, 2
 Quî fit Maecenas, vt nemo quum sibi Sortem
-Seu ratio dederit, seu fors obiecerit, illa
+Seu ratio dederit, seu <sic corr="fors">sors</sic> obiecerit, illa
 Contentus viuat?
 Ouid. Epist. Sabin. 2, 67 Da Spatium, veniamque, peto. Spatium
 conglobandi se, respirandi, <i>aut</i> docendi aliquem: <i>et</i> ad se colligen-

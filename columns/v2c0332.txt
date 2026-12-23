@@ -78,7 +78,7 @@ auribus etiam in monte fissis, <i>scribit</i> Plin. 9 c. <i>pen. vid. et</i> 4, 
 ¶ 2 <i>Viri nomen. Filius Atraci, pater autem Caenidis, qui in virum</i>
 <i>mutatus Caeneus dictus est. Vid. de hoc et aliis hoc nomine viri docti</i>
 <i>ad</i> Ouid. Met. 12, 189, vbi
-<hw>ELATEÏA</hw> proles, <i>laudata modo</i> Caenis <i>vocatur, vt et</i> 497.
+<hw type="alt">ELATEÏA</hw> proles, <i>laudata modo</i> Caenis <i>vocatur, vt et</i> 497.
 <hw>ELAVDO</hw>, āre. Plus, quam Nominare. Festus.
 <hw>ELAVDATIO</hw>, ōnis. f. <i>apud</i> Sidon. . . .
 <hw>ELĂVO</hw>, āui, ōtum, āre <i>siue</i> ĕre. [<gr>ἐκνίπτω</gr>] <i>Perfecte lauare signi-</i>

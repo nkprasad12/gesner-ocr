@@ -282,3 +282,6 @@
 {"id": "hq-v1c0020-L007#s1", "readings": {"A": "Prosiciae.", "B": "Proficiae."}, "choice": "A", "date": "2026-12-23a"}
 {"id": "smps1-v1c0776-L004", "readings": {"A": "tes parati. <i>i.</i> Seu aetate seu sorte praecedet, in supremo mortis die", "B": "tes parati. <i>i. Seu aetate seu forte praecedet, in supremo mortis die</i>"}, "choice": "A", "date": "2026-12-23b"}
 {"id": "hq-v1c1202-L039", "readings": {"A": "<hw>CONSVMTRIX</hw>, īcis. f. Bruma est ampliflui consumtrix <sic corr=\"saeua\">faeua</sic>", "B": "<hw>CONSVMTRIX</hw>, īcis. f. Bruma est ampliflui consumtrix saeua"}, "choice": "B", "date": "2026-12-23c"}
+{"id": "hq-v2c0186-L077", "readings": {"A": "chum illud suum aperiat, et reseret claustra testarum. <i>Nempe</i> Dipty-", "B": "chum illud suum aperiat, et referet claustra testarum. <i>Nempe</i> Dipty-"}, "choice": "A", "date": "2026-12-23d"}
+{"id": "hq-v2c0243-L096", "readings": {"A": "Seu ratio dederit, seu sors obiecerit, illa", "B": "Seu ratio dederit, seu fors obiecerit, illa"}, "choice": "neither", "date": "2026-12-23d"}
+{"id": "hq-v2c0287-L088", "readings": {"A": "<i>Haec, inquam, nescio vnde adferat. Addit</i> Tertull. ad vxor. 2, 8 f.", "B": "<i>Haec, inquam, nescio vnde adferat. Addit</i> Tertull. ad vxor. 2, 8 s."}, "choice": "B", "date": "2026-12-23d"}

@@ -93,7 +93,7 @@ gin. Fab. 23. Deuirginari dicebantur, qui ex ephebis excesserant,
 <hw>DEVIRGINATIO</hw>, ōnis. f. Scribon. Largus Composit. 18 Pue-
 ros vel virgines liberari post complexum et deuirginationem.
 <hw>DEVIRGINATOR</hw>, ōris. m. Gloss. Vet. <gr>διαπαρθενευτής</gr>.
-<hw>DEVĪTO</hw>, āre. [<gr>φυλάττομαι, ἐξίσταμαι, <sic corr="παραιτέομαι">παραιτέυμαι</sic></gr>] <i>Declinare,</i>
+<hw>DEVĪTO</hw>, āre. [<gr>φυλάττομαι, ἐξίσταμαι, παραιτέομαι</gr>] <i>Declinare,</i>
 <i>euitare.</i> Ter. Phorm. 1, 4, 3 Quae neque vti deuitem scio, neque
 quomodo me inde extraham. Idem Andr. 3, 5, 5 Posthac incolumem
 sat scio fore me, nunc si deuito hoc malum. <i>Sic</i> Deuitare mortem

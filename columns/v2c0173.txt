@@ -16,7 +16,7 @@ controuersiis societatis vult diiudicari.
 iudicium venit, aut concertata, aut diiudicata, aut confecta non sunt,
 tamen in ipsis iudiciis permagnum saepe habent pondus. Relinquere
 negotia, diiudicata lite Hor. Od. 3, 5, 54.
-<hw><sic corr="DIIVDICATIO">DIIV'DICATIO</sic></hw>, ōnis. f. [<gr>διάγνωσις</gr>] Cic. de Legib. 1, 56 c. 21
+<hw>DIIVDICATIO</hw>, ōnis. f. [<gr>διάγνωσις</gr>] Cic. de Legib. 1, 56 c. 21
 Nam ista quidem magna diiudicatio est.
 <hw>DIIVDICĀTRIX</hw>, īcis. f. Apul. de Dogm. Plat. 2, p. 15 Virtus
 spectatrix et diiudicatrix omnium rerum, prudentia.

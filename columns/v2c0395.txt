@@ -61,7 +61,7 @@ ciscundi. <i>Quamquam de hoc non valde pugnauerim, cum</i> secundus <i>a ver-</i
 <i>stat, destituit.</i> ¶ 3 <i>Redimus ad etymologiam huius Verbi,</i>
 <i>quod ortum videtur siue Decemuirorum aetate, siue postea, certe ante Ci-</i>
 <i>ceronem, ex formula, quam nunc interpretamur,</i>
-<hw>ERCTVM CITVM</hw>. <i>Hanc formulam fuisse in legibus XII tabb. col-</i>
+<hw type="alt">ERCTVM CITVM</hw>. <i>Hanc formulam fuisse in legibus XII tabb. col-</i>
 <i>ligitur e verbis</i> Seruii <i>ad</i> Aen. 8, 642 Haud procul inde citae Metium
 in diuersa quadrigae Distulerant: <i>vbi ista adscribit:</i> Donatus hoc
 loco contra metrum sentit, dicens, <i>Citae, diuisae, vt est in iure,</i>
