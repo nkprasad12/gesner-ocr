@@ -17,7 +17,7 @@ detur Auct. ad Her. 4 c. 19.
 <hw>CONTORSIO</hw>, ōnis. f. Augustin. Retract. 1, 5.
 <hw>CONTORTOR</hw>, ōris. m. Ter. Phorm. 2, 3, 27 Bonorum ex-
 tortor, legum contortor, <i>i. calumniator, qui peruertit leges.</i>
-<hw>CONTORTE</hw>. Adu. [<gr>συνεστραμμένως</gr>] Cic. de Inu. 1, 25 c. 9
+<hw>CONTORTE</hw>. Adu. [<gr>συνεστραμμένως</gr>] Cic. de Inu. 1, 21 c. 9
 Hic considerandum erit, ne quid perturbate, ne quid contorte dicatur.
 <i>Vid.</i> Perturbate, <i>in</i> PERTVRBO. Cic. Tusc. 3, 22 c. 10 Haec sic
 dicuntur a Stoicis, concludunturque contortius, <i>ad argutiam et subti-</i>

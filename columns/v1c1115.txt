@@ -1,6 +1,6 @@
 <hw>CONCV̄RO</hw>, āre. [<gr>ἐπιμέλομαι</gr>] <i>Simul curare.</i> Plaut. Bacchid.
 1, 2, 23 Pro dignitate opsonii haec concuret coquus.
-<hw>CONCVRĀTOR</hw>, ōris. m. [<gr><sic corr="συνεπιμελητὴς">συνεπεμελητὴς</sic></gr>] <i>Qui simul cum alio</i>
+<hw>CONCVRĀTOR</hw>, ōris. m. [<gr>συνεπιμελητὴς</gr>] <i>Qui simul cum alio</i>
 <i>curam administrat.</i> l. 19 D. de administ. tut. l. 3 §. quaeri potest. D. de
 susp. tut. <i>Eadem ratione vt</i> Contutor, Conreus, et Confideiussor
 <i>dicuntur.</i>

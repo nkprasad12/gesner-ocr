@@ -85,7 +85,7 @@ litates et aegritudines corporum Gell. 6, 1.
 <hw>DEBILITATIO</hw>, ōnis. f. [<gr>ἀσθένημα</gr>] Cic. in Pison. 88 c. 36 Quid
 debilitatio atque abiectio animi tui? <hw type="alt">DEBILITAMENTVM</hw>, <i>Idem</i>
 <i>apud</i> Augustin. <hw type="alt">DEBILITATOR</hw>, ōris, <i>ap. eund.</i> <hw type="alt">DEBILITĀ-</hw>
-<hw>TRIX</hw>, īcis, <i>ap.</i> Hieron.
+<hw type="alt">TRIX</hw>, īcis, <i>ap.</i> Hieron.
 <hw>DEBILITER</hw>. Adu. <i>antiquum</i>, Debilitate, <i>inquit</i> Non. 2, 228.
 Pacuu. Miserent me, lacrimis lingua debiliter stupet.
 <hw>DEBĬLO</hw>, ōnis. m. <i>pro debili.</i> Enn. Debilo homo <i>apud</i> Non. 2, 208.

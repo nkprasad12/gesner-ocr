@@ -97,7 +97,7 @@ Sagittas dearmare.
 <i>extr.</i> Consul triumphans in Vrbem redit, Ciuilio Volscorum duce
 ante currum ducto, praelatisque spoliis, quibus dearmatum exercitum
 hostium sub iugum miserat. <i>Id est, cui ablata fuerant arma.</i>
-<hw>DEARTVARE</hw>. [<gr>ἐυξαρθροῦν</gr>] Quasi per artus
+<hw>DEARTVARE</hw>. [<gr><sic corr="ἐξαρθροῦν">ἐυξαρθροῦν</sic></gr>] Quasi per artus
 concidere, <i>inquit</i>, Nonius 2, 203. Plaut. Capt. (3, 4, 109) Tum igi-
 tur ego aerumnatus, deartuatus sum miser Scelesti hominis technis.
 Deartuatum per artus discissum Non. 1, 314. Deartuare opes, <i>per</i>

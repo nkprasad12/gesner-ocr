@@ -75,7 +75,7 @@ hoc homo denuo vult pallium detexere. <i>Metuit suo tergo a pugnis,</i>
 in l. Sicut lana 68 D. De legat. 3.
 <hw>DETEXENS</hw>, entis. Partic. Cic. in Arat. v. 250 Hic non per-
 petuum detexens conficit orbem.
-<hw>DETĬNEO</hw>, ui, entum, ēre. [<gr>κατέχω, κατείργω, οχέω</gr>] <i>Remo-</i>
+<hw>DETĬNEO</hw>, ui, entum, ēre. [<gr>κατέχω, κατείργω, σχέω</gr>] <i>Remo-</i>
 <i>rari, occupare.</i> Ter. Eun. 2, 2, 49 Detineo te fortasse. Idem
 Phorm. 4, 1, 8 Pol me detinuit morbus. Detinere aliquem et de-
 morari Cic. Fam. 12, 15. Detinere aliquem lepore Idem Att. 4, . .
