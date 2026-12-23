@@ -279,3 +279,4 @@
 {"id": "smps1-v4c0925-L010", "readings": {"A": "ris, vt molliter, et sine noxa corticis taleae superpositae secentur.", "B": "ris, vt molliter, et <sic corr=\"sine\">fine</sic> noxa corticis taleae superpositae secentur."}, "choice": "A", "date": "2026-12-22i"}
 {"id": "hq-v4c0965-L072", "readings": {"A": "de Orat. 2, 91 Fufius neruos in dicendo C. Fimbriae, quos tamen ha-", "B": "de Orat. 2, 91 Fusius neruos in dicendo C. Fimbriae, quos tamen ha-"}, "choice": "A", "date": "2026-12-22j"}
 {"id": "smps1-v4c0945-L072", "readings": {"A": "f. 31 (34) 8. ¶ 2 <i>Vt</i> vendere <i>ponitur, pro commendare.</i> Non", "B": "s. 31 (34) 8. ¶ 2 <i>Vt</i> vendere <i>ponitur, pro commendare.</i> Non"}, "choice": "B", "date": "2026-12-22j"}
+{"id": "hq-v1c0020-L007#s1", "readings": {"A": "Prosiciae.", "B": "Proficiae."}, "choice": "A", "date": "2026-12-23a"}

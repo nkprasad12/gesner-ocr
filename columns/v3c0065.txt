@@ -1,0 +1,105 @@
+<hw>LEVCOCOMVS</hw>, a, um. [<gr>λευκοκόμος</gr>] <i>Albas comas habens.</i> Punica
+mala leucocoma Plin. 13, 19.
+<hw>LEVCOGAEA</hw>, ae. f. <i>Gemma.</i> Plin. 37, 10.
+<hw>LEVCOGRĂPHIS</hw>, ïdis. f. [<gr>λευκογραφὶς</gr>] <i>Lapis Aegyptiacus, a</i>
+<i>lacteo colore nominatus.</i> Plin. 27, 11.
+<hw>LEVCOGRAPHIA</hw>, ae. f. [<gr>λευκογραφία</gr>] <i>Gemma, quae et Ga-</i>
+<i>lactites.</i> Plin. 37, 10.
+<hw>LEVCOION</hw>, i. n. [<gr>λευκόϊον</gr>] <i>Alba s. Candida viola.</i> Plin. 34,
+12 Sed ex eo candidum colorem sentientem violam, leucoion appellant.
+<i>Verum Hard.</i> lonchoton. <i>Neque alias meminit Plinius. Et locus est ob-</i>
+<i>scurus. Certior auctoritas</i> Columellae 9, 4, 4. <i>et</i> 10, 97 <i>vbi</i> Candida
+<sic corr="Leucoia">Leuoia</sic> et flauentia lumina calthae <i>iunguntur.</i>
+<hw>LEVCON</hw>, onis. m. [<gr>Λεύκων</gr>] <i>Rex Ponti, a fratre Oxilocho inter-</i>
+<i>fectus, quod cum eius vxore adulterii et incestus consuetudinem haberet.</i>
+Ouid. in Ibin 310. Leucon <i>etiam Ardeolae genus</i> Plin. 10, 60 <i>et</i> 11, 37.
+<hw>LEVCONIVM</hw>, <i>siue</i> <hw type="alt">LEVCONICVM</hw>, i. n. [<gr>γνάφαλον</gr>] <i>To-</i>
+<i>mentum dicitur.</i> Martial. lib. 11, 22 Culcitra leuconico quam viduata
+suo. Idem lib. 14, 159 Accipe leuconicis vellera rasa sagis. <i>Legitur</i>
+<i>et</i> Lingonicis.
+<hw>LEVCONOTOS</hw>, i. m. [<gr>λευκόνοτος</gr>] <i>Quasi candidus auster.</i> Auson.
+Eidyll. 12, 8 Veliuolique maris constrator leuconotos libs.
+<hw>LEVCOPHAEVS</hw>, a, um. [<gr>λευκόφαιος</gr>] <i>Color natiuus ex albo et</i>
+<i>nigro nomen trahens,</i> <gr>λευκὸν</gr>, <i>album:</i> <gr>φαιὸν</gr>, <i>medium inter album et ni-</i>
+<i>grum, i. fuscum et paene nigrum.</i> Plin. 32, 10 Iecur rubetae
+vel cor adalligatur in panno leucophaeo, et quartanis prodest. Idem
+24, 12 Purpurea aut leucophaea, et quae facillime diluitur. <i>Add.</i>
+Vitruu. 8, 3. <i>Censet Bayfius eum esse colorem, quem Cineritium vocamus.</i>
+<hw>LEVCOPAEĀTVS</hw>, <i>siue</i> <hw type="alt">LEVCOPHAEĀTVS</hw>, a, um.
+[<gr>λευκοφαιωτὸς</gr>] <i>Leucophaeo colore indutus: cuiusmodi sunt Franciscani,</i>
+Martial. 1, 97 Amator ille tristium lacernarum, Et baeticatus atque
+leucopaeatus.
+<hw>LEVCOPHLEGMATIA</hw>, ae. f. [<gr>λευκοφλεγματία</gr>] <i>Certa Hydro-</i>
+<i>pis species, qua tumores per totum corpus oriuntur. Vid.</i> Cels. 3, 21.
+<hw>LEVCOPHORVM</hw>, i. n. [<gr>λευκοφορὸν</gr>] <i>Glutinum auri.</i> Plin. 35,
+6 <i>et</i> 23, 3.
+<hw>LEVCOPHTHALMOS</hw>, i. m. <i>Gemma.</i> Plin. 37, 10 Leuco-
+phthalmos rutila alias, oculi speciem candidam, nigramque continet.
+<hw>LEVCŌPIS</hw>, ïdis. f. [<gr>λευκῶπις</gr>] <i>Albos oculos habens. Ita Graeci</i>
+<i>vocant Artemisiam ob flores albos.</i> Apul. de Herb. c. 10.
+<hw>LEVCOSTICTOS</hw>, i. m. <i>Lapis ab albis punctis nomen habens.</i>
+Plin. 36, 7 Rubet porphyrites in eadem Aegypto: ex eo candidius in-
+teruenientibus punctis, leucostictos vocatur.
+<hw>LEVCOTHĔA</hw>, ae. f. [<gr>Λευκοθέα</gr>] <i>Aurora: quasi alba dea.</i> Cic.
+Tusc. 1, 28 Quid Ino Cadmi filia, nonne Leucothea nominata a Grae-
+cis, Matuta habetur a nostris? <i>Sic</i> de Nat. Deor. 3, 39.
+<hw>LEVCOTHŎE</hw>, es. f. [<gr>Λευκοθόη</gr>] Ouid. Met. 4, 468. <i>Fuit Or-</i>
+<i>cami Babylonii ex Eurynome filia, quam a Phoebo grauidam factam, pater</i>
+<i>crudeliter defodit viuam. Sed Phoebus mutauit eam in arborem tus</i>
+<i>ferentem. Est etiam Asiae Regio turifera. Vid.</i> Plin. 5, 9.
+<hw>LEVCOZOMVS</hw>, a, um. [<gr>λευκόζωμος</gr>] <i>Albo iure conditus.</i> Pul-
+lus leucozomus Apic. 6, 9. <i>Aliis est</i> Leocozumus.
+<hw>LEVCRION</hw>, i. n. <i>Herba, Cynoglossa.</i> Apul. de Herb. c. 96.
+<hw>LEVCROCVTA</hw>, ae. f. <i>Fera Indica.</i> Plin. 8, 21. Solin. c. 55.
+<hw>LEVCTRA</hw>, orum <i>et</i> <hw type="alt">LEVCTRA</hw>, ae. [<gr>Λεύκτρα</gr>] Solinus c. 12
+§. 250 <i>etiam</i> Leuctras <i>videtur vsurpasse. Oppidum est Boeotiae. De eo</i>
+Cic. Tusc. 1, 110. <i>et</i> Off. 1, 61.
+<hw>LEVCTRĬCVS</hw>, a, um. Adi. [<gr>Λευκτρικὸς</gr>] Cic. Tusc. 1, 110.
+Priusque Leuctra tollentur, quam pugnae Leuctricae gloria. Leuctri-
+cam pugnam <i>appellat, in qua Thebani Epaminonda duce res Lacedaemo-</i>
+<i>niorum gloriamque attriuerunt.</i>
+<hw>LEVENNA</hw>, ae. m. Homo leuenna Laber. <i>ap.</i> Gell. 16, 7 <i>i. leuis.</i>
+<hw>LEVI</hw>, <i>Praeteritum a</i> Leo, les. <i>Vid. suo loco.</i>
+<hw>LEVI</hw>. m. <i>Erat tertius Iacobi filius ex Lea.</i> Genes. c. 29. <i>Hinc</i>
+<hw>LEVITA</hw>, <i>vel</i> <hw type="alt">LEVITES</hw>, ae. m. <i>Qui est ex familia Leui: Huic</i>
+<i>rerum sacrarum administratio tradita.</i> Numer. 3, 4. <i>Vid.</i> Arat. 1, 600.
+Leuitae <i>etiam, Ministri dicuntur in</i> N. Test. Fulgentius in praefationem
+libri de Virgiliana contin. <i>sic alloquitur</i> Chalcidium, Leuitarum sanctis-
+sime. <i>Vid.</i> Isidor. 7, 12. Sidon. Epist. 9, 2 <i>Et</i> Hieron. T. 4 lib. 7.
+de Ordin. Eccl.
+<hw>LEVITICVS</hw>, a, um. Genus Leuiticum Vulg. Interpr. Deut. 17,
+9. Stirps Leuitica Id. Ios. 3, 3.
+<hw>LEVITICVS</hw>, i. m. <i>Liber tertius Mosis</i> Isidor. 6, 2. <i>Conf.</i> Ter-
+tul. aduers. Gnostic. c. 2. <i>et</i> aduers. Marc. 4, 23.
+<hw>LEVITONARIVM</hw>, i. n. Colobium sine manicis Isidor. Gloss.
+<hw>LEVIATHAN</hw>, anis. m. <i>Bellua marina.</i> Iob c. 40 <i>et</i> 41. <i>Vid.</i>
+<i>Bochart. Hieroz.</i> 2, 5, 16.
+<hw>LEVICOMIS</hw>, <hw type="alt">LEVICVLVS</hw>, <i>vid.</i> LEVIS.
+<hw>LEVIDENSVS</hw>, a, um. <i>An</i> <hw type="alt">LEVIDENSIS</hw>, e. <i>legitur</i> Cic.
+Fam. 9, 12 Oratiunculam pro Deiotaro, quam requirebas, habebam
+mecum, quod non putaram. Itaque eam tibi misi, quam velim sic
+legas, vt causam tenuem et inopem, nec scriptione magnopere dignam.
+Sed ego hospiti veteri et amico, munusculum mittere volui leuidense,
+crasso filo, cuiusmodi ipsius solent esse munera. Seruius (<i>vt ait Ste-</i>
+<i>phanus, sed nescio vbi</i>) <i>ostendit</i>, Leuidensam vestis esse genus vile, raro
+tenuique textu. <i>Quondam inter hospitum xenia, vestes in primis erant.</i>
+<i>Vnde et apud</i> Iuuen. 9, 30 <i>queritur quispiam</i> vestes donari, duri crassi-
+que coloris Et male percussas textoris pectine Galli. Isid. 19, 22 Vestis
+Leuidensis, quod raro filo fit, leuiterque densata. Pauitensis con-
+traria leuidensi dicta, quod grauiter pressa atque calcata sit. <i>Si igitur</i>
+<i>corrupta est illa vox, quod volunt viri docti, qui</i> leui dente, leui penso,
+vile ac densum <i>etc. emendant ex ingenio: antiquam fateantur corruptio-</i>
+<i>nem necesse est, et, si non Seruio, cuius locum nondum reperi, at Isidoro</i>
+<i>certe, antiquiorem. Quod praetermissa vox insolentior est a Grammaticis,</i>
+<i>aliquid est: sed forte plura praetermissa sunt. Cum nihil varient hic</i>
+<i>libri, non ausim coniecturae posthabere nomen forte ludicrum, forte ex</i>
+<i>comoedia, aut ore vulgi adeo sumtum, cui tamen nec dissimilia sunt</i> Dulca-
+cidus, <i>et, de quo mox dicemus,</i> Leuifidus. <i>Ludens igitur Tullius de</i>
+<i>oratione sua vsurpauerit epitheton vestimento proprium. Vid. praeter viros</i>
+<i>Doctos ad ipsum Ciceronis locum Burm. ad</i> Ouid. Am. 1, 14, 7.
+<hw>LEVIFACIO</hw>, <hw type="alt">LEVIFIDVS</hw>, <hw type="alt">LEVISOMNVS</hw>, <i>vid. post</i> LEVIS.
+<hw>LEVIGO</hw>, <i>vid.</i> Laeuigo sub LAEVIS.
+<hw>LEVĬPES</hw>, ĕdis. Adi. [<gr>ἐλαφρόπους</gr>] <i>Celer et pedibus leuis.</i> Varr.
+de R. R. 3, 12, 6 Lucius Aelius putabat ab eo dictum leporem a celeri-
+tudine, quod leuipes esset. <i>Add.</i> Cic. Arat. v. 121 Subterque pedes,
+quod diximus ante, Orioni’ iacet leuipes lepus.
