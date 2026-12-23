@@ -91,7 +91,7 @@ philosophorum habent disciplinae ex ipsis vocabula. Sall. Cat.
 52, 11 Iam pridem equidem nos vera rerum vocabula amisimus; quia
 bona aliena largiri liberalitas; malarum rerum audacia fortitudo vo-
 catur. Deligitur artifex talium, vocabulo Locusta Tac. Ann. 12, 66
-3. <i>add.</i> ib. c. 27. <i>et</i> 13, 12, 1. Tu mihi iuncta tora, mihi iuncta
+3. <i>add.</i> ib. c. 27. <i>et</i> 13, 12, 1. Tu mihi iuncta <sic corr="toro">tora</sic>, mihi iuncta
 vocabula sumes: Nam tibi mutatae Libera nomen erit Ouid. Fast. 3,
 511 <i>de Baccho ad Ariadnen. conf.</i> Tac. Hist. 2, 62, 3. Plin. 3, 1 Voca-
 bula oppidorum. <i>Et</i> 2, 1 Quem Graeci nostrique eodem vocabulo

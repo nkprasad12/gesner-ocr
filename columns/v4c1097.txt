@@ -41,12 +41,12 @@ clamque palamque. <i>Sed al.</i> voluptas, gaudia <i>etc. Optima forte</i>
 <i>lectio</i> volutat gaudia. <i>Librarii dederant more suo</i>, Voluptat.
 <hw>VOLVPIA</hw>, ae. f. Dea, voluptates hominibus afferens August. de
 Ciu. Dei 4, 8.
-<hw>VOLVSIVS</hw>, i. m. [<gr>Οὐολέσιος</gr>] <i>Poëta Patauinus, qui Ennium</i>
+<hw>VOLVSIVS</hw>, i. m. [<gr>Οὐολούσιος</gr>] <i>Poëta Patauinus, qui Ennium</i>
 <i>secutus, rerum gestarum Populi Romani annales carmine scripsit.</i> Catul-
 lus 36 Annales VolusI, cacata charta —
 At vos interea venite in ignem
 Pleni ruris et inficetiarum
-Annales Volusi ; cacata <sic corr="charta">chærta</sic>.
+Annales Volusi ; cacata charta.
 Idem de Smyrna Cinnae Poëtae s. 92, 7
 At Volusi Annales Paduam morientur ad ipsam,
 Et laxas scombris saepe dabunt tunicas.

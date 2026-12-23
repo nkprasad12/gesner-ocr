@@ -70,7 +70,7 @@ bor, platanus est: at quod non est arbor, vtique platanus non est.
 Nec quod non est virtus, vtique potest esse iustitia. Ibid. Sol co-
 lorat: non vtique qui est coloratus, a sole est. Sapienti propo-
 situm est, non vtique, quod tentat, efficere; sed omnia recte facere;
-gubernatore propositum est, vtique nauem in portum perducere Sen.
+<sic corr="gubernatori">gubernatore</sic> propositum est, vtique nauem in portum perducere Sen.
 Ep. 85. Abiero vtique siue hinc, siue ero hic oppressus, ea ma-
 neat opinio Pseudo-Cic. Anteq. iret in Exil. 23. Mittas vtique ad
 me tabellarios Cic. Att. 6, 1. Qui non, si oportet, vlcisci vult;

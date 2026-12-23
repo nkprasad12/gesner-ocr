@@ -296,3 +296,7 @@
 {"id": "hq-v4c1030-L036", "readings": {"A": "pecuniae aut aestimationis, quam amittat, ni sua <sic corr=\"sit\">fit</sic> hereditas, de qua", "B": "pecuniae aut aestimationis, quam amittat, ni sua sit hereditas, de qua"}, "choice": "B", "date": "2026-12-23i"}
 {"id": "hq-v4c1049-L086", "readings": {"A": "hac lege tenetur, et tertia parte bonorum multatur, et infamis sit.", "B": "hac lege tenetur, et tertia parte bonorum multatur, et infamis fit."}, "choice": "B", "date": "2026-12-23i"}
 {"id": "smps1-v4c1072-L031", "readings": {"A": "Certent et cygnis vlulae, sit Tityrus Orpheus. Plin. 10, 12 Vncos", "B": "Certent et cygnis vlulae, fit Tityrus Orpheus. Plin. 10, 12 Vncos"}, "choice": "A", "date": "2026-12-23i"}
+{"id": "hq-v4c1105-L038#s3", "readings": {"A": "fenum", "B": "<i>senum</i>"}, "choice": "A", "date": "2026-12-23j"}
+{"id": "hq-v4c1107-L010", "readings": {"A": "rum differens. <i>Vid.</i> Varro de L. L. 7, 23 <i>et</i> 41. <i>Posteriore loco</i>", "B": "rum disserens. <i>Vid.</i> Varro de L. L. 7, 23 <i>et</i> 41. <i>Posteriore loco</i>"}, "choice": "B", "date": "2026-12-23j"}
+{"id": "hq-v4c1130-L042", "readings": {"A": "mense vtiliter filices Exstirpabis Pallad. Iul. t. 1. Seruire vtiliter", "B": "mense vtiliter silices Exstirpabis Pallad. Iul. t. 1. Seruire vtiliter"}, "choice": "A", "date": "2026-12-23j"}
+{"id": "smps1-v4c1134-L042", "readings": {"A": "vulnera et conferere dextras Stat. Silu. 1, 6, 60. Elusa vulnera", "B": "vulnera et conserere dextras Stat. Silu. 1, 6, 60. Elusa vulnera"}, "choice": "B", "date": "2026-12-23j"}

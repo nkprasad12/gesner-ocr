@@ -66,7 +66,7 @@ veniet, spero. <i>h. e. Non opus erit et necesse.</i> ¶ 6 Vsus,
 <i>pro Consuetudine, id est conuersatione</i> Cic. Fam. 9, 1 Scito enim me,
 posteaquam in vrbem venerim, rediisse cum veteribus amicis, id est
 cum libris nostris in gratiam: etsi non idcirco eorum vsum dimise-
-ram, quod iis succenserem. <i>Ita de <sic corr="librorum">iibrorum</sic>, quasi amicorum, con-</i>
+ram, quod iis succenserem. <i>Ita de librorum, quasi amicorum, con-</i>
 <i>suetudine et familiaritate loquitur.</i> Cic. pro Rosc. Amer. 15 c. 6
 Verum etiam Domesticus vsus et consuetudo. Idem Fam. 7, 33
 Quod sine praenomine familiariter, vt debebas, ad me epistolam mi-
