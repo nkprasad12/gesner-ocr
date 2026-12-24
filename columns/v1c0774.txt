@@ -80,7 +80,7 @@ hodie Cracouia. Vulgo <i>Cracaw</i>, Poloniae regia.
 <hw>CARPASVM</hw>, i. n. <i>Planta est Dioscoridi 6, 13 cuius succus sopo-</i>
 <i>rem citamque strangulationem adducit. Hic memoranda, quia inter spe-</i>
 <i>cies ad vectigal pertinentes refertur</i> l. 16 §. 7 de Publ. et vectigal.
-<hw>CARPĂTHOS</hw>, i. n. <i>siue</i> <hw type="alt">CARPATHVS</hw>, i. m. [<gr>Κάρπαθος</gr>]
+<hw>CARPĂTHOS</hw>, i. n. <i>siue</i> <hw type="alt">CARPĂTHVS</hw>, i. m. [<gr>Κάρπαθος</gr>]
 <i>Insula est inter Aegyptum et Rhodum sita. Hinc</i>
 <hw>CARPATHIVS</hw>, a, um. Adi. Hor. Carm. 1, 35, 8 Quicunque
 Bithyna lacessit Carpathium pelagus carina. Gurges Carpathius

@@ -88,7 +88,7 @@ Glabri <i>enim depiles sunt.</i> Cic. Att. 6, 1.
 <hw>GLABRO</hw>, āre. [<gr>ψιλόω</gr>] <i>Pilos auferre.</i> Columel. 12, 53 Quum
 ab aqua pridie sues prohibiti sunt, postero die mactantur: et vel
 aqua candente, vel ex tenuibus lignis flammula facta glabrantur.
-<hw>GLABREO</hw>, ēre. [<gr>ψιλοῦμαι</gr>] <i>Pro eo quod est Glabrum fieri vtïtur</i>
+<hw>GLABREO</hw>, ēre. [<gr>ψιλοῦμαι</gr>] <i>Pro eo quod est Glabrum fieri vtĭtur</i>
 Columel. 2, 9 Loca glabrentia.
 <hw>GLABRESCO</hw>, ĕre. [<gr>μαδάω</gr>] <i>Glabrum fieri, i. Sine pilis aut ca-</i>
 <i>pillis aut plumis fieri, quod euenit nonnunquam aliquo morbo.</i> Glabre-
