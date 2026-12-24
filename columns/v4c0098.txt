@@ -66,8 +66,8 @@ recumbere cliuo, Quem tua felicem Zoïle coena facit. Plin.
 Epist. 9, 23, 4 Recumbebat mecum vir egregius Fabius Rufinus, super
 eum municeps ipsius. Plin. 17, 22 Adeo non recumbat (<i>vitis</i>) in
 eo (<i>iugo</i>) nec delicate se spargat. Cic. de Orat. 2, 287 c. 71 Vt
-M. Lepidus quum caeteris in campo exercentibus in <gap reason="damage"/>rba ipsa recu-
-buisset, Vellem hoc esset, inquit, laborare. <gap reason="damage"/>mo recumbere
+M. Lepidus quum caeteris in campo exercentibus in <supplied source="ONB">he</supplied>rba ipsa recu-
+buisset, Vellem hoc esset, inquit, laborare. <supplied source="ONB">Hu</supplied>mo recumbere
 Ouid. Met. 14, 100. Ne in palude recumbat <i>pons</i> Catull. 17, 3.
 Ceruix collapsa in humeros recumbit Virg. Aen. 9, 434. Ipsa sibi
 est oneri ceruix, humeroque recumbit Ouid. Met. 10, 195. Onus

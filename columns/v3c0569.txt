@@ -87,7 +87,7 @@ bus offunderet. Errorem alicui Liu. 34, 6. Rubor subitus offun-
 ditur illi Sen. Epist. 11. Cic. Tusc. 3, 82 Si quid Tenebrarum
 offudit exilium. Offundere <i>et</i> Effundere <i>saepe in MSS. permutantur:</i>
 <i>vid. N. Heins. ad</i> Sil. 2, 151. <i>it. Drakenb. ibid.</i> 10, 366.
-<hw>OFFV̄SVS</hw>, a, um. Partic. [<gap reason="damage"/><gr>θεὶς</gr>] Pauore offusus Tacit.
+<hw>OFFV̄SVS</hw>, a, um. Partic. [<gr><supplied source="ONB">περιχυ</supplied>θεὶς</gr>] Pauore offusus Tacit.
 Ann. 11, 31, 3. Caligo offusa animis Cic. Tusc. 5, 6. Idem pro
 Rosc. Amer. 91 Qui tanquam si offusa Reipublicae sempiterna Nox
 esset, ita ruebant in tenebris, omniaque miscebant. Tacit. Ann. 11,

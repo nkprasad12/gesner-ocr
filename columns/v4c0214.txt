@@ -20,7 +20,7 @@ pr. Cons. Stil. 2, 346. Tremulus Lucret. 1, 918. ¶ 2 <i>Verba:</i>
 Adimere risum, <i>vid.</i> ADIMO. Cic. Tusc. 2, 17 c. 7 Epicurus ea
 dicit, vt mihi risus Captare videatur. Solutos qui Captat homi-
 num risus Hor. Sat. 1, 4, 82. Compescere mappa <i>in os intrusa nimi-</i>
-<i>rum: gestus parc</i><gap reason="damage"/><i>icus</i> Hor. Serm. 2, 8, 63. Componitur non bene
+<i>rum: gestus par<supplied source="ONB">asit</supplied>icus</i> Hor. Serm. 2, 8, 63. Componitur non bene
 risus ore mendaci Tibul. 3, 7, 3. Conciliatur risus Quinctil. 6, 3.
 Cic. de Orat. 2, 235 c. 58 Atque illud primum quid sit ipse risus, quo
 pacto concitetur, vbi sit, quo modo existat, atque ita repente erum-

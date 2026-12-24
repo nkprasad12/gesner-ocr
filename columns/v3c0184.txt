@@ -98,5 +98,5 @@ Malacissandi articuli Sen. Ep. 66. <i>al.</i> malaxando. <i>vid. Taubm. ad</i>
 Plaut. p. 539. Malacizo, Malacisso Cornut. de Orthogr. c. 1 <i>extr.</i>
 <hw>MALASSO</hw>, āre. <i>Mollio, subigo, maturo. vnde</i> Commalasso,
 <i>quod vide.</i>
-<hw>MALAGĬNVM</hw>, i. <gap reason="damage"/> Emplastrum quod sine igne conficitur Plin.
+<hw>MALAGĬNVM</hw>, i. <supplied source="ONB">n.</supplied> Emplastrum quod sine igne conficitur Plin.
 Valer. 3, 12.

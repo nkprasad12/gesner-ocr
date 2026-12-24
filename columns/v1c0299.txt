@@ -29,7 +29,7 @@ nunc Falernum est. <i>Emendat Harduinus,</i> vbi nunc Salentum est.
 <i>Vid.</i> Io. Rhod. ad Scribon. c. 64 p. 123. <i>et ad</i> c. 257 p. 325. <i>Iam</i> Ami-
 neum maiusculum et minusculum <i>laudant</i> Cato. 6, 4. <i>et</i> 7, 2. Varro
 R. R. 1, 25. Amineae vites <i>quales, et quot generum sint, copiose expli-</i>
-<gap reason="damage"/> Colum. 3, 2, 7 sqq. <i>Add.</i> Pall. Feb. 9, 4. Amineae vetustissimae
+<i><supplied source="ONB">cat</supplied></i> Colum. 3, 2, 7 sqq. <i>Add.</i> Pall. Feb. 9, 4. Amineae vetustissimae
 eque vineae Col. 3, 9, 3. Amineum <i>quoque</i> vinum <i>legendum</i> Veget.
 Veter. 2, 22, 8. <i>pro vulgato</i> Amenium. <i>Est etiam</i> Aminaeum vinum l.
 vlt. §. 1 D. de vino ol. trit. leg.

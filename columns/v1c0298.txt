@@ -29,8 +29,8 @@ INCIPIO. Incidere in amicitias malorum Cic. in Lael. 42. Increpuit
 amicitias muliebres Tacit. Ann. 5, 2. Ouid. Trist. 4, 5, 24 Teque
 (quod est rarum) praesta constanter ad omne Indeclinatae munus
 amicitiae. Indulgere amicitiis nouis, <i>vid.</i> INDVLGEO. Iniunxit ami-
-citiam cum eo, <i>vid.</i> INIVNGO. Instituere amicitiam cum aliquo <gap reason="damage"/>
-34, 31 <i>et</i> 32. Instituendarum amicitiarum consuetudo Cic. de Fin. <gap reason="damage"/>
+citiam cum eo, <i>vid.</i> INIVNGO. Instituere amicitiam cum aliquo <supplied source="ONB">Liu.</supplied>
+34, 31 <i>et</i> 32. Instituendarum amicitiarum consuetudo Cic. de Fin. <supplied source="ONB">1,</supplied>
 70. Iungere sibi pares amicitias Ouid. Trist. 3, 4, 44. Iungere ami-
 citias et consuetudines cum aliquo Cic. pro Deiot. 27 c. 9. Ad amici-
 tiam sociali foedere inter se iungendam coire Liu. 34. 57. <i>Add.</i> c. 58

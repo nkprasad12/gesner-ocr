@@ -96,8 +96,8 @@ Plin. 4, 12.
 scianus. Cicero <i>autem</i> in Orat. 153 c. 45 <i>a</i> Paxillo, Palus <i>per contra-</i>
 <i>ctionem deducit: ait enim</i>, Quomodo enim vester Axilla Ala factus
 est, nisi fuga literae vastioris? quam literam etiam e maxillis, e ta-
-xillis, et vexillo et paxillo <gap reason="damage"/>nsuetudo elegans Latini sermonis euellit.
-Colum. 8, 8 Vel si ita non <gap reason="damage"/>mpetit, paxillis adactis tabulae superpo-
+xillis, et vexillo et paxillo <supplied source="ONB">co</supplied>nsuetudo elegans Latini sermonis euellit.
+Colum. 8, 8 Vel si ita non <supplied source="ONB">co</supplied>mpetit, paxillis adactis tabulae superpo-
 nantur. Idem 8, 10. Plin. 17, 21. <i>et</i> 19, 7. Varro <i>apud</i> Non. 2,
 649 Nouum cribrum nouo paxillo pendeat. Nouam haeresin nouo
 paxillo suspendisse Varro ib.

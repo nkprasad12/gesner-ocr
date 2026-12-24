@@ -48,7 +48,7 @@ duodenique inter se communes. <i>de Britannis loquitur.</i> Deni crea-
 bantur Cic. de Legib. 3, . .
 <hw>DENYMPHALIS</hw>, e. Adi. Denymphales feriae Papias, <i>i. quibus</i>
 <i>non licebat aquam inducere in agros. Miror, si solus Papias seruauit has</i>
-<i>ferias: quid si</i> Denicales <i>hi<gap reason="damage"/> latent?</i>
+<i>ferias: quid si</i> Denicales <i>hi<supplied source="ONB">c</supplied> latent?</i>
 <hw>DEO</hw>. [<gr>Δηὼ</gr>] <i>Ceres inter alia cognomina a Graecis appellatur. Hinc</i>
 <hw>DEŌIS</hw>, Proserpina <i>cognominata est forma patronymica.</i> Ouid.
 Met. 6, 114 Mnemosynen pastor, varius Deoida serpens. Virgineas

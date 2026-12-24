@@ -21,7 +21,7 @@ Idem 7, 33 Strages ipsa caede foedior. <i>Conf.</i> Virgil. Aen. 2, 502. <i>Sic<
 Calido tellurem sanguine foedat Ouid. Met. 6, 238. Cic. Fam. 4, 4
 Perculsa et prostrata foedissimo bello iacent omnia. <i>Conf. plura in</i>
 <i>verbo</i> FOEDO. <i>De pestilentia</i> Liu. 3, 32 <i>pr.</i> Foeda homini, foeda
-pec<gap reason="damage"/> Foedum, <i>Crudele.</i> Ter. Eun. 5, 4, 21 Proh fidem deûm
+pec<supplied source="ONB">ori.</supplied> Foedum, <i>Crudele.</i> Ter. Eun. 5, 4, 21 Proh fidem deûm
 facinus foedum. Virg. Aen. 4, 195 Haec passim dea foeda virûm dif-
 fundit in ora. <i>de Fama.</i> Sall. Cat. c. 15 Foedi oculi. Bellum foe-
 dissimum Cic. Att. 7, 25 (26) Exitum iudicii foedum et pernicio-
@@ -40,7 +40,7 @@ sacrauerat ignes. Romam vero ipsam foedauit aduentus tuus Cic.
 in Pison. 53 c. 22. Contactu Virgil. Aen. 3, 227. Ora vnguibus
 foedans Idem Aen. 4, 55. Ferro Virg. Aen. 2, 55. <i>Add.</i> ib. 11, 86.
 Sanguine Ouid. Met. 6, 238. Dies imbre foedatus est Mamertin.
-Pa<gap reason="damage"/> Maxim. c. 12. Cato <i>apud</i> Plin. 29, 1 Nos quoque dictitant
+Pa<supplied source="ONB">n.</supplied> Maxim. c. 12. Cato <i>apud</i> Plin. 29, 1 Nos quoque dictitant
 barbaros, et spurcius nos quam alios opicos appellatione foedant.
 Nefario scelere foedare aliquem Cic. de Arusp. Resp. 46. Verbe-
 ribus foedare Tacit. Hist. 3, 77. Vestis serica viros foedat Idem

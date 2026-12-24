@@ -63,7 +63,7 @@ longos habitus, et flammea sumit. Vet. Schol. fimbrias <i>intelligit. Sunt</i>
 <i>fastigii alicuius mulieres, non item humiliores, nisi dissimulaturae forte</i>
 <i>humilitatem, vterentur.</i> Ouid. Am. 3, 169 Quid de veste loquar?
 nec vos, segmenta, requiro: Nec quae bis Tyrio murice, lana,
-rube<gap reason="damage"/> <i>conf.</i> Auson. Mosell. v. 119. <i>Ferrar. de</i> Re <i>Vest.</i> 3, 17. <i>Salmas.</i>
+rube<supplied source="ONB">s.</supplied> <i>conf.</i> Auson. Mosell. v. 119. <i>Ferrar. de</i> Re <i>Vest.</i> 3, 17. <i>Salmas.</i>
 <i>ad</i> Vopisc. Aurel. c. 46.
 <hw>SEGMENTĀTVS</hw>, a, um. Plautus . . . Quam pulchre seg-
 mentatam vestem. Velamina sacri pontificis, Queis segmentatus

@@ -28,8 +28,8 @@ tur, in iis caulis prior intelligitur, quam folium. Et in croco flos
 quidem impellitur caule, in scilla vero caulis exit, deinde flos ex eo
 emergit. Idem 19, 5 Nobilissima est scilla, quamquam medicamini
 nata, acetoque exacuendo. Nec vlli amplitudo maior, sicut nec vis
-asperior. Duo genera medica : Masculus albis foliis, femina <gap reason="damage"/>is:
-et tertium genus est cibis gratum : epimenidium vocatur, a<gap reason="damage"/>tius
+asperior. Duo genera medica : Masculus albis foliis, femina <supplied source="ONB">nigr</supplied>is:
+et tertium genus est cibis gratum : epimenidium vocatur, a<supplied source="ONB">ngus</supplied>tius
 folio, ac minus aspero : Seminis plurimum omnibus. Varro
 R. R. 2, 7, 8 <i>de equo admissario</i>, Si fastidium saliendi est, scillae me-
 dium conterunt cum aqua ad mellis crassitudinem : tum ea naturam

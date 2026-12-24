@@ -86,7 +86,7 @@ Off. 3, 9 Qui e diuisione tripertita duas partes absoluerit, huic necesse
 est restare tertiam. <i>Item</i> ad Brut. 15 Longa sunt, quae restant.
 De viginti restabam solus Ouid. Met. 3, 687. Duae noctes re-
 stant de mense secundo Ouid. Fast. 2, 758. <i>Cum Dat.</i> Quantum
-infinitae caedi restitisset Cic. Catil. 3 c. 10. <i>Sic</i> Virg. Aen. <gap reason="damage"/>, 271
+infinitae caedi restitisset Cic. Catil. 3 c. 10. <i>Sic</i> Virg. Aen. <supplied source="ONB">7</supplied>, 271
 Hoc Latio restare canunt, <i>i. fatis destinari.</i> Restat reliquum, Ter.
 Hec. 4, 2, 11. Cic. de Inuent. 2, 109 Quid etiam nobis ex eo ge-
 nere restet et quare restet, admonendum videtur. Id restat, <i>iro-</i>

@@ -25,7 +25,7 @@ Q. Frat. 3, 1 Spero paucis mensibus opus Diphili perfectum fore.
 Pauci, apud antiquos pro Bonis ponebantur, vt Multi pro Malis <i>au-</i>
 <i>ctore</i> Nonio 12, 4. Cic. in Orat. 13 Iactationem habuit in populo,
 nec paucorum iudicium reprehensionemque pertimuit. <i>Compar.</i>
-Liu. 24, 42 Hostium pauciores superfuerant. Pauciores die<gap reason="damage"/> Paull.
+Liu. 24, 42 Hostium pauciores superfuerant. Pauciores die<supplied source="ONB">s</supplied> Paull.
 in l. 2 D. de iur. deliberandi. <i>Superl.</i> Plin. 10, 59 Anseres alias
 plurima oua sedecim, paucissima septem. Cels. 7, 2 Quam paucissi-
 mae plagae.

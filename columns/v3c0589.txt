@@ -8,7 +8,7 @@ Cael. Aurel. Acut. 3, 8, 9. <i>etc. Conf.</i> Virg. Georg. 1, 339. Bonitas Ope-
 rantior Tertull. <i>adu.</i> Marc. 4, 2. Praestantius atque operantius si-
 napi C. Aurel. Acut. 2, 9. Clysteres adhibere operantissimos C.
 Aurel. Acut. 2, 39.
-<hw>OPERĀTVS</hw>, a, <gap reason="damage"/>m. Partic. [<gr>ἐργασθεὶς</gr>] Liu. 4, 60 Saltem ac-
+<hw>OPERĀTVS</hw>, a, <supplied source="ONB">u</supplied>m. Partic. [<gr>ἐργασθεὶς</gr>] Liu. 4, 60 Saltem ac-
 quiescere eo tempore, quo corpus addictum atque operatum Reipubli-
 cae esset. Iuuentus operata connubiis nouis aruis Virg. Aen. 3, 136.
 Tac. H. 5, 20 Operatus materiis caedendis miles. In cute curan-

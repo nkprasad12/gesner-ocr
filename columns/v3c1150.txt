@@ -86,8 +86,8 @@ mo animal prouidum, sagax, <i>etc.</i> Cic. de Legib. 1, 22 c. 7. La-
 bor Sil. 7, 65. Mens Horat. Carm. 3, 5, 13. Mens proui-
 da rerum futurarum Cic. de Diuin. 2, 117 c. 57. Natura con-
 sultrix et prouida Id. de Nat. Deor. 2, 58. Orator prudens et
-prouidus Id. in Partit. 15. Virtus C<gap reason="damage"/>ud. in Eutrop. 402.
-<hw>PROVĬDE</hw>. Adu. [<gr>προνοητικῶς</gr>] <i>Di<gap reason="damage"/>nter.</i> Plin. 10, 33 Iam
+prouidus Id. in Partit. 15. Virtus C<supplied source="ONB">la</supplied>ud. in Eutrop. 402.
+<hw>PROVĬDE</hw>. Adu. [<gr>προνοητικῶς</gr>] <i>Di<supplied source="ONB">lige</supplied>nter.</i> Plin. 10, 33 Iam
 publicum quidem omnium est, tabulata ramorum sustinendo nido
 prouide eligere.
 <hw>PRŌVINCIA</hw>, ae. f. [<gr>ἐπαρχία</gr>] <i>Proprie</i> Prouinciae <i>dictae sunt</i>

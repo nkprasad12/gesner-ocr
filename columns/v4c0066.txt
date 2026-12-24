@@ -7,7 +7,7 @@ bula sane probabilis P. Antistius Cic. in Brut. 226.
 bus Sarisber. 5, 6. <i>Si antiquum sit nomen</i> rabulus, <i>facilius apparet, cur</i>
 <i>anseribus quoque</i> rabulas <i>compararit</i> Cic. pro Rosc. Am. 56.
 <hw>RABVLATIO</hw>, ōnis. f. Forensis Mart. Capella l. 6. <i>et</i> Symm.
-<gap reason="damage"/>, 23.
+<supplied source="ONB">3</supplied>, 23.
 <hw>RABVLATVS</hw>, ûs. m. Audiri, licet perstreperent, nullo po-
 tuere rabulatu, <i>i. quantumuis clamarent</i> Mart. Capella l. 2.
 <hw>RABVLANVS</hw>, <i>vid.</i> Radulanus, <i>in</i> RADO.

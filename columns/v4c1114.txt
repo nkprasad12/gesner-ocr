@@ -7,7 +7,7 @@ VSTRINVM APPLICARI NON LICET.
 <hw>VROPYGIVM</hw>, <i>et</i> <hw type="alt">OROPYGIVM</hw>, i. n. [<gr>οὐροπύγιον</gr>] <i>Est angusta</i>
 <i>et vltima spinae pars, siue (vt Iulius Pollux inquit) spondylii finis po-</i>
 <i>dici imminentis, quasi terminus pygae, siue finis vertebrae.</i> Martial. 3, 93
-Et anati<gap reason="damage"/> habeas vropygium macrae.
+Et anati<supplied source="ONB">s</supplied> habeas vropygium macrae.
 <hw>VRPIX</hw>, <i>vel</i> <hw type="alt">VRPEX</hw>, icis. m. [<gr>ἅρπαξ</gr>] <i>Instrumentum rusticum.</i>
 Cato 10 Vrpicem vnum, crates stercorarias quatuor villicum habere
 oportet.

@@ -20,7 +20,7 @@ bratus visus Sil. 13, 342. <i>Plural.</i> Nostris nempe omnes pereunt
 sub nocte colores Visibus Prudent. Hamart. v. 883. ¶ 3 <i>Pro</i>
 Visis, <i>s. his quae videntur, extraordinariis praesertim ponitur.</i> Plin. 7,
 22 Nam Cimbricae victoriae, Castoresque Romani qui Persicam victo-
-riam ipso die quo contingit n<gap reason="damage"/>ntiauere, visus, et numinum fuere
+riam ipso die quo contingit n<supplied source="ONB">u</supplied>ntiauere, visus, et numinum fuere
 praesagia Liu. 26, . . . Nocturnos visus dixit. Virg. Aen. 3, 36
 Rite secundarent visus. Defixus acerbo visu Val. Argon. 8, 369.
 Obstupuit visu Aeneas Virg. Aen. 5, 90. Tremefactus visu Idem

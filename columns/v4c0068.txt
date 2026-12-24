@@ -1,4 +1,4 @@
-<i>Schwartzi</i><gap reason="damage"/>. <i>Sed in Imperatorum et tyrannorum tertii saeculi numis</i>
+<i>Schwartzi<supplied source="ONB">us</supplied></i>. <i>Sed in Imperatorum et tyrannorum tertii saeculi numis</i>
 <i>nescio an semper diuinitatem, consecrationemue</i> corona radiata <i>s.</i> caput
 radiatum <i>indicet.</i> Radiatus saepe processit Treb. Pollio in Gallieno
 c. 16. <i>i. cum corona tali.</i>

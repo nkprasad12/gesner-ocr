@@ -28,9 +28,9 @@ rant. Val. Flacc. 5, 621 Ambitumque senem.
 <i>ad corpora ambientia refertur</i> [<gr>περίβολος</gr>] Solin. 48 Nam fuliginem
 intrinsecus fauillaceam ambitio tantum extimae cutis cohibet. Idem
 25 Nauigant autem vimineis alueis, quos circumdant ambitione ter-
-<gap reason="damage"/>um bubulorum. ¶ 2 <i>Affectatio dignitatis aut honorum,</i>
-<gap reason="damage"/><gr>λοτιμία</gr>] <i>atque interdum pro actu sumitur, ipsaque adeo petitione,</i>
-<gap reason="damage"/> <i>sic</i> <gr>μέσον</gr> <i>est, prout scilicet animus vel causa eius, qui petit: interdum</i>
+<supplied source="ONB">gor</supplied>um bubulorum. ¶ 2 <i>Affectatio dignitatis aut honorum,</i>
+<supplied source="ONB">[</supplied><gr><supplied source="ONB">φι</supplied>λοτιμία</gr>] <i>atque interdum pro actu sumitur, ipsaque adeo petitione,</i>
+<i><supplied source="ONB">et</supplied> sic</i> <gr>μέσον</gr> <i>est, prout scilicet animus vel causa eius, qui petit: interdum</i>
 <i>pro affectione animi, quae incitat homines, vt ambiant, quomodo fere in</i>
 <i>malam partem accipitur. Satis hoc Epitheta indicabunt.</i> Cic. Off.
 1, 87 c. 25 Miserrima est omnino ambitio, honorumque contentio.

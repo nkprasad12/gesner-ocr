@@ -1,7 +1,7 @@
 bor. 20 Arbores et radicata semina Autumno serito. <i>i. surculos suis</i>
 <i>cum radicibus, plantas. Vid.</i> Sidon. Epist. 7, 8. <i>et</i> 5, 10.
 <hw>RADICŌSVS</hw>, a, um. Adi. [<gr>ῥιζώδης</gr>] <i>Quod multas radices</i>
-<i>habet.</i> Plin. 16, 34 Omnium ederarum generi radicos<gap reason="damage"/>rachia.
+<i>habet.</i> Plin. 16, 34 Omnium ederarum generi radicos<supplied source="ONB">a b</supplied>rachia.
 <hw>RADICĬTVS</hw>. Adu. [<gr>ῥιζόθεν</gr>] <i>A radice, vel Vsque ad radicem.</i>
 Cato c. 50 Herbasque malas omnes radicitus effodito. Plin. 21, 11
 Eruitur post Aequinoctium vernum radicitus. Arbores radicitus

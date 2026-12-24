@@ -102,4 +102,4 @@ agris, <i>Obscurare agros</i>, Stat. Theb. 11, 134. Consumit visum pon-
 tus Sil. 3, 157. <i>i. nauigantes omnia obiecta ex oculis amittunt. Vid.</i>
 <i>Heins. et Drakenb. h. l.</i> Decipere visus alicuius Sen. Herc. fur.
 s. 9. Deprendere aliquid visu Val. Argon. 1, 464. <i>de Lynceo.</i>
-Dirigere visus aliquo Claud. in Eutrop. 2, 133. Duc<gap reason="damage"/> visus per
+Dirigere visus aliquo Claud. in Eutrop. 2, 133. Duc<supplied source="ONB">ere</supplied> visus per

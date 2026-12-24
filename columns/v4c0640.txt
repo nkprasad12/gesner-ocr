@@ -39,7 +39,7 @@ De Sulmonensi mera Cecropis?
 <hw>SVLPHVR</hw>, <i>vel</i> <hw type="alt">SVLFVR</hw>, ŭris. n. [<gr>θεῖον</gr>] <i>In terrae generibus</i>
 <i>refertur a</i> Plinio 35, 15 <i>qui est classicus locus.</i> Quatuor eius genera:
 viuum, quod Graeci apyron vocant, nascitur solidum h. e. globosum:
-eo solo ex omnibus <gap reason="damage"/>neribus medici vtuntur : caetera enim liquore
+eo solo ex omnibus <supplied source="ONB">ge</supplied>neribus medici vtuntur : caetera enim liquore
 constant, et conficiuntur oleo incocta: viuum autem effoditur, trans-
 lucetque et viret. Alterum genus appellant glebam, fullonum tan-
 tum officinis familiare. Tertio quoque generi vnus tantum est vsus

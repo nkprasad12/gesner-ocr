@@ -31,7 +31,7 @@ Met. 8, 567. Arena sparsa Virg. Georg. 3, 234. Capilli
 sparsi Propert. 2, 1, 7. Classis tempestate Liu. 37, 13. Color
 Apul. Flor. 2 p. 348. <i>columbis quibusdam tribuitur.</i> Corpus spar-
 sum Senatus Lucan. 7, 293. Sparsas per aequor Cycladas Virg.
-Aen. 3, 126. <i>vel</i><gap reason="damage"/> <i>ad</i> Sporadas <i>alludens.</i> Dicta papauere et sesamo
+Aen. 3, 126. <i>vel<supplied source="ONB">ut</supplied> ad</i> Sporadas <i>alludens.</i> Dicta papauere et sesamo
 sparsa Petron. c. 1. <i>add.</i> Id. c. 31. Humerus sparsus capillis Hor.
 Carm. 20, 14. Humus sparsa caelesti rore Ouid. Fast. 1, 313.
 Manus sparsae cruore Virg. Aen. 4, 665. Sparsae Manus Plin. 7,

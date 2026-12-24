@@ -45,11 +45,11 @@ combibi purpuram volunt, sufficiunt prius lanam medicamentis qui-
 busdam. Virg. Aen. 2, 210 Ardentesque oculos suffecti sanguine
 et igni. Maculis suffecta genas Valer. Argon. 2, 105. Nubes
 sole suffecta Sen. Qu. Nat. 1, 5. <i>add.</i> 5, 16. Lumina suffecta le-
-t<gap reason="damage"/> Valer. Argon. 1, 821.
-<hw><gap reason="damage"/>VFFICIENS</hw>, entis. Partic. Paullus in l. Conficiuntur. D. de
-iu<gap reason="damage"/> codicil. Quid enim si sufficientium testium facultatem non ha-
-bu<gap reason="damage"/> Sufficiens vigori animi compages corporis Vell. Paterc. 2,
-<gap reason="damage"/> Sufficiens malis Curt. 8, 4, 10. Sufficientissima defini-
+t<supplied source="ONB">ho</supplied> Valer. Argon. 1, 821.
+<hw><supplied source="ONB">S</supplied>VFFICIENS</hw>, entis. Partic. Paullus in l. Conficiuntur. D. de
+iu<supplied source="ONB">re</supplied> codicil. Quid enim si sufficientium testium facultatem non ha-
+bu<supplied source="ONB">it?</supplied> Sufficiens vigori animi compages corporis Vell. Paterc. 2,
+<supplied source="ONB">127, 3.</supplied> Sufficiens malis Curt. 8, 4, 10. Sufficientissima defini-
 tio Tertull. adu. Marc. 5, 2.
 <hw>SVFFECTV̄RVS</hw>, a, um. Partic. [<gr>διαρκήσων</gr>] Ilia suffectura
 calcaribus Stat. Silu. 1, 1, 50.

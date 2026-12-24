@@ -71,8 +71,8 @@ Plin. 9, 25. Damnum numeri pensare Claud. de Raptu Proserp. 1,
 cum crimine Claud. Cons. Hon. 6, 115. Pudorem pensare nece
 Ouid. Epist. 2, 143. Praemia pensamus palmae Stat. Achill. 1, 69.
 <hw>PENSANS</hw>, antis. Partic. [<gr>ἐπισταθμώμενος</gr>] Sil. 4. 152 Et ver-
-tice sacro Pensantes aurum Celtas vmbone fereb<gap reason="damage"/> <i>Ponderantes</i>
-<i>aurum, vel ad pondus accipientes.</i> Damna pe<gap reason="damage"/> marito
+tice sacro Pensantes aurum Celtas vmbone fereb<supplied source="ONB">at,</supplied> <i><supplied source="ONB">i.</supplied> Ponderantes</i>
+<i>aurum, vel ad pondus accipientes.</i> Damna pe<supplied source="ONB">nsans meliore</supplied> marito
 Senec. Oedip. v. 490.
 <hw>PENSANDVS</hw>, a, um. <i>Aliud</i> Partic. [<gr>ἐπισταθμητέος</gr>] Titulus
 pensandus meritis Ouid. Met. 13, 372.

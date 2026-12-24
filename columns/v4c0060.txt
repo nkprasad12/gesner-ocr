@@ -16,7 +16,7 @@ thal. s. 63, 26 Quoi Iupiter ipse Ipse suos diuûm genitor concessit
 amores.
 <hw>QVOIVS</hw>, <i>pro Cuius.</i> Cic. de Legib. 1, 52 Ad finem bonorum
 quo referuntur, et quoius adipiscendi causa sunt facienda, omnia.
-<hw>QVOMĬNVS</hw>. [<gr>ὡς μ<gap reason="damage"/> μὴ οὐ, μὴ οὐχὶ</gr>] <i>i. Vt non, Quin.</i> Ter.
+<hw>QVOMĬNVS</hw>. [<gr>ὡς μ<supplied source="ONB">ὴ,</supplied> μὴ οὐ, μὴ οὐχὶ</gr>] <i>i. Vt non, Quin.</i> Ter.
 Andr. 4, 2, 17 Si poterit fieri, vt ne pater per me stetisse credat, quo-
 minus hae fierent nuptiae, volo. Cic. de Orat. 1, 70 Nullis vt ter-
 minis circumscribat ius suum, quominus liceat vagari quo velit.

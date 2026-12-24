@@ -20,7 +20,7 @@ vindicat libertati. Gloss. Nomiae, <gr>Βενδίκτα ἡ ῥάβδος μεθ
 <gr>τὸν παρόντα ἄνθρωπον εἶναι <sic corr="ἐλεύθερον">ἐλύθερον</sic>, καὶ πολίτην Ρωμαῖον.</gr> Plin. Epist. 7, 16
 Hic (<i>Caelestrius Tiro</i>) nunc Proconsul prouinciam Baeticam per Ti-
 cinum est petiturus. Spero, immo confido, facile me impetratu-
-rum, vt ex itinere deflectat ad te. Si voles vindicta lib<gap reason="damage"/>are, quos
+rum, vt ex itinere deflectat ad te. Si voles vindicta lib<supplied source="ONB">er</supplied>are, quos
 proxime inter amicos manu misisti, nihil est, quod verearis, ne sit
 hoc illi molestum. Cic. pro Rab. Perd. 16 c. 5 An vero seruos
 nostros horum suppliciorum omnium metu dominorum benignitas
@@ -89,7 +89,7 @@ neaticae Varro de R. R. 1, 22. Cultus Colum. 4, 33. Fructus Id.
 seminibus vineaticis nimium me profundos censuisse fieri scrobes.
 Cato c. 11 Ferramenta, falculas vineaticas sex.
 <hw>VINEĀLIS</hw>, e. Adi. [<gr>ἀμπέλειος</gr>] <i>Quod est aptum ad vineam.</i> Colu-
-mel. 3, 12 Sed ne nunc per infinitas <gap reason="damage"/>reni species euagemur, non in-
+mel. 3, 12 Sed ne nunc per infinitas <supplied source="ONB">ter</supplied>reni species euagemur, non in-
 tempestiue commemorabimus Iulii Graecini conscriptam velut formu-
 lam, ad quam posita est limitatio terrae vinealis.
 <hw>VINETVM</hw>, <hw type="alt">VINITOR</hw>, <hw type="alt">VINOSVS</hw>, <i>vid.</i> VINVM.

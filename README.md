@@ -8,7 +8,7 @@ Diplomatic digital edition of Johann Matthias Gesner, *Novus Linguae et Eruditio
 - **Processed (`columns/`)**: 4,962 (4,962 human-reviewed + 0 awaiting review)
 - **Missing scans**: 0
 - **Remaining**: 0
-- **Exported at**: 2026-12-24T01:39:56Z
+- **Exported at**: 2026-12-24T02:22:33Z
 
 ## Directory Layout
 

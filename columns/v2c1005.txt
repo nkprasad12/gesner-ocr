@@ -1,6 +1,6 @@
 bilia et tuta. Plaut. Epid. 3, 2, 6 Proh dii immortales, mihi hunc
 diem dedistis luculentum, vt facilem, atque impetrabilem, <i>quo impe-</i>
-<i>traui, quae optabam.</i> Eff<gap reason="damage"/>ciae impetrabilis rex <i>Seleucus,</i> vt indicat
+<i>traui, quae optabam.</i> Eff<supplied source="ONB">ica</supplied>ciae impetrabilis rex <i>Seleucus,</i> vt indicat
 cognomentum <i>Nicator.</i> Ammian. 14, 8 <i>Actiue, vt</i> Orator impetrabi-
 lis, <i>Qui facile quod vult, impetrat.</i> Plaut. Most. 5, 2, 40 Non potuit
 venire orator magis ad me impetrabilis. <i>Add.</i> Vigilantia <i>et</i> Virtutes

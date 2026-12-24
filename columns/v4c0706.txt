@@ -55,7 +55,7 @@ nibus tacitis. <i>Et</i> Aen. 4, 525 Quum tacet omnis ager, <i>nulla vox</i>
 Marte Ouid. Amor. 2, 18, 36. Iurgia turbida tacuerant Lucan.
 ad Pison. 74. Oculi tacent Ouid. Amor. 2, 5, 17. Plectra
 dolore tacent Idem Epist. 15, 198 Tacitum est, <i>impersonale</i>: Ter.
-Adel. 3, 4, 38 Ignotum est, tacitum est, creditum <gap reason="damage"/> Martial. de
+Adel. 3, 4, 38 Ignotum est, tacitum est, creditum <supplied source="ONB">est.</supplied> Martial. de
 Spectac. 28. Fucinus et pigri taceantur stagna Neronis.
 <hw>TACENS</hw>, entis. Partic. [<gr>κατασιωπῶν</gr>] Aquae tacentes Propert. 4,
 4, 49. Plaut. Rud. 4, 4, 72 Quia enim neque loquens es, neque tacens vn-

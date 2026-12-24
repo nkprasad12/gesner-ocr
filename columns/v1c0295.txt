@@ -29,9 +29,9 @@ cis amicae. Formosa Id. Fast. 5, 339. Magna Iuuen. 4, 20. Mollis
 Ouid. Epist. 3, 114. Tenera Id. de Arte Am. 1, 465. Venales amicae ad
 munus Propert. 2, 16, 21. Insinuare se ad amicam alterius. <i>vid.</i> IN-
 SINVO. <i>Philaenis turpissima</i> Amica Mart. 7, 69. ¶ 2 <i>Hone-</i>
-<gap reason="damage"/><i>amen etiam dicitur</i> Mulier Amica mulieris, <i>v. g.</i> Ouid. Am. 2, 2, 21
-<gap reason="damage"/>ad affectam, quae non languebit amicam Visere. <i>Sic</i> Ter. Hec.
-<gap reason="damage"/>2, 16 Amicas et cognatas deserere et festos dies. Id. Hec. 5, 2, 25
+<i><supplied source="ONB">sta t</supplied>amen etiam dicitur</i> Mulier Amica mulieris, <i>v. g.</i> Ouid. Am. 2, 2, 21
+<supplied source="ONB">Ibit</supplied> ad affectam, quae non languebit amicam Visere. <i>Sic</i> Ter. Hec.
+<supplied source="ONB">4,</supplied> 2, 16 Amicas et cognatas deserere et festos dies. Id. Hec. 5, 2, 25
 Easdem amicas fore tibi promitto. <i>Sic</i> Iuuenal. 6, 353, 455. 481. <i>Sic</i>
 <i>etiam</i> Interpres Vulg. Lucae 15, 9. <i>Sic</i> Inscr. Grut. p. 865, 17 Amicae
 carissimae. <i>it.</i> p. 891, 4. <i>it.</i> p. 892, 8. <i>et</i> p. 888, 10. <i>Add.</i> Lactant. de

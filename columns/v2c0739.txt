@@ -72,10 +72,10 @@ Fricare diutius et pressius 253. Digito 61. Fauces 70. <i>Comica</i>
 <i>lasciuia in supplicantem</i> Plaut. Asin. 3, 3, 88 Nunquam hercle facerem,
 genua ni tam nequiter fricares. <i>Conf.</i> ib. v. 81. Plin. Epist. 8, 18
 Quin etiam (foedum, miserandumque dictu) dentes lauandos, fri-
-candosque praebebat. F<gap reason="damage"/>are corpus oleo Martial. 4, 90. Vncti
-hi sunt Senes : fricari sese <gap reason="damage"/> antiquo volunt Plaut. Pseud. 4, 7, 93.
-Costas arbore Virg. Georg. <gap reason="damage"/> 259. Fricentur pedes manibus siccis
-Scribon. 180. To<gap reason="damage"/> fricantur 71. Plin. 36, 22 <i>Carthago,</i>
+candosque praebebat. F<supplied source="ONB">ric</supplied>are corpus oleo Martial. 4, 90. Vncti
+hi sunt Senes : fricari sese <supplied source="ONB">ex</supplied> antiquo volunt Plaut. Pseud. 4, 7, 93.
+Costas arbore Virg. Georg. <supplied source="ONB">3,</supplied> 259. Fricentur pedes manibus siccis
+Scribon. 180. To<supplied source="ONB">nsillae</supplied> fricantur 71. Plin. 36, 22 <i>Carthago,</i>
 Exercetur halitu maris, fricatur vento et verberatur imbri.
 <hw>FRICATVS</hw>, <i>et</i> <hw type="alt">FRICTVS</hw>, a, um. Part. Fricati diutius presse
 Scribon. 104. Si prurit frictus ocelli angulus, inspecta genesi colly-

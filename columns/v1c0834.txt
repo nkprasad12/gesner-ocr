@@ -32,7 +32,7 @@ Met. 4, 281 Te quoque nunc adamas, quondam fidissime paruo Cel-
 me Ioui. <i>Vid. quos laudat Burm. et Muncker. ad</i> Hygin. f. 139.
 <hw>CELO</hw>, āre. [<gr>ἀποκρύπτω</gr>] <i>Abscondere, tegere.</i> Ouid. de Arte
 Am. 2, 409 Quae bene celaris, si qua tamen acta patebunt, Illa licet
-pateant, tu tamen vsque nega. Virg. Aen. 6, 443 Hic quos dur<gap reason="damage"/>
+pateant, tu tamen vsque nega. Virg. Aen. 6, 443 Hic quos dur<supplied source="ONB">us</supplied>
 amor crudeli tabe peredit Secreti celant calles, et myrtea circum
 Silua tegit. Cic. Off. 3, 37 c. 8 Atque etiam ex omni deliberatione
 celandi et occultandi spes opinioque remouenda est. Satis enim nobis,

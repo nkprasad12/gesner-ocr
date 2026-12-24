@@ -15,7 +15,7 @@ violacium facere. <i>Modo non sit</i> Violatum <i>dicendum, vt ibid.</i>
 ROSATVM.
 <hw>VIOLARIVS</hw>, i. m. [<gr>ἰοβάπτης</gr>] <i>Violacei coloris infector.</i> Plaut.
 Aul. 3, 5, 36 Flammearii, violarii, carinarii.
-<hw>VIOLARIVM</hw>, i. n. [<gr>ἰὼν</gr>] Locus vbi nascuntur viol<gap reason="damage"/>e, <i>inquit</i>
+<hw>VIOLARIVM</hw>, i. n. [<gr>ἰὼν</gr>] Locus vbi nascuntur viol<supplied source="ONB">a</supplied>e, <i>inquit</i>
 Seruius <i>ad</i> Virg. Georg. 4, 32 Irriguumque bibant violaria fontem.
 Hos ego, qui canent, frutices, violaria vidi Ouid. A. A. 3, 67. <i>Add.</i>
 Colum. 10, 259. Ouid. Fast. 4, 435.

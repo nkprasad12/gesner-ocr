@@ -60,7 +60,7 @@ tur. Arena Vitruu. 1, 4 <i>extr.</i>
 39 Haec qua diximus ratione fluuiata decorticatur. <i>i. Macerata in aqua</i>
 <i>fluuiatili. Sic dicere possumus</i> Cannabem fluuiatam <i>et</i> Linum.
 <hw>FLVVITO</hw>, āre. <i>pro Fluitare, ex MSS.</i> Solin. c. 35 <i>produxit Sal-</i>
-<i>mas. Exerc. p. <gap reason="damage"/>07. et ex</i> Plin. 16, 40. <i>Exerc. p. 726.</i>
+<i>mas. Exerc. p. <supplied source="ONB">4</supplied>07. et ex</i> Plin. 16, 40. <i>Exerc. p. 726.</i>
 <hw>FLVONIA</hw>, Iuno dicta est, quam mulieres colebant, quod san-
 guinis fluorem in conceptu retinere putabatur Fest.
 <hw>FLVVIONIA</hw> <i>est apud</i> Arnob. 3 p. 118. <i>et</i>

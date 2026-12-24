@@ -36,7 +36,7 @@ Venator, a vestigiis ferarum dictus, <i>vt auctor est</i> Varro de L. L. 4, 18.
 Columel. 9, 8 Nam statim sono territum, vel in frutice, vel in editiore
 siluae fronde considet, vel a vestigatore praeparato vase reconditur.
 <i>de apibus. Conf.</i> Vlp. in l. Quaesitum. §. Si in agro, De fundo instru-
-cto. Sen. de Benef. 3, 27 Quod factum simul et Mario notaui<gap reason="damage"/>
+cto. Sen. de Benef. 3, 27 Quod factum simul et Mario notaui<supplied source="ONB">t</supplied>
 ex notis illius temporis vestigatoribus.
 <hw>VESTIMENTVM</hw>, <hw type="alt">VESTIO</hw> <i>post</i> VESTIS.
 <hw>VESTĪNI</hw>, ōrum. m. [<gr>Οὐεστῖνοι</gr>] Populi Italiae, Sabinis et Pi-

@@ -71,7 +71,7 @@ eius consueuit matre olim in Lemno clanculum. P. somnium : vtine
 haec ignoraret suum patrem ? Idem Adelph. 2, 1, 50 Vbi me di-
 dixero dare tanti, testes faciet illico vendidisse me, de argento somni-
 um, mox cras redi. Somnium <i>de Homine inerte dicitur, abstra-</i>
-<i>ctum pro concreto.</i> Ter. Ade<gap reason="damage"/>h. 3, 4, 31 Tu, quantus quantus nihil ni-
+<i>ctum pro concreto.</i> Ter. Ade<supplied source="ONB">lp</supplied>h. 3, 4, 31 Tu, quantus quantus nihil ni-
 si sapientia es ; iste futilis, somnium. <i>i. Somniculosus. Sicut</i> Sce-
 lus <i>pro</i> Scelesto.
 <hw>SOMNIO</hw>, āre. [<gr>ὀνειρώττω, ἐνυπνιάζω</gr>] <i>Per quietem aliquid, quasi</i>

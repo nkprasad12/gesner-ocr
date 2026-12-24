@@ -55,7 +55,7 @@ quum tempus, necessitasque postulat, decertandum manu est. Cic.
 de Prouinc. Consul. 33 Itaque cum acerrimis nationibus et maximis,
 Germanorum et Heluetiorum praeliis felicissime decertauit. Vi et
 armis contra vim decertare Cic. pro Domo sua 63 c. 24. Genera
-decertandi duo, vnum per di<gap reason="damage"/>ptationem, alterum per vim Cic. Off.
+decertandi duo, vnum per di<supplied source="ONB">sce</supplied>ptationem, alterum per vim Cic. Off.
 1, 34. Id. ibid. 1, . . . Quare expetenda quidem magis est decer-
 nendi ratio, quam decertandi fortitudo. <i>Impers.</i> Cic. Off. 1, 38 c. 12
 Quum vero de imperio decertatur, belloque gloria quaeritur. Liu.

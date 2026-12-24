@@ -11,7 +11,7 @@ verba habet Cic. de Fin. 1, 15. Quot serui, tot hostes. Fest. Quot
 homines, tot causae Cic. de Orat. 2, 140. <i>Add.</i> Id. de Orat. 3 c. 9. <i>et</i>
 in Orat. c. 21. Quot, quantae, quam incredibiles calamitates Cic.
 Tusc. 1, 86 c. 35 <i>extr.</i> Quot sunt? S. totidem quot ego et tu sumus
-Plau<gap reason="damage"/> Rud. 2, 7, 6. Cic. in Orat. 53 Quot orationum genera, <i>etc.</i>
+Plau<supplied source="ONB">t.</supplied> Rud. 2, 7, 6. Cic. in Orat. 53 Quot orationum genera, <i>etc.</i>
 totidem orationes sunt. Ter. Andr. 1, 5, 13 Quot modis contemtus,
 spretus: facta, transacta omnia. Quot annos nata? H. septendecim
 Plaut. Cistel. 4, 2, 89. Idem Men. 5, 9, 59 Quot eras annos natus

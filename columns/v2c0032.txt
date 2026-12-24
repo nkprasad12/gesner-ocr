@@ -1,6 +1,6 @@
 velint, quod ita naturae consentaneum sit, vt in eo moderatio et tem-
 perantia appareat cum specie quadam liberali. Ibid. 83 Hoc loco
-continetur id, quod dici Latine decorum potest. Graece enim <gap reason="damage"/><gr>έπον</gr>
+continetur id, quod dici Latine decorum potest. Graece enim <gr><supplied source="ONB">πρ</supplied>έπον</gr>
 dicitur. Huius vis ea est, vt ab honesto non queat separari. Nam
 et quod decet, honestum est; et quod honestum est, decet. Qualis
 autem differentia sit honesti et decori, facilius intelligi, quam expla-
@@ -54,7 +54,7 @@ peius Id. Philipp. 2, 54. Iudiciorum decus atque ornamentum Cic.
 pro Caecin. 28. Perit confusum decus Iuris humani Sen. Oedip. 1025.
 Sil. 1, 3 — da musa decus memorare Laborum Antiquae Hespe-
 riae. Orbis Sen. Herc. Oet. 749. Ouid. Met. 2, 725 Ibat eratque
-decus Pompae, comitumque suarum. Plaut. Asin. 3, 3, 65 Custo<gap reason="damage"/>
+decus Pompae, comitumque suarum. Plaut. Asin. 3, 3, 65 Custo<supplied source="ONB">s</supplied>
 herilis, decus Populi, thesaurus copiarum. Ad decus et ornamen-
 tum Senectutis, iuris interpretationem ab adolescentia comparare Cic.
 de Orat. 1, 199. Triumphi decus et ornamentum Idem de Prouinc.

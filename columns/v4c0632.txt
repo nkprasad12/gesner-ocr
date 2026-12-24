@@ -43,8 +43,8 @@ Ego iam bellule suffarcinatus Idem Met. 10 p. 246. <i>de asino bellariis im-</i>
 <i>pleto et saturato.</i> Suffarcinatos arcta non capiunt Paullin. Nol. Ep.
 29 <i>(al. 10)</i> c. 2.
 <hw>SVFFARRANEVS</hw>, a, um. Adi. <i>A Farre, quemadmodum</i> Con-
-farreatio <i>deduci videtur, et significat Eum, qui far in castra conuehit,</i> <gap reason="damage"/>
-<i>modicum, alienumue: non iusto commeatu aliquo, sed crebris, et vili</i><gap reason="damage"/>
+farreatio <i>deduci videtur, et significat Eum, qui far in castra conuehit, <supplied source="ONB">sed</supplied></i>
+<i>modicum, alienumue: non iusto commeatu aliquo, sed crebris, et vili<supplied source="ONB">bus</supplied></i>
 <i>institorum vecturis.</i> Plin. 7, 43 s. 44 Cicero, mulionem <sic corr="castren-">cast</sic>
 sem suffarraneum fuisse, Harduin. Castrensis suffaranium, <i>alterius</i>
 <i>vicarium. Sed vehementer fluctuat lectio. Vid. Turneb.</i> 29,

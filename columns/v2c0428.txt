@@ -44,7 +44,7 @@ Ach. 1, 530. ¶ 2 Euersor, <i>pro Prodigo, nepote, dissoluto,</i>
 sunt minores aetate, maiores euersores, insani qui euersores, aut in-
 sani sunt, omni tempore vitae suae sub curatore esse iubentur. <i>Sic</i>
 Euersor l. 2 C. de palat. sacri largit. <i>vocatur administrator pecuniae pu-</i>
-<i>blicae, qui eam mala fide dissipauit. De talibus</i> Imp. Constantinus l. <gap reason="damage"/>
+<i>blicae, qui eam mala fide dissipauit. De talibus</i> Imp. Constantinus l. <supplied source="editorial">1</supplied>
 C. Th. de susceptorib. Si quem susceptorem euertisse constiterit ratio-
 nem, et ad soluendum non esse idoneum. <i>Add.</i> Augustin. Confess.
 3, 3. <i>et</i> 5, 12.

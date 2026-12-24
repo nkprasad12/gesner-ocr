@@ -80,7 +80,7 @@ et hinc virtus nomen accepit. Plin. 10, 63 Viros auidiores veneris
 hieme, feminas aestate, Hesiodus prodidit. Soboles virûm Lu-
 cret. 4, 1226. <i>Respectum aetatis dicit</i>, Virg. Buc. 4, 37 Hinc vbi
 iam firmata virum te fecerit aetas. <i>Laudatur etiam</i> Plinius, . . .
-Quod no<gap reason="damage"/> modo in puero siue adolescente, sed etiam in viro admira-
+Quod no<supplied source="ONB">n</supplied> modo in puero siue adolescente, sed etiam in viro admira-
 tione dignum videretur. Genus acre virûm Virg. Georg. 2, 168.
 Gens effrena virûm Idem Georg. 3, 382. Vis inuicta viri Stat.
 Theb. 3, 62. Famae magnae vir Ouid. Met. 7, 475. Ingenii

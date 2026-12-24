@@ -69,7 +69,7 @@ nef. 3, 15. Cic. Philipp. 5, 12 Quibus rebus tanta pecunia Vna in
 domo coaceruata est, vt si hoc genus in Vnum redigatur, non sit pe-
 cunia Pop. Romano defutura. In Vrbem Aur. Vict. de Vir. Ill. 23.
 Sub imperium redigere Caes. Bell. Gall. 5, 29. Nep. 13, 2, 1. <i>Vid.</i>
-Gruter. Inscript. p. 226 n. 7. Sub potestatem Nep<gap reason="damage"/>, 1, 4.
+Gruter. Inscript. p. 226 n. 7. Sub potestatem Nep<supplied source="ONB">. 1</supplied>, 1, 4.
 <hw>REDACTVS</hw>, a, um. Partic. Emplastrum in magdalidas reda-
 ctum Scribon. 201. <i>vid.</i> REDIGO.
 <hw>REDACTVS</hw>, ûs. m. <i>i. Pecunia ex frugibus venditis redacta.</i>

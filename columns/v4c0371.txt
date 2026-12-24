@@ -95,7 +95,7 @@ Milo segetem ac materiam suae gloriae.
 <hw>SEGETALIS</hw>, e. Apul. de Herb. 78 Gladiolus segetalis, <i>i. in segete</i>
 <i>crescens.</i>
 <hw>SEGESTA</hw>, <i>vel</i> <hw type="alt">SEGETIA</hw>, ae. f. [<gr>Σεγέστα</gr>] <i>Deae nomen.</i> Plin. 18, 2
-Seiam a serendo, Seges<gap reason="damage"/>m a segetibus appellabant: quarum simulacra in
+Seiam a serendo, Seges<supplied source="ONB">ta</supplied>m a segetibus appellabant: quarum simulacra in
 Circo videmus. Macrob. Saturn. 1, 16 Segetiam <i>vocat.</i> Augustinus Ci-
 uitatis diuinae 4, 8 Sata, <i>inquit</i>, frumenta quamdiu sub terra essent,
 praepositam voluerunt habere deam Seiam. Quum vero iam essent super

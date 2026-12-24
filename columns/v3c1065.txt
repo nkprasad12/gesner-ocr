@@ -65,8 +65,8 @@ bus Honorio imperatori a Stilicone missis 11. Egregius Claud.
 Cons. Stil. 2, 113. Honoratus homo et princeps Cic. Offic. 1, 138.
 Immensus Claud. Cons. Hon. 4, 23. Iustus Ouid. Trist. 4, 4, 12.
 Nefandus Senec. Octau. 5. Venerandus Claud. Cons. Hon. 6, 53.
-Colere principem donis, <gap reason="damage"/>d. COLO. Exercere principem, et
-praestare Sueton. Tiber. <gap reason="damage"/>. 33. Placuisse principibus viris non
+Colere principem donis, <i><supplied source="ONB">vi</supplied>d.</i> COLO. Exercere principem, et
+praestare Sueton. Tiber. <supplied source="ONB">c</supplied>. 33. Placuisse principibus viris non
 vltima laus est Horat. Epist. 1, 17, 35. Profiteri se principem in
 Senatu Cic. Fam. 12, 24. Personam principis in Republ. tueri,
 magnum est Id. Philipp. 8, 29. Seruire principi Id. Fam. 9, 17.

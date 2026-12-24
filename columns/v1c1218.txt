@@ -7,7 +7,7 @@ Conradere, <i>s.</i> Corradere <i>probant Lambin. et Creech.</i>
 <hw>CONTRADVCO</hw>, ĕre. <i>Legitur apud</i> Auctor. ad Her. 4 c. 16 <i>sed</i>
 <i>diuise scribendum.</i>
 <hw>CONTRAËO</hw>, īre. Auctoritati Hieron. Ep. 84 ad Magnum. In-
-vidiae Arno<gap reason="damage"/> 1 <i>pr.</i> Sententiae Cassii nemo vnus contraire ausus
+vidiae Arno<supplied source="ONB">b.</supplied> 1 <i>pr.</i> Sententiae Cassii nemo vnus contraire ausus
 est Tac. Ann. 14, 45. Tu ne cede malis, sed contra audentior ito
 Virg. Aen. 6, 95.
 <hw>CONTRĂHO</hw>, xi, ctum, ĕre. [<gr>συλλέγω, συστέλλω, ἐπισπάω</gr>]

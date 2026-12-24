@@ -19,7 +19,7 @@ nouellaret. <i>V. Torrent. et Brodaei Miscel. 10, 15.</i>
 <hw>NOVELLASTER</hw>, tra, trum. Adi. Marc. Empir. 8 Vinum opti-
 mum, sed nouellastrum.
 <hw>NOVELLĒTVM</hw>, i. n. [<gr>νεοφυτεῖον</gr> Gloss. Lat. Gr. <gr>νεοφυτὼν</gr>,]
-<i>sumi<gap reason="damage"/>r pro Vinea ex nouellis vitibus consita.</i> Paullus in l. Veluti. D. de
+<i>sumi<supplied source="ONB">tu</supplied>r pro Vinea ex nouellis vitibus consita.</i> Paullus in l. Veluti. D. de
 impens. in rebus dotalibus factis, Veluti si nouelletum in fundo sa-
 tum sit.
 <hw>NOVVM COMVM</hw>, i. n. <i>Oppidum situm ad radices Alpium, ad</i>
