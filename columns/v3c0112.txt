@@ -65,7 +65,7 @@ frugum fertilissimum. <i>Conf.</i> Apul. de Herb. c. 74.
 <i>vid. in</i> LOCVS.
 <hw>LOCELLVS</hw>, <i>vid.</i> Loculus, <i>in</i> LOCVS.
 <hw>LOCITO</hw>, <hw type="alt">LOCO</hw>, <i>vid.</i> LOCVS.
-<hw>LOCRIS</hw>, ïdos. f. [<gr>Λοκρὶς</gr>] <i>Regio est proxima Phocidi: dicuntur et</i>
+<hw>LOCRIS</hw>, ĭdos. f. [<gr>Λοκρὶς</gr>] <i>Regio est proxima Phocidi: dicuntur et</i>
 <hw type="alt">LOCRI</hw>, <i>eius regionis populi, itemque illorum colonia in Bruttiis Italiae.</i>
 Virg. Aen. 3, 399 Hic et Naritii posuerunt moenia Locri. <i>Alii sunt</i>
 Locri <i>in Graecia cognominati</i> Ozolae, <i>a malo odore: alii</i> Opuntii <i>Boeo-</i>

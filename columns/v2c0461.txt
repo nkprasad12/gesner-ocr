@@ -73,7 +73,7 @@ Cistellaria, <i>quae hodie exstat non inuenitur, puto, hic versus.</i>
 <i>Quo cariosa exciditur caro</i> Cels. 8, 3. <i>Vid.</i> Scalper, <i>in</i> SCALPO.
 <hw>EXCIEO</hw>, <i>vid.</i> EXCIO.
 <hw>EXCIET</hw>, pro Excutiet dixerunt veteres. Festus.
-<hw>EXCINDO</hw>, <i>vel</i> <hw type="alt">EXSCINDO</hw>, ïdi, īsum, ĕre. [<gr>ἀναιρέω, κατα-</gr>
+<hw>EXCINDO</hw>, <i>vel</i> <hw type="alt">EXSCINDO</hw>, ĭdi, īsum, ĕre. [<gr>ἀναιρέω, κατα-</gr>
 <gr>βάλλω, ἐκκόπτω, ἐκκολάπτω</gr>] <i>ab</i> Ex <i>et</i> Scindo, is; <i>compositum: Euer-</i>
 <i>tere, delere.</i> Cic. in Somn. Scip. 3 Numantiam exscindes. Liu.
 28, 44 Multum interest, alienos populari fines, an vri tuos, exscin-
@@ -86,7 +86,7 @@ nem tuam libertas mea refutabit. ¶ 2 Nomen alicuius Sil. 7, . . .
 Rupes Stat. Silu. 3, 1, 123. Virg. Aen. 2, 177 Nec posse Argolicis
 exscindi pergama telis.
 <hw>EXCĪO</hw>, is, īui, ītum, īre. [<gr>ἐκκαλέω</gr>] <i>vel</i> <hw type="alt">EXCIEO</hw>, ies, īui,
-ïtum, iēre. <i>Extra vocare, siue Accire.</i> Plaut. Epid. 4, 2, 1 Quid est,
+ĭtum, iēre. <i>Extra vocare, siue Accire.</i> Plaut. Epid. 4, 2, 1 Quid est,
 pater, quod me exciuisti ante aedeis? Animas sepulcris Virg.
 Ecl. 8, 98. Liu. 1, 18 Ex quibus locis — qua fama —
 quemquam ad cupiditatem discendi exciuisset? Canes exciuere

@@ -30,7 +30,7 @@ facies et pinguius Gell. 13, 19 (20).
 <hw>PINGVIVSCVLVS</hw>, a, um. Adi. <i>Aliquantum pinguis.</i> Corpo-
 ra pinguiuscula Solin. 18. (Salmas. 11.)
 <hw>PINGVAMEN</hw>, inis. n. <gr>λίπος</gr> Gloss. Gr. Lat.
-<hw>PINGVĒDO</hw>, ïnis. f. [<gr>πιμελὴ, λίπος</gr>] Plin. 23, 8 Nuces auella-
+<hw>PINGVĒDO</hw>, ĭnis. f. [<gr>πιμελὴ, λίπος</gr>] Plin. 23, 8 Nuces auella-
 nae capitis dolorem faciunt, inflationem stomachi, et pinguedini cor-
 poris conferunt plus quam sit verisimile. <i>Alii legunt</i> Pinguitudini.
 Sidon. Ep. 2, 2 Videbis in calicibus repente perfusis niualium maculas
@@ -39,7 +39,7 @@ si pinguedine subiti algoris hebetatam. <i>Vid.</i> Eutychen de Disc. coniug.
 l. 1 p. 2155.
 <hw>PINGVEDINEVS</hw>, a, um. Adi. Liquor Plin. 35, 15. <i>sec. Sal-</i>
 <i>mas. ad</i> Solin. p. 89.
-<hw>PINGVITV̄DO</hw>, <i>vel</i> <hw type="alt">PINGVETVDO</hw>, ïnis. f. [<gr>πιότης</gr>], <i>Idem.</i>
+<hw>PINGVITV̄DO</hw>, <i>vel</i> <hw type="alt">PINGVETVDO</hw>, ĭnis. f. [<gr>πιότης</gr>], <i>Idem.</i>
 Varr. de R. R. 3, 9, 19 Et lux pinguitudini inimica. <i>de Gallinis.</i> In
 Arcadia suem prae pinguitudine carnis surgere non potuisse Varro R.
 R. 2, 4, 12. Sus pinguitudine crescere solet, Cato <i>apud</i> Varron. 2, 24, 11.

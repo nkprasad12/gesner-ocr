@@ -67,7 +67,7 @@ gignere sectam Prudent. Hamart. v. 174.
 Cauum pedis : Priscian. 5 p. 644.
 <hw>SVBTALARIS</hw>, e. Adi. <i>Talo subiectus.</i> Calcei subtalares
 Isidor. 19, 34.
-<hw>SVBTEGMEN</hw> <i>s.</i> <hw type="alt">SVBTEMEN</hw>, ïnis. n. [<gr>κρόκη</gr>] <i>Dicitur fi-</i>
+<hw>SVBTEGMEN</hw> <i>s.</i> <hw type="alt">SVBTEMEN</hw>, ĭnis. n. [<gr>κρόκη</gr>] <i>Dicitur fi-</i>
 <i>lum, quod</i> sub stamine <i>texitur, vel</i> stamini inseritur, <i>vt ait</i> Seneca Epist.
 90 : <i>vel vt</i> Varro de L. L. 4, 23 Quod subit stamini. <i>Has ob cau-</i>
 <i>sas</i> Substamen <i>scribere mauult Casaub. ad Pers.</i> 6, 73. <i>Sed rectius vi-</i>

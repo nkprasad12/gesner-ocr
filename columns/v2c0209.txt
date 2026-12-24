@@ -14,7 +14,7 @@ animi volutatio.
 <i>vocabulum. Sed melius Gronou. et Scal. legunt</i> Disciplina.
 <hw>DISPLICITVS</hw>, a, um. Partic. <i>Vt</i>, Displicita insolentia et in-
 suauitas Gell. 1, 21.
-<hw>DISPLĬCO</hw>, ui <i>et</i> ãui, ïtum <i>et</i> ātum, āre. [<gr>διασκεδάζω</gr>] <i>Ab</i>
+<hw>DISPLĬCO</hw>, ui <i>et</i> ãui, ĭtum <i>et</i> ātum, āre. [<gr>διασκεδάζω</gr>] <i>Ab</i>
 <i>hoc verbo arcessimus</i> Displicatas volucres Varronis de R. R. 3, 16, 7.
 <i>i. Disgregatas et Dispersas, de apibus</i>, Si quando, inquit, displicatae
 sunt, cymbalis, et plausibus numero reducunt in locum vnum. <i>Nisi</i>
@@ -52,7 +52,7 @@ clanculum, vt celem patrem Pistoclere tua flagitia, aut damna, aut
 dispoliabula, <i>etc. i. Scortationes et nequitias, quibus dispolias patrem.</i>
 <hw>DISPONDEVS</hw>, i. m. [<gr>δισπόνδειος</gr>] <i>Pes, qui constat ex quatuor</i>
 <i>syllabis longis, vt</i> ōrātōrēs. <i>Vid.</i> Diomed. 3 p. 476.
-<hw>DISPŌNO</hw>, sui, sïtum, ĕre. [<gr>διατίθημι, διατυπόω, διορθόω</gr>]
+<hw>DISPŌNO</hw>, sui, sĭtum, ĕre. [<gr>διατίθημι, διατυπόω, διορθόω</gr>]
 <i>Ordinare.</i> Plin. Epist. 9, 36, 1 Quaeris quemadmodum in Tuscis diem
 aestate disponam. Euigilo, <i>etc. i. Officia diei ordinem. Sic</i> Disponere
 suo quidque ordine Columel. 12, 2. Cic. de Petit. Cons. 17 Fac,

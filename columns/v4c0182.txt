@@ -88,7 +88,7 @@ pinnarum hostem obcaecantes.
 <hw>RESPERSIO</hw>, ōnis. f. [<gr>ἐπίῤῥανσις</gr>] <i>Idem.</i> Cic. de Diuin. 2, 48
 c. 21 Habes et respersionem pigmentorum, et rostrum suis, et alia
 permulta.
-<hw>RESPERGO</hw>, ïnis. f. <i>Idem.</i> Marmora tabenti respergine tincta
+<hw>RESPERGO</hw>, ĭnis. f. <i>Idem.</i> Marmora tabenti respergine tincta
 Prudent. adu. Symm. 1, 502.
 <hw>RESPĬCIO</hw>, spexi, spectum, ĕre. [<gr>ἀναβλέπω, ἀνακύπτω</gr>] <i>Retro</i>
 <i>adspicere, siue flexis oculis adspicere.</i> Ter. Eun. 2, 3, 50 Quum huc re-

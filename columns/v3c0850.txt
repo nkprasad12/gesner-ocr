@@ -23,7 +23,7 @@ Ligna Caes. B. C. 2, 2. Longitudo Colum. 8, 3.
 <hw>PEDALE</hw>, is. n. <i>Socculus, qui pedi induitur.</i> Petron. c. 56.
 <i>Sed locus est obscurus. Sunt, qui</i> pedulem <i>legunt, et</i> fasciam <i>intelligunt.</i>
 <hw>PEDALION</hw>, i. n. <i>Herba, alias Proserpinaca</i> Apul. de Herb. c. 18.
-<hw>PEDAMEN</hw>, ïnis, <i>et</i> <hw type="alt">PEDAMENTVM</hw>, i. n. [<gr>χάραξ</gr>]
+<hw>PEDAMEN</hw>, ĭnis, <i>et</i> <hw type="alt">PEDAMENTVM</hw>, i. n. [<gr>χάραξ</gr>]
 <i>Sustentaculum quod arbusculae adhibetur, vel etiam vitibus ad eas muni-</i>
 <i>endas et fulciendas.</i> Plin. 17, 20 Castanea pedamentis omnibus prae-
 fertur. <i>Conf.</i> Idem 14, 1. Columel. 4, 30 Pedaminum iugorum-

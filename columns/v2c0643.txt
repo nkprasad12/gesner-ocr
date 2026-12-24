@@ -11,7 +11,7 @@ Epist. 1, 1, 85. Ferramentum plumbeum Cael. Aur. Tard. 2, 4, 48.
 <i>Vid.</i> DENTIDVCVS.
 <hw>FERRAMENTARIVS</hw>, i. m. Firmic. 3, 13 <i>sub finem,</i> In Solis
 vero aut Lunae domo, facient aerarios, ferramentarios, statuarios, <i>etc.</i>
-<hw>FERRV̄GO</hw>, ïnis. f. [<gr>ἰὸς σιδήρου</gr>] <i>Rubigo ferri.</i> Plin. 23, 8 Su-
+<hw>FERRV̄GO</hw>, ĭnis. f. [<gr>ἰὸς σιδήρου</gr>] <i>Rubigo ferri.</i> Plin. 23, 8 Su-
 dor virgae, corni arboris, lamina ferrea candente exceptus, non con-
 tigente ligno, illitaque inde ferrugo incipientes lichenas sanat. <i>Com-</i>
 <i>pressae purpurae color rufus, nigrioris ruboris, quasi violacei, similitu-</i>

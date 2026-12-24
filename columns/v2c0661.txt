@@ -1,6 +1,6 @@
 <hw>FIDICVLANVS</hw>, i. m. <i>Incola vel ciuis: qualis ille</i> Falcula Cic.
 pro Caecin. 28.
-<hw>FIDĬCEN</hw>, ïnis. m. [<gr>κιθαρωδὸς, κιθαριστὴς</gr>] <i>Qui canit fidibus.</i>
+<hw>FIDĬCEN</hw>, ĭnis. m. [<gr>κιθαρωδὸς, κιθαριστὴς</gr>] <i>Qui canit fidibus.</i>
 Cic. Fam. 9, 22 Socratem fidibus docuit nobilissimus fidicen. Fidicen
 et tibicen mundus Cic. de Nat. Deor. 3, 22. Romanae fidicen lyrae
 Hor. Carm. 4, 3, 23.

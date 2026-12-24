@@ -85,7 +85,7 @@ entia est.
 <hw>INSIPIENTER</hw>. Adu. [<gr>ἀβούλως</gr>] <i>Imprudenter.</i> Cic. de Sen.
 68 c. 19 At sperat adolescens diu se victurum, quod sperare idem se-
 nex non potest, insipienter sperat, qui enim, <i>etc.</i> Lactant. 1, 22.
-<hw>INSISTO</hw>, ïti, ĭtum, ĕre. [<gr>ἐπιμένω, ἐφίσταμαι</gr>] <i>Stare, incipere,</i>
+<hw>INSISTO</hw>, ĭti, ĭtum, ĕre. [<gr>ἐπιμένω, ἐφίσταμαι</gr>] <i>Stare, incipere,</i>
 <i>cum notatione loci.</i> Plaut. Amphit. 5, 1, 11. Vbi quisque instite-
 rat; concidit. Tum omnino ne mouentur quidem, (<i>stellae</i>)
 sed ad quoddam tempus insistunt Cic. de N. D. 2 c. 20. Plin. 34, 8

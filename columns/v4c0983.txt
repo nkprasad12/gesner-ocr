@@ -1,7 +1,7 @@
 Dei 5 Summas eorum partes crassioribus nodis conglobauit, vt et sub-
 stringi neruis facilius, et verti tutius possent: vnde sunt vertibula
 nominata.
-<hw>VERTEX</hw>, ïcis. m. [<gr>στροβίλος</gr>] <i>a vertendo; et</i> <hw type="alt">VORTEX</hw>, <i>apud</i>
+<hw>VERTEX</hw>, ĭcis. m. [<gr>στροβίλος</gr>] <i>a vertendo; et</i> <hw type="alt">VORTEX</hw>, <i>apud</i>
 <i>antiquos secundum</i> Quinctilianum 1, 7, 25 qui primum Africanum per
 E Vertices dixisse docet. <i>Conf. Drakenb. ad</i> Sil. 3, 475. <i>Caete-</i>
 <i>rum significationes nominis pulchre complexus videtur</i> 8, 2, 7 Vertex est
@@ -94,7 +94,7 @@ paruo excessu inseritur: <i>quod si sumamus, nomen</i> verticillatus <i>auctorem
 Quum Senatus censuisset, vt Veneris Verticordiae simulacrum consecra-
 retur, quo facilius virginum mulierumque mens a libidine ad pudici-
 tiam conuerteretur, <i>etc. Add.</i> Obsequ. c. 97.
-<hw>VERTĪGO</hw>, ïnis. f. [<gr>δίνη, δίνος</gr>] <i>Conuersio, rotatio, affectio illa,</i>
+<hw>VERTĪGO</hw>, ĭnis. f. [<gr>δίνη, δίνος</gr>] <i>Conuersio, rotatio, affectio illa,</i>
 <i>quae a celeri circumactu oritur.</i> Plin. 8, 40 <i>de cane inuadente elephan-</i>
 <i>tum</i>, Hinc et illinc artifici dimicatione qua maxime opus esset, infe-
 stans atque euitans, donec assidua rotatum vertigine afflixit, ad casum

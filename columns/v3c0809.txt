@@ -101,5 +101,5 @@ est: sed tanto ocyus properemus, <i>i. Longius distat.</i>
 <hw>PERLONGINQVVS</hw>, a, um. Adi. [<gr>πάνυ ἀπότερος</gr>] Plaut.
 Bacch. 5, 2, 77 Non tibi venit in mentem amabo: si dum viuas, tibi
 benefacias, iam pol id quidem esse haud perlonginquum.
-<hw>PERLV̆BET</hw>, uit, ïtum est. [<gr>καταρέσκει</gr>] Plaut. Capt. 4, 2, 53
+<hw>PERLV̆BET</hw>, uit, ĭtum est. [<gr>καταρέσκει</gr>] Plaut. Capt. 4, 2, 53
 Perlubet hunc hominem colloqui, <i>h. e. Vehementer cupio hunc alloqui.</i>

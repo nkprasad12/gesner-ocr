@@ -12,7 +12,7 @@ gro bello nunquam antea libatis viribus Italiam aggrediendam censent
 <i>Et</i> 716 Partibus amissis quoniam libata recessit. <i>Sacrificatus</i> Tibull.
 1, 1, 19 Et quodcunque mihi pomum nouus educat annus, Libatum
 agricolae ponitur ante deo.
-<hw>LIBĀMEN</hw>, ïnis. n. [<gr>σπονδὴ</gr>] <hw type="alt">LIBAMENTVM</hw>, i. n. et <hw type="alt">LI-</hw>
+<hw>LIBĀMEN</hw>, ĭnis. n. [<gr>σπονδὴ</gr>] <hw type="alt">LIBAMENTVM</hw>, i. n. et <hw type="alt">LI-</hw>
 <hw type="alt">BATIO</hw>, onis. f. <i>pro eodem sumuntur: significantque Quidquid in sacris</i>
 <i>libatur. A</i> Libero <i>patre, qui primus Ioui libarit, deriuat ludens</i> Ouid.
 Fast. 3, 733 Nomine ab auctoris ducunt libamina nomen; <i>qui cum addit,</i>

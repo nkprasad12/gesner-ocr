@@ -72,7 +72,7 @@ requiescunt.
 <hw>PERMOLESTE</hw>. Adu. Cic. Verr. 4, 131 c. 58.
 <hw>PERMOLLIS</hw>, e. Adi. Quod etiam in carminibus est permolle
 Quinctil. 9, 4 p. 707.
-<hw>PERMŎLO</hw>, ui, ïtum, ĕre. <i>Valde molere vel agitare.</i> Horat.
+<hw>PERMŎLO</hw>, ui, ĭtum, ĕre. <i>Valde molere vel agitare.</i> Horat.
 Serm. 1, 2, 30
 Quidam notus homo quum exiret fornice: macte
 Virtute esto, inquit sententia dia Catonis.

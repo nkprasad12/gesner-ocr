@@ -80,7 +80,7 @@ nostri sunt; grallae crura ac pedes nostri, ex se <gr>ἀκίνητοι</gr>, se
 animo mouentur.
 <hw>GRALLATORIVS</hw>, a, um. Adi. Grallatorius gradus, <i>i. ma-</i>
 <i>gnus, cuiusmodi solet esse grallatorum</i> Plaut. Amph. 4, 3, 52.
-<hw>GRAMEN</hw>, ïnis. n. [<gr>ἄγρωστις, χόρτος</gr>] <i>Herba vulgatissima, cibus</i>
+<hw>GRAMEN</hw>, ĭnis. n. [<gr>ἄγρωστις, χόρτος</gr>] <i>Herba vulgatissima, cibus</i>
 <i>bonae partis animalium, nec</i> Plin. 24, 19 Gramen ipsum est inter her-
 bas vulgatissimum; geniculatis serpit internodiis, crebroque ab his,
 et ex cacumine nouas radices spargit: folia eius in reliquo orbe in

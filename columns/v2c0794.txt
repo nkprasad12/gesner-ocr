@@ -48,7 +48,7 @@ Georg. 2, 494.
 <hw>GENITA MANA</hw>, <i>vid. sub</i> MANIA.
 <hw>GENITABILIS</hw>, <hw type="alt">GENITALIS</hw>, <hw type="alt">GENITOR</hw>, <hw type="alt">GENITV-</hw>
 <hw type="alt">RA</hw>, <hw type="alt">GENITIVVS</hw>, <hw type="alt">GENITVS</hw>, <hw type="alt">GENIVS</hw>, <i>vid.</i> GIGNO.
-<hw>GENO</hw>, ui, ïtum, ĕre. [<gr>γένω</gr>] <i>Idem quod Gignere, generare.</i>
+<hw>GENO</hw>, ui, ĭtum, ĕre. [<gr>γένω</gr>] <i>Idem quod Gignere, generare.</i>
 Pingues facit facillime et genit lac Varro de R. R. 2, 2. Si quis mihi
 filius aut filia genitur heres esto l. 17 ff. de Legat. 1 <i>et</i> l. 13 § vlt. de
 reb. dub. <i>Conf.</i> Arnob. 4 p. 141. Priscian. 10 Gigno genui: pro

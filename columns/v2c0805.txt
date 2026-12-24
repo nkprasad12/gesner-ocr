@@ -79,7 +79,7 @@ affabilium colubrarum. Innocui gestator corporis Prudent. Apoth.
 1001 (937).
 <hw>GESTĀTRIX</hw>, īcis. f. Diua gestatrix Gorgonei monstri, <i>i. Pallas</i>
 Valer. Argon. 4, 605.
-<hw>GESTĀMEN</hw>, ïnis. n. [<gr>φόριμα, γνώρισμα</gr>] <i>Quidquid gestatur</i>
+<hw>GESTĀMEN</hw>, ĭnis. n. [<gr>φόριμα, γνώρισμα</gr>] <i>Quidquid gestatur</i>
 <i>vel geritur, vt Vestes, arma, sceptrum.</i> Virg. Aen. 3, 286 Aere
 cauo clipeum magni gestamen Abantis, Postibus aduersis figo. <i>i. Quod</i>
 <i>geri solebat a magno Abante.</i> Plin. 37, 8 Hoc vectigal, hocque ge-
