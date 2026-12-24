@@ -1,6 +1,6 @@
 <hw>TEMERITV̄DO</hw>, ĭnis. f. [<gr>περιπέτεια</gr>] <i>pro Temeritate.</i> Pacuuius
 Duloreste, Egon’ tyranni noui temeritudinem? <i>apud</i> Non. 2, 867.
-<hw>TEMERĬTAS</hw>, ätis. f. [<gr>ἀβουλία, περιπέτεια, θρασύτης, ἀλογία</gr>]
+<hw>TEMERĬTAS</hw>, ātis. f. [<gr>ἀβουλία, περιπέτεια, θρασύτης, ἀλογία</gr>]
 <i>Cui opponitur Sapientia.</i> Cic. pro M. Marcell. 7 Nunquam enim te-
 meritas cum sapientia commiscetur, nec ad consilium casus admittitur.
 Idem Acad. 1, 44 Ab omni lapsu continere temeritatem: quae tum esset
