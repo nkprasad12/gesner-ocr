@@ -68,7 +68,7 @@ vedinem enim, morbumque lethargicum patitur.
 <hw>LETHATVS</hw>, <i>vid.</i> LETHVM.
 <hw>LETHE</hw>, es. f. [<gr>Λήθη</gr>] <i>Fluuius, quem apud inferos esse Poëtae tra-</i>
 <i>diderunt, cuius latices si quis gustauerit, omnium praeteritarum rerum obli-</i>
-<i>uiscitur. Idcirco</i> <gr>ἀπὸ τῆς λήθης</gr>, <i>i. e. ab obliuione nomen habet. Datus</i>
+<i>viscitur. Idcirco</i> <gr>ἀπὸ τῆς λήθης</gr>, <i>i. e. ab obliuione nomen habet. Datus</i>
 <i>est hinc fabulae locus, quia morientibus omnium rerum obliuio surrepit.</i>
 <i>Constat autem amnem huius nominis in Africa circa extremum Syrtium cor-</i>
 <i>nu, Bèrnicen vrbem alluere: eum fama est ad ea loca inferna inundatione</i>

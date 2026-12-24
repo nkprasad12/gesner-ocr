@@ -8,7 +8,7 @@ genus ex amaris amygdalis confectum, <i>teste</i> Eodem 15, 7.
 <hw>METOPS</hw>. Solino c. 40 <i>dicitur arbor illa, quae alias</i> metopion.
 <hw>METOPOSCŎPVS</hw>, i. m. <i>Qui frontem considerat, id est diuinat</i>
 <i>ex facie hominis; quique priuatim ex inspectione frontis, quid cuique e-</i>
-<i>uenturum sit, praedicit.</i> <gr>μέτωπον</gr> <i>frons,</i> <gr>σκοπὸς</gr> <i>inspector. Vtitur</i> Plin. 35,
+<i>venturum sit, praedicit.</i> <gr>μέτωπον</gr> <i>frons,</i> <gr>σκοπὸς</gr> <i>inspector. Vtitur</i> Plin. 35,
 10. Suet. Tit. c. 2.
 <hw>METOR</hw>, āri. <i>Vid.</i> META.
 <hw>METRĒTA</hw>, ae. f. [<gr>μετρητὴ</gr>] <i>Mensura maxima liquidorum apud</i>

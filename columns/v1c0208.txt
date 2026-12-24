@@ -86,7 +86,7 @@ Virgil. Aen. 10, 751.
 <hw>AGITO</hw>, [<gr>ἀνακινέω</gr>] <i>vid.</i> AGO.
 <hw>AGLAOPHON</hw>, [<gr>Ἀγλαοφῶν</gr>] <i>Pictor nobilissimus:</i> Plin. 35, 9.
 et Cic. de Orat. 3, 26. <i>Floruit nonagesima Olympiade.</i>
-<hw>AGLAOPHO[?]TIS</hw>, [<gr>ἀγλαοφωτὶς</gr>] Plin. 24, 17 s. 102 Democritus
+<hw>AGLAOPHŌTIS</hw>, [<gr>ἀγλαοφωτὶς</gr>] Plin. 24, 17 s. 102 Democritus
 tradit, Aglaophotin herbam, quae admiratione hominum propter
 eximium colorem acceperit nomen, in marmoribus Arabiae nascentem,
 Persico latere. <i>Idem nomen Poeoniae tribuitur ab</i> Apul. de Herb. c. 64

@@ -43,7 +43,7 @@ v. 35 Et cuculi cuculant, fritinnit rauca cicada.
 <hw>CVCVLLVS</hw>, i. m. <i>Capitis et humerorum tegmen.</i> Martial. 11,
 99 Non te cucullis asseret caput tectum. Iuuen. Sat. 6, 118 Sumere
 nocturnos meretrix augusta cucullos. <i>Et</i> 329 Illa iubet sumto iu-
-uene properare cucullo. Cucullis sagatis, <i>an potius</i> sagis cucullatis?
+vene properare cucullo. Cucullis sagatis, <i>an potius</i> sagis cucullatis?
 <i>contra imbres et frigora serui muniuntur</i> Columel. 11, 1, 21. <i>Conf.</i> 1, 8,
 9 <i>vbi pro</i> sagis cucullis <i>etiam</i> cucullatis <i>legi vult Ferrar. de re Vestiar.</i>
 2, 1, 20 Contentusque illic (<i>apud Marsos et Sabinos</i>) Veneto duro-
@@ -86,7 +86,7 @@ Politianus in Miscellaneis c. 30 <i>obseruauit ab Arriano Epicteti</i> <gr>κο�
 <hw>CVCVMV̆LA</hw>, ae. f. Dimin. Petron. 136 Ceruix cucumulae.
 <i>Al.</i> cucumae.
 <hw>CVCVMELLA</hw>, ae. f. Dimin. [<gr>κουκουμίδιον</gr>] Alphen. l. 17 si
-quando D. si seruit. vendic. <i>Genus est vasculi cu[?]rui, quod, vt arbi-</i>
+quando D. si seruit. vendic. <i>Genus est vasculi curui, quod, vt arbi-</i>
 <i>tror, a forma cucumeris nomen suum inuenit, ad eundem vsum, ad quem</i>
 <i>et labra et crateres paratum. Haec Connanus.</i>
 <hw>CVCV̆MER</hw>, <i>vel</i> <hw type="alt">CVCV̆MIS</hw>, ĕris. m. [<gr>σίκυον</gr>] a Curuore di-

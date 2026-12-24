@@ -69,7 +69,7 @@ geminum caulem, altera vnum tantum emittens.
 <hw>ARISBA</hw>. [<gr>Ἀρίσβη</gr>] <i>Troiae ciuitas.</i> Virgil. Aen. 9, 264 Pocula,
 deuicta genitor quae cepit Arisba. <i>Vbi</i> Seruius, Arisba, <i>inquit,</i>
 secundum Homerum misit auxilium Troianis, et ab Achille sub-
-uersa est.
+versa est.
 <hw>ARISTA</hw>, ae. f. [<gr>ἀθερίνη</gr>, <gr>ἀθέριξ</gr>] Varro de R. R. 1, 48
 Granum dictum, quod est intimum solidum. Gluma, qui est follicu-
 lus eius. Arista, quae vt acus tenuis, longa eminet e gluma: proinde

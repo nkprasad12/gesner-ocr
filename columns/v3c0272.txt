@@ -46,7 +46,7 @@ nis in alteram speciem, vel metri, vel ornatus, vel necessitatis gratia.
 Donatus. <i>Add.</i> Quinctil. 1, 8.
 <hw>METAPONTVM</hw>, <i>s.</i> <hw type="alt">METAPONTVS</hw>, i. [<gr>Μεταπόντιον</gr>] Italiae
 oppidum in sinu Tarentino a Pyliis, qui Nestore duce e Troia nauiga-
-uerunt, conditum; adeo terrae prouentu et agricolatione felix, vt ea
+verunt, conditum; adeo terrae prouentu et agricolatione felix, vt ea
 gratia auream aestatem Apollini Delphico aliquando donum obtulerit
 Pomponius 2, 4. <i>Ptolemaeo</i> Metapontium <i>dicitur.</i> Plin. 14, 1 Metaponti
 templum Iunonis vitigineis columnis stetit.
@@ -83,7 +83,7 @@ Cic. Att. 1, 10 In illam orationem Metellinam addidi quaedam. <i>i. Con-</i>
 cionem Qu. Metelli. Quinctilian. 9, 3 Vt Cicero dicit contra con-
 cionem Metelli.
 <hw>METEMPSYCHOSIS</hw>, eos. f. <i>Pythagoricam animarum per di-</i>
-<i>uersa corpora migrationem notat. Est autem tota Graeca</i> <gr>μετεμψύχωσις</gr>.
+<i>versa corpora migrationem notat. Est autem tota Graeca</i> <gr>μετεμψύχωσις</gr>.
 Tertull. de anima 31 Vt non ex omni gente, ex omni aetate et digni-
 tate, ex omni denique sexu et <gr>μετεμψυχώσεις</gr> et <gr>μετενσωματώσεις</gr> quotidie
 existant: cur solus Pythagoras, alium atque alium se recognoscat, non

@@ -102,4 +102,4 @@ inuolucrum, quem diminutiue Panuclam vocamus.
 <hw>PANVCLVM</hw>, <i>s.</i> <hw type="alt">PANVELVM</hw>, i. n. <i>Idem, ap.</i> Varr. L. L.
 4, 23 p. 29, 20. <i>Laudat Scal. Hesych.</i> <gr>Πηνίον, πανούκλιον ἢ ἄτρακτος, εἰς</gr>
 <gr>ὃν εἰλεῖται ἡ κρόκη</gr>. <i>Fuerit igitur tubulus s. arundo, in quam fila vol-</i>
-<i>uuntur, vt textor iis commodius vti possit.</i>
+<i>vuntur, vt textor iis commodius vti possit.</i>

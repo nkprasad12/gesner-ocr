@@ -57,7 +57,7 @@ quas semper in te intellexi sitas, fide, et taciturnitate. Cic. Fam. 1, 5
 Sed nosti hominis tarditatem et taciturnitatem. Annua taciturni-
 tas Idem in Pison. 32. Taciturnitas interdum eloquentiâ potior
 Nep. 15, 3, 2. Taciturnitas optimum est et tutissimum rerum ge-
-rendarum vinculum Val. Max. 2, 2, 1. Inuida taciturnitas Hor.
+rendarum vinculum Val. Max. 2, 2, <supplied source="ONB">2</supplied>. Inuida taciturnitas Hor.
 Carm. 4, 8, 23. Perpetua taciturnitas, <i>vid.</i> PERPETVVS. Su-
 spicionem mihi maiorem tua taciturnitas attulerat Cic. Att. 7, 8. Ex-
 periri taciturnitatem alicuius Idem de Clar. Orat. 231. Tacitur-

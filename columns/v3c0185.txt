@@ -35,7 +35,7 @@ pert. 3, 19, 8. Spumantis Maleae formidatum caput Stat. Theb. 2, 33.
 <hw>MALEDICO</hw>, <hw type="alt">MALEDICTVM</hw>, <hw type="alt">MALEFACIO</hw>, <i>vid.</i> MALVS, Adi.
 <hw>MALEVENTVM</hw>. <i>Campaniae vrbs, quam nunc, boni ominis causa</i>
 Beneuentum <i>dicimus, vid.</i> Plin. 3, 10. Liu. 9, 27 Nisi qui Male-
-uentum, cui nunc vrbi Beneuentum nomen est, perfugerunt. <i>Add.</i> 25, 13.
+ventum, cui nunc vrbi Beneuentum nomen est, perfugerunt. <i>Add.</i> 25, 13.
 <hw>MALEVOLENTIA</hw>, <i>vid.</i> MALVS, Adi.
 <hw>MALEVS</hw>, <i>vt refert</i> Plin. 2, 73 in Indiae gente Oretum mons est,
 iuxta quem vmbrae aestate in Austrum, hieme in Septentrionem iaciuntur.
@@ -97,7 +97,7 @@ extremae resonant naualibus Aegae.
 Gangem, a quo vicini populi Malli appellantur. <i>Auctor</i> Plin. 6, 17.
 <hw>MALLVVIVM</hw>, i. n. [<gr>χειρόνιπτρον</gr> Gloss. Lat. Gr.] <i>Vas in quo</i>
 <i>lauantur manus. Est autem quasi</i> Manuluuium, <i>sicut</i> Pelluuium Pedilu-
-uium. Fest. Malluuium dicitur, quo manus lauantur: Malluuiae,
+vium. Fest. Malluuium dicitur, quo manus lauantur: Malluuiae,
 quibus manus sunt lotae.
 <hw>MALO</hw>, mauis, mauult, malle. [<gr>προαιρέομαι</gr>] <i>Magis velle, prae-</i>
 <i>optare.</i> Malo me cum Pompeio vinci, quam cum illis vincere Cic. Att.

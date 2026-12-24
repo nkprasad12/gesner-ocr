@@ -77,7 +77,7 @@ Danubii ostiis nomen datum, <i>vt</i> Plinius <i>docet</i> 4, 12. <i>Et</i> Luca
 <i>coniux</i>, Ante septenus habebit Ister, et vndoso circumflua coniuge
 Peuce? Peuce <i>est etiam</i> Genus arboris, quae vel Picea, vel Larix
 Plin. 11, 35. <i>et</i> 14, 7.
-<hw>PEVCEDĂNVM</hw>, i. n. <i>siue</i> <hw type="alt">PEVCEDA[?]NVS</hw>, i. m. [<gr>πευκέ-</gr>
+<hw>PEVCEDĂNVM</hw>, i. n. <i>siue</i> <hw type="alt">PEVCEDĂNVS</hw>, i. m. [<gr>πευκέ-</gr>
 <gr>δανος</gr>] <i>Herba, a qualicunque similitudine Pinus nomen inuenit.</i> Plin. 25,
 9 Sed inter primas celebratur peucedanum laudatissimum in Arcadia,
 mox Samothrace: caulis est ei tenuis, longus, foeniculo similis, iuxta

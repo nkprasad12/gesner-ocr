@@ -43,7 +43,7 @@ tem Aëra, nec ventos tenues suspirat Anauros. <i>Fluit ex Pelio, Thes-</i>
 <hw>ANAVSIS</hw>. [<gr>Ἄναυσις</gr>] <i>Alanorum Heniochorumque rex, procus Me-</i>
 <i>deae. Sed pater virginis Aeetes, Styro Albaniae regi, repudiato illo,</i>
 <i>filiam despondere maluit: a quo Anausis postea, quum forte fortuna se ri-</i>
-<i>uali obtulisset, interfectus fuit. Historiam habet</i> Valer. Argon. 6, 44.
+<i>vali obtulisset, interfectus fuit. Historiam habet</i> Valer. Argon. 6, 44.
 <hw>ANAXĂGŎRAS</hw>. [<gr>Ἀναξαγόρας</gr>] <i>Clazomenius philosophus, physicus, de</i>
 <i>quo</i> Val. Max. 8, 7 <i>extr.</i> 6 Quali studio Anaxagoram flagrasse credi-
 mus, qui cum e diutina peregrinatione patriam repetisset, possessio-

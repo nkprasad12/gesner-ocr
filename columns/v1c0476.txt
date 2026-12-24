@@ -30,7 +30,7 @@ pertinet. Haeres per falsum adscriptus l. 4 ff. de his, quae vt in-
 dign. auf.
 <hw>ASCRIPTIO</hw>, ōnis. f. [<gr>προσγραφὴ</gr>] Cic. pro Caecin. 95 c. 33
 Vt ne longius abeam, declarat ista adscriptio esse aliquid.
-<hw>ASCRIPTI[?]CIVS</hw>, a, um. [<gr>προσέγγραπτος</gr>] <i>Adscriptus, vel ex</i>
+<hw>ASCRIPTICIVS</hw>, a, um. [<gr>προσέγγραπτος</gr>] <i>Adscriptus, vel ex</i>
 <i>genere adscriptorum, quo nouitas quaedam et inferior gradus indicatur.</i>
 Cic. de Nat. Deor. 3, 39 c. 15 Quos, quasi nouos et adscripticios ciues
 in caelum receptos putant. ¶ 2 Adscripticii, veluti quidam

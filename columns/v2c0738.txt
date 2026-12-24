@@ -63,7 +63,7 @@ nec aceruatim multa frequentans, vna complexione deuinciet.
 <hw>FREQVENTATIO</hw>, ōnis. f. [<gr>συναθροισμὸς</gr>] Cic. in Partit. 122
 c. 35 <i>extr.</i> Atque haec quidem vtrique maxime in peroratione facien-
 da, alteri frequentatione argumentorum, et coaceruatione vni-
-uersa, <i>etc.</i> Frequentatio, est Figura oratori propria, <i>vt definit</i>
+versa, <i>etc.</i> Frequentatio, est Figura oratori propria, <i>vt definit</i>
 Auct. ad Herenn. 4, 53 Quum res in tota causa dispersae, coguntur
 vnum in locum, quo grauior, aut acrior, aut criminosior oratio sit.
 <i>Conf.</i> c. 40. Densa et continens frequentatio verborum Auct. ad

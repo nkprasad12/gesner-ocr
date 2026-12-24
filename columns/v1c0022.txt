@@ -65,7 +65,7 @@ potioris. Abollam <i>etiam Philosophorum gestamen fuisse apparet ex</i> Mart.
 <i>Ferrarius de re vestiaria</i> 1, 2, 12.
 <hw>ABOMĀSVM</hw>, [<gr>ἤνυστρον</gr>] <i>Gaza interpretatus esse dicitur ab</i> Hermo-
 lao in cap. 9 lib. 28 Plinii.
-<hw>ABOMĬNOR</hw>, ari. [<gr>βδελύττομαι</gr>] <i>Rem a[?]liquam, veluti malum</i>
+<hw>ABOMĬNOR</hw>, ari. [<gr>βδελύττομαι</gr>] <i>Rem aliquam, veluti malum</i>
 <i>omen, vel verbo, vel facto detestari, exsecrarique, et a nobis amoliri.</i>
 Quod igitur nos maxime abominaremur, vos ante omnia optaretis,
 Liu. 30, 30 <i>Sic interrupta succlamantium vocibus oratio continuatur,</i> Be-

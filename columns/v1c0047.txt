@@ -21,7 +21,7 @@ Calpurnius accensum <i>alloquitur,</i> Calpurni, <i>suae gentis nomine, siue pra
 chides est Libertus Verris et Accensus. <i>Add.</i> Gruter. p. 586, 6.
 p. 598, 8 <i>etc.</i>
 <hw>ACCENTO</hw>, are. [<gr>τονίζω</gr>] Gloss. Gr. Lat.
-<hw>ACCENTVS</hw>, <i>vid.</i> ACCI[?]NO.
+<hw>ACCENTVS</hw>, <i>vid.</i> ACCINO.
 <hw>ACCEPSO</hw>, <i>vid.</i> ACCIPIO.
 <hw>ACCEPTILATIO</hw>, <hw type="alt">ACCEPTIO</hw>, <hw type="alt">ACCEPTO</hw>, <hw type="alt">ACCEPTOR</hw>,
 <hw>ACCEPTVS</hw>. <i>vid.</i> ACCIPIO.

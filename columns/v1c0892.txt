@@ -66,7 +66,7 @@ rum inclinato. <i>Hinc</i>
 <i>ipse ait</i> 37, 10 s. 56.
 <hw>CHRYSOPHRYS</hw>, yos. <i>Piscis.</i> Ouid. Hal. 110 <i>quo nomine</i> au-
 reum supercilium <i>ei tribuitur.</i>
-<hw>CHRYSOPRASIVS</hw> <i>et</i> <hw type="alt">CHRYSOPRÅSVS</hw>. <i>Gemma est, ex auro</i>
+<hw>CHRYSOPRASIVS</hw> <i>et</i> <hw type="alt">CHRYSOPRĂSVS</hw>. <i>Gemma est, ex auro</i>
 <i>et porraceo colore lumen mistum trahens: <sic corr="nam">num</sic></i> <gr>πράσον</gr> <i>porrum significat.</i>
 Pallidius Chrysoberyllo <i>genus ita appellat</i> Plin. 37, 5 s. 20. <i>Et</i> c. 11
 s. 73 Colos appellauit <sic corr="Chrysolithum">Crysolithum</sic> aureus, chrysoprasum herbaceus.

@@ -51,7 +51,7 @@ Sextiles. KS. Chaos. K. T. Capite Tonsus.
 <hw>KAPPA</hw>, <i>vid.</i> CAPPA.
 <hw>KOENON</hw>, n. <i>i. commune</i> <gr>κοινόν</gr>. Isidor. 20, 2. <i>Add.</i> Mar-
 tial. 2, 43.
-<hw>KOENO[?]SIS</hw>, is. f. Koenosis dicitur communicatio consilii cum
+<hw>KOENOSIS</hw>, is. f. Koenosis dicitur communicatio consilii cum
 iudicibus aut aduersariis Isidor. 2, 21. <i>Est mere Graecum</i> <gr>Κοίνωσις</gr>.
 <hw>KOPPA</hw>. n. <i>Indecl.</i> apud Graecos nunc tantum in numero manet.
 <i>Sic recte hodie legitur</i> Quinct. 1, 4, 9 <i>pro superiorum</i> Kappa. <i>Nempe</i>

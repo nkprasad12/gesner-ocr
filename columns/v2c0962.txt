@@ -84,7 +84,7 @@ Afranius, Haec ieiunia ientauit. Non. 2, 440. <i>De etymo Iul. Caes.</i>
 <i>Scalig. Poët. 1, 5 coniicit dictum, quod statim ab illo oporteat</i> <gr>ἴεν</gr>, <i>Dorice</i>
 pro <gr>ἴειν</gr>, <i>ire.</i>
 <hw>IENTATIO</hw>, ōnis. f. Firmic. 2, 10 Venus significat etiam con-
-uiuia, ientationes, dulciaque tragemata, siue bellaria.
+viuia, ientationes, dulciaque tragemata, siue bellaria.
 <hw>IENTATOR</hw>, ōris. m. Eutropio <i>tribuitur: non recte.</i>
 <hw>IENS</hw>, euntis. Partic. [<gr>ἰὼν</gr>] <i>Ab</i> Eo, is, <i>verbo.</i>
 <hw>IĔRĬCHO</hw>, <i>vel</i> <hw type="alt">HIERICHO</hw>, <i>vel</i> <hw type="alt">HIERICHVS</hw>, untis. f. <i>Iu-</i>

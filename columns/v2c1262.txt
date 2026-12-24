@@ -62,7 +62,7 @@ cellatus. <i>Vid. Reines. Var. Lect. 2, 8.</i>
 <hw>IVS</hw>, iuris. n. [<gr>δίκη, τὸ δίκαιον</gr>] <i>Regula actionum, praescriptum,</i>
 <i>quod sequi debent alii, legum comprehensio: tum facultas, quam tribuit</i>
 <i>illud ius, agendi aliquid, habendi, petendi: res vel actio regulae illi con-</i>
-<i>ueniens, locus vbi ius dicitur, i. pronuntiatur, quid dare, facere, pati,</i>
+<i>veniens, locus vbi ius dicitur, i. pronuntiatur, quid dare, facere, pati,</i>
 <i>habere, possidere aliquis debeat. Sed ea ipsa saepe sibi implicita sunt, vt</i>
 <i>non semper satis queant a se distingui.</i> Ter. Adel. 1, 1, 27 Non necesse
 habeo omnia pro meo iure agere, <i>i. pro ea facultate, quam mihi dat</i>

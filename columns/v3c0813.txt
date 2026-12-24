@@ -48,7 +48,7 @@ permissu.
 <hw>PERMISSOR</hw>, ōris. m. Tertull. adu. Marc.
 <hw>PERMISSIO</hw>, ōnis. f. [<gr>συγχώρημα</gr>] <i>Idem quod Permissus.</i> Liu.
 37, 7 <i>pr.</i> Aut ex summa pecuniae demerent, aut permissionem extra ci-
-uium corpora fieri iuberent. Grata mansionis permissio Cic. Q.
+vium corpora fieri iuberent. Grata mansionis permissio Cic. Q.
 Frat. 3, 1 c. 3. Plus valet permissione sanctio Auctor ad Herenn. 2,
 15. Permissio, <i>Figura est rhetorum, quae definitur ab</i> auctore ad
 Herenn. 4, 39 c. 29 Quum ostendimus in dicendo nos aliquam rem to-

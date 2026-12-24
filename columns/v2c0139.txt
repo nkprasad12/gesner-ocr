@@ -42,7 +42,7 @@ etiam et Diacopi, qui in aggeribus fiunt.
 <hw>DIACROMMYON</hw>, i. n. Apul. <i>a</i> <gr>κρόμμυον</gr>, <i>caepa.</i>
 <hw>DIADAPHNĬDON</hw>, i. n. <i>Emplastrum,</i> quod quia lauri baccas
 habet, <gr>διὰ δαφνίδων</gr> appellatur. Cels. 5, 19, 12 <i>et</i> 13.
-<hw>DIADĒMA</hw>, ätis. n. [<gr>διάδημα, μίτρα</gr>] <i>Redimiculum, ornamen-</i>
+<hw>DIADĒMA</hw>, ătis. n. [<gr>διάδημα, μίτρα</gr>] <i>Redimiculum, ornamen-</i>
 <i>tum capitis, regum insigne.</i> Tacit. 6, 43 Surena patrio more Tirida-
 tem insigni regio euinxit. <i>Paullo post subdit</i>, Delectum capiendo dia-
 demati diem hunc concelebrauerant. <i>Surenae enim gentilibus ius erat,</i>

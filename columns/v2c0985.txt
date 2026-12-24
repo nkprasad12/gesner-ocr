@@ -53,7 +53,7 @@ cret. 4, 192. <i>Actiue vsurpatur a</i> Plaut. Cist. 2, 2, 3 <i>de Eo, qui nil v
 <i>memorare. Vid. Taubm.</i>
 <hw>IMMEMORATIO</hw>, ōnis. f. Vulg. Int. Sap. 14, 26.
 <hw>IMMEMORIA</hw>, ae. f. Papin. l. 44 Dig. De acquir. <i>etc.</i> Cum re-
-uersus thesauri locum immemoria non repeteret, <i>i. Vitio memoriae.</i>
+versus thesauri locum immemoria non repeteret, <i>i. Vitio memoriae.</i>
 <i>Sic Cod. Flor. al.</i> in memoria.
 <hw>IMMEMORĀTVS</hw>, a, um. Adi. [<gr>ἀμνημόνευτος</gr>] Immemorata
 ferens, <i>i. Noui aliquid apportans</i> Hor. Epist. 1, 20, 33. Immemora-

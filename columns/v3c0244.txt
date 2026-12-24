@@ -47,7 +47,7 @@ pascua laeta boum. Nigrum <i>ad verbum significat, i. turbidum.</i>
 <hw>MELEĀGER</hw>, <i>vel</i> <hw type="alt">MELEĀGRVS</hw>, Ouidius <hw type="alt">MELEAGROS</hw>, i. m.
 [<gr>Μελέαγρος</gr>] Tydei <i>frater fuit, Oenei filius, qui quum aprum Calydo-</i>
 <i>nium interfecisset, eiusque pellem et caput Atalantae Schoenei filiae dona-</i>
-<i>uisset, Thestiadae eius auunculi vtrumque illi ademerunt, quos ille inter-</i>
+<i>visset, Thestiadae eius auunculi vtrumque illi ademerunt, quos ille inter-</i>
 <i>fecit. Althaea Meleagri mater ob fratrum suorum caedem filio irata,</i>
 <i>stipitem fatalem, quo vita filii continebatur combussit, sicque necis causa fi-</i>
 <i>lio exstitit. Haec copiose narrat ornatque</i> Ouid. Met. 8, 270. sqq. Huius
@@ -69,7 +69,7 @@ Deor. 3 c. 21.
 <hw>MELIA</hw> Terra. [<gr>μηλία γῆ</gr>] <i>Terrae genus est Eretriae cinereae non</i>
 <i>dissimile, quodque digitis confricatum stridorem reddit trito pumici simi-</i>
 <i>lem. Vires habet in medicina easdem fere cum alumine, paullo tamen igna-</i>
-<i>uiores. Pictoribus etiam vsui est, ad diuturniorem colorum firmitatem.</i>
+<i>viores. Pictoribus etiam vsui est, ad diuturniorem colorum firmitatem.</i>
 Plinius Melinum <i>vocat, nomine deducto a</i> Melo, <i>insula vna Sporadum, vn-</i>
 <i>de aduehi solet. vid.</i> Plin. 35, 6.
 <hw>MELIBOEA</hw>. [<gr>Μελίβοια</gr>] <i>Vrbs est litoralis Magnesiae, propinqua</i>
@@ -102,4 +102,4 @@ quo mater quum videret Athamanta, regem Thebarum maritum furen-
 tem, in mare se praecipitem dedit; et postquam in numina sunt com-
 mutati, Graece Leucothea et Palaemon sunt appellati; Latine Portunus,
 et mater Matuta. <i>Auctor</i> Seruius <i>ad</i> Virg. Georg. 1, 437 Votaque ser-
-uati soluent in litore nautae Glauco, et Panopeae, et Inoo Melicertae.
+vati soluent in litore nautae Glauco, et Panopeae, et Inoo Melicertae.

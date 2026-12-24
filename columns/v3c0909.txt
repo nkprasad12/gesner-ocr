@@ -95,7 +95,7 @@ Planitus adeantur. <gr>ὁμαλῶς</gr> Gloss.
 <hw>PLASEA</hw>, <i>siue</i> <hw type="alt">PALASEA</hw>, ae. f. <i>Nomen sacrificorum, quod ex-</i>
 <i>plicat</i> Arnob. 7 p. 230 Bouis cauda est plasea, siligine et sanguine
 delibuta.
-<hw>PLASMA</hw>, ätis, <i>et</i> <hw type="alt">PLASMATVM</hw>, i. n. [<gr>πλάσμα</gr>] <i>Figmentum,</i>
+<hw>PLASMA</hw>, ătis, <i>et</i> <hw type="alt">PLASMATVM</hw>, i. n. [<gr>πλάσμα</gr>] <i>Figmentum,</i>
 <i>proprie figlinum opus, deinde fictum a Poëta, vt</i> Auson. Epist. 10 <i>pr.</i> Si
 qua fides vnquam falsis adhibenda figuris Nec plasma semper allinunt.
 <i>Sic suam poësin videtur vocare</i> Agreste plasma Mart. Capell. c. vlt. p. 336.

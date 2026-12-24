@@ -54,7 +54,7 @@ ron. Epist. 28. <i>et</i> Ep. 64 ad Aurel.
 <hw>BENEVOLENTIA</hw>, <i>vel melius</i> <hw type="alt">BENIVOLENTIA</hw>, ae. f.
 [<gr>εὔνοια, εὐγνωμοσύνη, φιλοφροσύνη</gr>] Amor, quasi Bona voluntas. Cic.
 Fam. 1, 9 Quid enim dicam beniuolentiam, quum illud ipsum gra-
-uissimum et sanctissimum nomen pietatis, leuius mihi meritis erga me
+vissimum et sanctissimum nomen pietatis, leuius mihi meritis erga me
 tuis esse videatur? Beneuolentiam accipere, <i>vid. mox</i> Ducere. Ac-
 quirere beneuolentiam Quinctil. 3, 8, 7. Cic. pro Sext. 6 Ademit
 Albino soceri nomen mors filiae: sed caritatem illius necessitudinis et
