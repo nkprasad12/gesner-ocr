@@ -51,7 +51,7 @@ dum se nimium querenti iactat vltorem Hor. Od. 1, 2, 20.
 <hw>VXORIŌSVS</hw>, a, um. <i>Vxorius, amans vxoris.</i> Gloss. Lat. Gr.
 Vxoriosus, <gr>ὁ τὴν ἰδίαν γυναῖκα φιλῶν.</gr>
 Ch. <i>Hinc factum, vt in Lexicis semibarbarae aetatis, quae a</i> Ch <i>inci-</i>
-<i>piunt ad</i> X <i>relata sint.</i> <i>Hinc</i> <gr>Χρ̄ς, Χρ̄ι, Χρ̄ο,</gr> <i>Christus, Christi,</i>
+<i>piunt ad</i> X <i>relata sint. Hinc</i> <gr>Χρ̅ς̅</gr>, <gr>Χρ̅ι̅</gr>, <gr>Χρ̅ο̅</gr>, <i>Christus, Christi,</i>
 <i>Christo etc.</i> ¶ 4 <i>In MSS. confundi videas</i> X <i>et</i> I <i>cum sim-</i>
 <i>plex tum geminatum: vid. Drakenb. ad</i> Sil. 6, 278.
 <hw>XANTHIPPE</hw>, es. f. [<gr>Ξανθίππη</gr>] Vxor Socratis philosophi,

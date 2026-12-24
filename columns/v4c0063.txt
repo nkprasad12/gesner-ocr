@@ -41,7 +41,7 @@ bebit, vel a superiore vel ab inferiore, vel a media parte imagines
 sequi, vt ea, quae mandata locis erunt, edere et proferre possimus.
 Ouid. ex Ponto 4, 10, 24 Qui quota terroris pars solet esse mei?
 Idem Amor. 2, 12, 12 Ex tot in Atridis pars quota laudis erat?
-<hw>R</hw> LITERA <i>Consonans semiuocalis, Graecis</i> P, <gr>ρ</gr>, <i>quae</i> spiritum
+<hw>R</hw> LITERA <i>Consonans semiuocalis, Graecis</i> <gr>Ρ, ρ</gr>, <i>quae</i> spiritum
 lingua crispante corraditur Mart. Capella 3 p. 58. Varr. de
 L. L. 6, 3 p. 70, 17 In multis verbis, in quo antiqui dice-
 bant S, postea dicunt R, vt in carmine Saliorum sunt haec
