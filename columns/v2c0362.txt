@@ -38,7 +38,7 @@ Plin. 22, 21 s. 25, <i>quem damus in</i> ARCEBIOS.
 Vitruu. 9, 9. <i>Vid. Bald. Lex.</i>
 <hw>ENCLISIS</hw>, is. f. [<gr>ἔγκλισις</gr>] <i>Latine dicitur Inclinatio. Vnde</i>
 <hw type="alt">ENCLITICAE</hw> particulae, <i>quae in quamuis partem inclinantur.</i>
-<hw>ENCOLPIAE</hw>, [<gr>ἐγκολπίαι</gr>] <i>vt ait Aristoteles, Venti sunt, quì</i>
+<hw>ENCOLPIAE</hw>, [<gr>ἐγκολπίαι</gr>] <i>vt ait Aristoteles, Venti sunt, qui</i>
 <i>e mari veniunt per sinus. Nam</i> <gr>κόλπον</gr> <i>Graeci sinum vocant.</i> Apul. de
 Mund. p. 61, 40 Qui excutiuntur e Sinibus. <i>Vid.</i> Senec. Natur.
 Quaest. 5, 8.

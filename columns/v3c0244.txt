@@ -83,7 +83,7 @@ liboea cucurrit. Fulgens Meliboea purpura Lucret. 2, 499. Sidon.
 vnda.
 <hw>MELICEMBALES</hw>, <i>aut secundum alios</i> <hw type="alt">MELICERIBALI</hw>, <i>cochlea-</i>
 <i>rum genus ap.</i> Plin. 32, 11.
-<hw>MELICĒRIS</hw>, ĭdis, <i>vel</i> <hw type="alt">MELICERIA</hw>, ae. f. [<gr>μελικηρὶς</gr>] <i>A Ce-</i>
+<hw>MELICĒRIS</hw>, ĭdis, <i>vel</i> <hw type="alt">MELICERIA</hw>, ae. f. [<gr>μελικηρὶς</gr>] <i>A</i> Ce-
 ra <i>et</i> Melle <i>nomen accepit.</i> Celsus 5, 18, 18 Tubercula quae <gr>μελικηρίδες</gr>,
 id est faui, vel <gr>φύματα</gr> nominantur. Idem 5, 26, 13 Est etiam vlceris
 genus, quod a faui similitudine <gr>μελικηρὶς</gr> Graecis nominatur. Idque

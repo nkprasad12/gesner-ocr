@@ -1,4 +1,4 @@
-<hw>VEHICVLĀRIS</hw>,e. Adi. <i>Ad vehicula spectans. vt</i>, Cursus vehicula-
+<hw>VEHICVLĀRIS</hw>, e. Adi. <i>Ad vehicula spectans. vt</i>, Cursus vehicula-
 ris, Dig. 50 t. 4 l. 18 §. 4. Rei vehicularis munera Ibid. l. 1 §.
 1. <i>Conf.</i> Suet. Aug. c. 49. <i>cum annotat. et</i> Casaub. <i>ad</i> Spartian. Ha-
 drian. f. 15.
@@ -43,7 +43,7 @@ Sil. 7, 40. <i>Etiam Singularis in vsu fuit</i>, Cic. de Diuin. 1, 100
 Quid quod in Annalibus habemus, Veienti bello, <i>etc.</i> Ager Veiens
 Idem pro Rosc. Amer. 47. Arui Veientis emtor Hor. Epist. 2,
 2, 167. Solum Veiens Stat. Silu. 4, 5, 54.
-<hw>VEIENTĪNVS</hw>,a, um. Adi. <i>Vt</i>, Tribus Veientina Cic. pro Planc. 38.
+<hw>VEIENTĪNVS</hw>, a, um. Adi. <i>Vt</i>, Tribus Veientina Cic. pro Planc. 38.
 <hw>VEIENTĀNVS</hw>, a, um. <i>Aliud</i> Adi. [<gr>Οὐηϊεντανὸς</gr>] <i>Vt</i>, Vinum
 Veientanum Hor. Serm. 2, 3, 143. Plin. 37, 10 Veientana Italica
 gemma est Veiis reperta, nigram materiam distinguente limite albo.

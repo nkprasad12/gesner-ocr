@@ -65,7 +65,7 @@ tuerit. <i>De his etiam</i> Cic. Att. 2, 6 Vbi nemo sit praeter me, qui quen-
 quam ex viginti viris vnum esse saluum velit. <i>De alio genere vid.</i>
 VIGINTIVIRATVS.
 <hw>VIGINTIVIRĀTVS</hw>, ûs. m. <i>Munus eorum, qui</i> vigintiuiri <i>di-</i>
-<i>cebantur, quò nomine non ii modo vocabantur, de quibus modo diximus;</i>
+<i>cebantur, quo nomine non ii modo vocabantur, de quibus modo diximus;</i>
 <i>sed etiam Collegium aliud, de quo Lipsius ad illud</i> Taciti An. 3, 29 <i>pr.</i>
 Vtque munere capessendo vigintiuiratus solueretur. <i>Hi</i> viginti viri
 <i>erant</i> Triumuiri capitales, Triumuiri monetales, et <sic corr="Quatuoruiri">Qatuoruiri</sic> cura-

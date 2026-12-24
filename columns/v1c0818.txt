@@ -35,7 +35,7 @@ dice <i>nos</i> defendimus.
 <i>Et</i> Mart. Capell. 5 p. . . Causatiuum litis est, quod dubitatio-
 nem facit.
 <hw>CAVSATIO</hw>, ōnis. f. [<gr>πρόφασις</gr>] <i>Praetextus, excusatio, vel</i>
-<i>color.</i> Martian. Capell. 5 p. 148 Deprecatio nihil causationis assòciat,
+<i>color.</i> Martian. Capell. 5 p. 148 Deprecatio nihil causationis associat,
 sed in exorandi humilitatem precesque suspirat. ¶ 2. <i>Pro</i>
 <i>Vitio aut Morbo</i> Pallad. 1, 4 Si saluo capite in pulmonibus ac thorace,
 aut nulla est, aut rara causatio. Gell. 20, 1 Ne causatio ista aegri
@@ -100,6 +100,6 @@ nec solis radios lambendo eripere ex his politionibus colorem. <i>Eodem</i>
 <i>et</i> Encaustice. <i>v. v.</i>
 <hw>CAVSON</hw>, <i>et</i> <hw type="alt">CAVSOS</hw>. [<gr>καῦσος</gr>] <i>Aestus seu ardor. Hinc</i>
 <hw>CAVSŌDES</hw>, is. f. <i>Febris ardens.</i> Cels. 2, 8 Fe-
-brem autem ardentem, quàm Graeci <gr>καυσώδη</gr> vocant, subitus
+brem autem ardentem, quam Graeci <gr>καυσώδη</gr> vocant, subitus
 horror exsoluit.
 <hw>CAVSTVM</hw>, i. n. [<gr>καυστὸν</gr>] <i>Vstile, quod exuri potest. Lauda-</i>

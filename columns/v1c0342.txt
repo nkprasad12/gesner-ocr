@@ -85,7 +85,7 @@ ANIO.
 <hw>ANIGROS</hw> s. <hw type="alt">ANIGRVS</hw>. [<gr>Ἀνιγρὸς</gr>] <i>Fluuius Thessaliae, in quo</i>
 <i>Centauri ab Hercule vulnerati lauerunt vulnera sua: quamobrem quum pri-</i>
 <i>mo habuisset aquas dulces atque potabiles, habuit postea foetidas atque tur-</i>
-<i>pes. Sed praestat cognoscère ipsos versus</i> Ouid. Met. 15, 281
+<i>pes. Sed praestat cognoscere ipsos versus</i> Ouid. Met. 15, 281
 Ante bibebatur, nunc quas contingere nolis
 Fundit Anigros aquas: postquam (nisi vatibus omnis
 Eripienda fides) illic lauere bimembres

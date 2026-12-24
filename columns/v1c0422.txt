@@ -56,7 +56,7 @@ neamus, aut amittamus. Ad arbitrium hoc animo adimus, ut neque
 nihil, neque tantum quantum postulauimus, consequamur. Arbitrium
 <i>tamen etiam pro</i> Iudicio <i>ponitur: praesertim in iis causis, in qui-</i>
 <i>bus</i> Ex fide bona <i>solebat addi, veluti Tutelae, Mandati, Fiduciae, Pro so-</i>
-<i>cio, Rei vxoriae, et si quae sunt generis eiusdem. Non quod idem sit iu-</i>
+<i>cio, Rei vxoriae, et si quae sunt generis eiusdem. Non quod idem sit</i> iu-
 dicium <i>et</i> Arbitrium; <i>sed quod haec iudicia proxime ad naturam arbi-</i>
 <i>triorum accedant. In his enim iudiciis, quemadmodum et in arbi-</i>
 <i>trio, Praetor nullam certam formulam praescribit, sed omnem potestatem</i>

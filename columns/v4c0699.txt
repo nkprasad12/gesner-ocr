@@ -52,7 +52,7 @@ ticum animal a Tragoedorum palliis quae trahuntur, dicitur. Co-
 xam trahit <i>etc.</i>
 <hw>SYROMASTES</hw>, ae. m. <i>Genus hastae: vid. I. F. Gronou. Obs.</i>
 <i>Eccl.</i> 19 p. 201. <i>Sed</i> Siromastes <i>scribi debebat: est enim Graecum</i> <gr><sic corr="σειρομάστης">σειρομάστις</sic></gr>,
-<hw>SYROPHOENIX</hw>,icis.m. [<gr>Συροφοίνιξ</gr>]<i>Qui habitat in ora maritima Sy-</i>
+<hw>SYROPHOENIX</hw>, icis.m. [<gr>Συροφοίνιξ</gr>]<i>Qui habitat in ora maritima Sy-</i>
 <i>riae.</i> Iuuen. Sat. 8, 159 Obuius assiduo Syrophoenix vdus amomo.
 <hw>SYRPE</hw>, <i>vel</i> <hw type="alt">SIRPE</hw> <i>potius.</i> n. Indecl. <i>Pars quaedam silphii. Pri-</i>
 <i>scianus eius mentionem facit, et comicus</i> Plaut. in Rud. 3, 2, 16 <i>his ver-</i>

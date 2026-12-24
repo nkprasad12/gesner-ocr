@@ -42,7 +42,7 @@ p. 125. <i>Al.</i> praefletis.
 tione perflexum Quinctil. Decl. 314 p. 624. <i>Sed mira varietas libro-</i>
 <i>rum et suspicionum consistere nos non patitur.</i>
 <hw>PERFLVCTVO</hw>, <i>vid.</i> PERFLVO.
-<hw>PERFLVO</hw>, xi, xum, ĕre. [<gr>διαῤῥέω</gr>] <i>Transire fluèndo.</i> Lucret.
+<hw>PERFLVO</hw>, xi, xum, ĕre. [<gr>διαῤῥέω</gr>] <i>Transire fluendo.</i> Lucret.
 3, 950 Et non omnia pertusum congesta quasi in vas Commoda per-
 fluxere. Aquae perfluunt Tibur Hor. Carm. 4, 3, 10. <i>Antiqui co-</i>
 <i>dices habent</i> <sic corr="Praefluunt">Praeflunnt</sic>. Vina per colum videmus perfluere Lucret.

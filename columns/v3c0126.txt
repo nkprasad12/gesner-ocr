@@ -67,7 +67,7 @@ Scribon. 180. Per lorum vomitorium reiicere <i>ib. Vid. ibi co-</i>
 <hw>LORVS</hw>, i. m. <i>Idem.</i> Apul. Met. 3 p. 84 Et cum dicto lorum
 quempiam sinu suo depromit.
 <hw>LORARIVS</hw>, i. m. <i>dicebatur, Qui in scenicis fabulis parebat iis, qui</i>
-<i>ludis erant praefecti, et vel vinciebat, vel caedebat quós iussus erat vin-</i>
+<i>ludis erant praefecti, et vel vinciebat, vel caedebat quos iussus erat vin-</i>
 <i>cire vel caedere.</i> Gell. 10, 3. <i>extr.</i> Itaque ii sequebantur magistra-
 tus, tanquam in scenicis fabulis, qui dicebantur lorarii. <i>Sic</i> Plaut.
 Capt. 1, 2 Lorarius <i>persona est, qui vincire et asseruare captiuos iubetur.</i>

@@ -1,5 +1,5 @@
 <hw>AVĬDVS</hw>. Adi. [<gr>πλεονέκτης, ἐπιθυμητικὸς</gr>] <i>ab</i> Aueo; <i>vt</i> Cupidus <i>a</i>
-<i>Cupio, cum quo etiam significatione conuènit. Est enim, qui nimium auet,</i>
+<i>Cupio, cum quo etiam significatione conuenit. Est enim, qui nimium auet,</i>
 <i>s. appetit.</i> Sen. Oed. 965 Scrutatur auidus manibus vncis lumina, <i>de</i>
 <i>crudelitate in se saeuientis Oedipi. Ad pecuniam pertinet</i> Ter. Heaut.
 3, 2, 15 Sed habet patrem quendam auidum, miserum, atque aridum.
@@ -70,7 +70,7 @@ cap. 14.
 <hw>AVIDE</hw>. Adu. [<gr>ἐπιθυμητικῶς</gr>] Cic. de Senect. 26 c. 8 Graecas
 literas senex didici: quas quidem sic auide arripui, quasi diutur-
 nam sitim explere cupiens. <i>Verba sunt Catonis.</i> Auide appetere
-Idem de Senect. 72. Edere àuide Ouid. de Arte Am. 3, 659. Ex-
+Idem de Senect. 72. Edere auide Ouid. de Arte Am. 3, 659. Ex-
 spectare literas Cic. Fam. 12, 4. Id. Att. 5, 6 <i>et</i> 16, 10. Auidissime
 apprehendere palmam Plin. 14, 22. Credere Idem 5, 1. Exspe-
 ctare Cic. Phil. 14 c. 1. Ruere in affectus Lact. 6, 23. Auidius

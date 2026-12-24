@@ -1,6 +1,6 @@
 <i>citur, qui blande loquitur.</i> Narratores Cic. de Orat. 2, 219. Poëta
 facetissimus veteris comoediae, Aristophanes Idem de Legib. 2, 37 c. 15.
-Salés facetissimi Plin. 35, 10. <i>Superlatiuus item occurrit ap.</i> Plin. in
+Sales facetissimi Plin. 35, 10. <i>Superlatiuus item occurrit ap.</i> Plin. in
 praef. Suet. Vesp. c. 22. Aur. Victor. Epit. c. 9. Sermo facetus,
 et nulla in re rudis Cic. de Orat. 1, 32. Quinctil. 6, 4, 20 Face-
 tum quoque non tantum circa ridicula opinor consistere. Neque
@@ -84,7 +84,7 @@ risque habitu dixit. Verba Plauti haec sunt,
 HA. Sed earum nutrix, qua sit facie, mihi expedi.
 MI. Statura haud magna, corpore aquilo. HA. Ipsa, ea 'st.
 MI. Specie venusta, paruo ore, atque oculis pernigris.
-HA. Formam quidem herclè verbis depinxti probe.
+HA. Formam quidem hercle verbis depinxti probe.
 Praeterea memini, Quadrigarium faciem pro statura totiusque corpo-
 ris figura dixisse. Plaut. Trin. 4, 2, 58 Qua facie est homo? S.
 sesquipede quidem est quam tu longior. Ter. Eun. 2, 3, 5 O fa-

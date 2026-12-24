@@ -89,7 +89,7 @@ gione Plin. 5, 23. <i>Dicti</i> a <i>cognomine</i> Antiochi, <i>de quo statim.</
 <hw>EPIPHANES</hw>, is. m. [<gr>Ἐπιφανῆς</gr>] <i>Cognomen Regum Seleucidarum.</i>
 <i>Dictus</i> Epiphanes, <i>quasi praesens Deus, vid. Vaillant. in Num.</i> Antiochi
 VI <i>et</i> VIII. <i>et Spanh. diss. 7 p. 425 sq.</i>
-<hw>EPIPHANĒA</hw> <i>s.</i> <hw type="alt">EPIPHANĪA</hw>, ae. f. [<gr>Ἐπιφανεία</gr>] Oppi-
+<hw>EPIPHANĒA</hw> <i>s.</i> <hw type="alt">EPIPHANĪA</hw>, ae. f. [<gr>Ἐπιφανεία</gr>] <i>Oppi-</i>
 <i>dum.</i> Plin. 5, 24 <i>in descriptione Euphratis</i>, Oppida alluuntur Epiphania
 et Antiochia, quae ad Euphratem vocantur. ¶ 2 <i>Vrbs Ciliciae</i>
 <i>sub Amano monte.</i> Cic. Fam. 15, 4. <i>et</i> Plin. 5, 27. ¶ 3 Epi-

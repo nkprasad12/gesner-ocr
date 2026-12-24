@@ -75,7 +75,7 @@ ctatusque sit a C. Caesare Laberius Poëta. <i>Antiquum et obsoletum.</i>
 <hw>IGNŌRO</hw>, āre. [<gr>ἀγνοῶ</gr>] <i>Nescire.</i> Ter. Heaut. 2, 3, 28 Hoc pri-
 mum, vt ne quid huius rerum ignores. Ignoras me Id. ibid. 1, 1, 53.
 Cic. Acad. 4, 4 Maiore enim studio Lucullus, cum omni literarum
-generi, tum philosophiae deditus fuit, quam qui illum ignorábant,
+generi, tum philosophiae deditus fuit, quam qui illum ignorabant,
 arbitrabantur. Se ignorare Aristidem Nep. 3, 1, 4. Ignorant
 me omnes Plaut. Amph. 4, 3, 13. Ter. Eun. 5, 9, 59 Isti te igno-
 rabant. Ignorat nomen suum Idem Capt. 3, 4, 29. <i>i. Non meminit</i>

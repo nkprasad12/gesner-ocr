@@ -47,7 +47,7 @@ litaris. <i>Sensus est, Eo anno, quo sumta virilis toga fuerat, mode-</i>
 <i>quum in puerili erant praetexta. Quod si tum magistris liberati, et suae</i>
 <i>tanquam tutelae facti, visi essent eo anno proteruiores, aut petulantiores,</i>
 <i>de eorum pudicitia male existimatum fuisse. Qui enim brachium, vel pro-</i>
-<i>fert, vel exserit, minus esse modestus et verecundus videtur, quam qui to-</i>
+<i>fert, vel exserit, minus esse modestus et verecundus videtur, quam qui</i> to-
 ga <i>brachium cohibet et continet. Et Aeschines contra Timarchum</i> (p. 174,
 B.) <i>priscorum oratorum pudorem et modestiam laudans, eos ait perorasse</i>
 <i>manus intra pallium continentes.</i> (<i>Conf.</i> Quinctil. 12, 10, 21.) <i>Eodem</i>

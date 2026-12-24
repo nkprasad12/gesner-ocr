@@ -38,7 +38,7 @@ Asin. 5, 2, 29.
 <i>Homerica</i> Sil. 8, 595. Smyrnaei vatis honores; <i>i. Homeri</i>
 Lucan. 9, 984.
 <hw>SMYRNIVM</hw>, quod est semen olusatri Scribon. 126.
-<hw>SMYRNION</hw>,i.n. [<gr>σμύρνιον</gr>] <i>Herba est ex Dauci generibus, myrrhae</i>
+<hw>SMYRNION</hw>, i.n. [<gr>σμύρνιον</gr>] <i>Herba est ex Dauci generibus, myrrhae</i>
 <i>odorem referens, vnde et nomen accepit. Vulgus</i> Leuisticum <i>appellat.</i>
 Plin. 12, 15. <i>Theophrastus</i> 6, 3. Dioscorid. 3, 63 <i>Smyrnion, quod in Si-</i>
 <i>cilia Petroselinum vocant, plurimum in Amano monte gignitur. Caulem</i>

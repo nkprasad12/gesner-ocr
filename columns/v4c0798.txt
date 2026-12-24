@@ -25,7 +25,7 @@ Aul. 2, 4, 22. Phaedr. 1, 3, 14. Iuuenal. 7, 46. Apul. Met. 1
 p. 117. <i>et</i> 9 p. 394.
 <hw>TIGRĀNA</hw>, ae. f. [<gr>Τιγράνα</gr>] Ptolem. 6, 1. <i>Oppidum Mediae</i>
 <i>in mediterraneis.</i>
-<hw>TIGRĀNES</hw>,is.m. [<gr>Τιγράνης</gr>]<i>Rex maioris Armeniae, cuius multam</i>
+<hw>TIGRĀNES</hw>, is.m. [<gr>Τιγράνης</gr>]<i>Rex maioris Armeniae, cuius multam</i>
 <i>mentionem facit</i> Cic. pro Lege Manil. Lucan. 2, 637 Varios hinc con-
 cute Reges, Tigranemque meum.
 <hw>TIGRANOCERTA</hw>, ae. f. [<gr>Τιγρανόκερτα</gr>] <i>Oppidum in mon-</i>
@@ -61,7 +61,7 @@ Tigris dicitur, ita enim Medi nominant sagittam. Influit in Arethis-
 sam lacum, omnia pondera sustinentem: cuius pisces nunquam se alueo
 Tigridis immiscent, <i>etc. Vid.</i> Plin. 6, 27 <i>et Strabonem</i> 16. Rapi-
 dus tigris Lucan. 3, 256. Hor. Carm. 4, 14, 46.
-<hw>TIGVRĪNI</hw>,orum.m. [<gr>Τιγουρῖνοι</gr>] <i>Populi Germaniae, qui quartam Helue-</i>
+<hw>TIGVRĪNI</hw>, orum.m. [<gr>Τιγουρῖνοι</gr>] <i>Populi Germaniae, qui quartam Helue-</i>
 <i>tiae partem continebant.</i> Caes. Bell. Gall. 1, 11 Is pagus appellabatur Ti-
 gurinus. Nam omnis ciuitas Heluetia in quatuor pagos diuisa est.
 Hic pagus vnus quum domo exisset, patrum nostrorum memoria, L.
@@ -87,7 +87,7 @@ nescio, metuo insidias: sputatilica quid est hoc? sputa quid sit scio, tilica
 nescio. Maximi risus: sed ille tamen familiaris meus recte loqui pu-
 tabat esse, inusitate loqui.
 <hw>TILOS</hw>, <i>vid.</i> TYLOS.
-<hw>TIMAEVS</hw>,i.m. <gr>Τίμαιος</gr>] <i>Siculus historicus, qui res Graecas conscripsit,</i>
+<hw>TIMAEVS</hw>, i.m. <gr>Τίμαιος</gr>] <i>Siculus historicus, qui res Graecas conscripsit,</i>
 <i>etiam vsque adeo arrogans, ait Plutarchus in Nicia, vt Thucydidem et</i>
 <i>Philistum in historia se facile superaturum iactaret. Ipse vero Sicula qua-</i>
 <i>dam pinguedine delibutus, ad ridenda quaedam minimeque ad histo-</i>

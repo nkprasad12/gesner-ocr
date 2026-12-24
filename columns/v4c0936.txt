@@ -58,7 +58,7 @@ cursor pernix Apul. Apol. p. 287. Caeli vector Senec. Medea v.
 1968. Fulminis vector, <i>Aquila</i> Stat. Theb. 9, 858.
 <hw>VECTRIX</hw>, īcis. f. Paullinus Nolanus Epist. 49, 8 Vectricem
 draconis Epidauro nauem venerantur.
-<hw>VECTORIVS</hw>,a,um. Adi. <i>Vt</i>, Vectoria nauigia, <i>pro Maioribus</i>. Caes.
+<hw>VECTORIVS</hw>, a, um. Adi. <i>Vt</i>, Vectoria nauigia, <i>pro Maioribus</i>. Caes.
 Bell. Gall. 5, 8 Qua in re admodum fuit militum virtus laudanda, qui
 vectoriis quibusque nauigiis, non intermisso remigandi labore, lon-
 garum nauium cursum adaequauerunt. Nauicula vectoria Suet.

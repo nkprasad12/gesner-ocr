@@ -3,7 +3,7 @@ illinc inopia affectissimi.
 <hw>AFFECTE</hw>, s. <hw type="alt">ADFECTE</hw>. <i>Adu. ex significatione 2 nominis ad-</i>
 <i>iectiui</i> Affectus, <i>i. misere.</i> Adfecte et anxie Tertull. de Anima c. 45.
 <hw>AFFECTVS</hw>, <i>vel</i> <hw type="alt">ADFECTVS</hw>, ûs. [<gr>διάθεσις, πάθος</gr>] Cice-
-roni <i>vno tantum, qui annotatus sit, loco vsurpata vox significat illì</i>
+roni <i>vno tantum, qui annotatus sit, loco vsurpata vox significat illi</i>
 Affectionem, <i>i. mentis quendam habitum,</i> Tusc. 5, 47 c. 16 Qualis
 cuiusque animi affectus esset, talem esse hominem: qualis autem ipse
 homo esset, talem esse eius orationem — Affectus autem animi in

@@ -19,7 +19,7 @@ Parapsis <i>scribi vult Heinsius ad</i> Petron. c. 34 p. 134. <i>Conf. Turneb. A
 <hw>PAROPTVS</hw>, a, um. Adi. [<gr>παροπτὸς</gr>] <i>Assatus.</i> Apicius 6, 9
 Pullus paroptus.
 <hw>PAROS</hw>, i. f. [<gr>Πάρος</gr>] <i>Insula est vna ex Cycladibus, ex qua</i> Pa-
-rius lapis, <i>marmoreus candidissimus. In ea est oppidum etiam</i> Paros voci-
+rius lapis, <i>marmoreus candidissimus. In ea est oppidum etiam</i> Paros <i>voci-</i>
 <i>tatum.</i> Virg. Aen. 3, 126 Niueamque Paron. <i>A candore marmoris.</i>
 Marmorea Paros Ouid. Met. 7, 466.
 <hw>PARII</hw>, ōrum. m. <i>Habitatores huius insulae</i> Nepos 1, 7, 4.

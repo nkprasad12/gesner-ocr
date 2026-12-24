@@ -53,7 +53,7 @@ resoluant. Eas <gr>ἐσχάρας</gr> Graeci vocant. <i>Conf.</i> Scrib. Larg.
 sci Firmum p. 704 b, <i>vbi suam</i> Martiali 2, 6 <i>lectionem restituit, nempe</i>
 <i>hanc:</i> Lectis vix tibi paginis duabus, spectas eschatocollion, Seuere,
 <i>i. vltimam plagulam et schedam</i> <gr>ἐσχατοκωλικὸν</gr> et <gr>ἐσχατοκώλιον</gr> <i>legebatur</i>
-<i>antea, quasi a</i> <gr>κώλῳ</gr>, <i>membro, esset, non à</i> <gr>κόλλῃ</gr>, <i>glutine. Conf. quae</i>
+<i>antea, quasi a</i> <gr>κώλῳ</gr>, <i>membro, esset, non a</i> <gr>κόλλῃ</gr>, <i>glutine. Conf. quae</i>
 <i>de ratione conficiendae chartae ex Plinio damus in</i> CHARTA.
 <hw>ESCIT</hw>, antique pro Erit. Festus. Plaut. Amph. 1, 1, 14. Lucret.
 1, 612. Virg. Aen. 8, 65 <i>vbi tamen vulgo</i> exit. Cic. de Legib. 2 c. 24
@@ -95,5 +95,5 @@ cincta in poculorum tradere ministerium. <i>Videtur sumsisse haec a</i>
 Mela 2, 1. <i>Hinc</i>
 <hw>ESSEDONIVS</hw>, a, um. Adi. Flacc. Argon. 6, 750 Forte vbi serus
 Hiber Essedoniaeque phalanges Marte carent. <i>Voss. ad h. l. restituit</i>
-Essedonias gentes <i>etiam</i> Lucano 3, 280. <i>quem audiere Cortius</i>, Oudendor-
+Essedonias gentes <i>etiam</i> Lucano 3, 280. <i>quem audiere Cortius</i>, <i>Oudendor-</i>
 <i>pius, et Burmannus.</i>

@@ -24,7 +24,7 @@ Apul. Met. 4.
 <hw>SVBIS</hw>, is. f. Auis, quae aquilarum oua frangit Plin. 10, 14.
 <hw>SVBITANEVS</hw>, <hw type="alt">SVBITARIVS</hw>, <hw type="alt">SVBITO</hw>, <hw type="alt">SVBITVS</hw>,
 <i>vid.</i> SVBEO.
-<hw>SVBIVGALIS</hw>,e.Adi. [<gr>ὑποζύγιος</gr>] <i>Iumentum, quod iugo subiici potest.</i>
+<hw>SVBIVGALIS</hw>, e.Adi. [<gr>ὑποζύγιος</gr>] <i>Iumentum, quod iugo subiici potest.</i>
 Prudent. in Romano v. 333. Vulg. 2 Pet. 2, 16. Hieron. Epist.
 ad Paullin. 7.
 <hw>SVBIV̆GIS</hw>, e. Adi. [<gr>ὑποζυγιώδης</gr>] <i>Quod sub iugo est. Vt,</i> Equa sub-
@@ -69,7 +69,7 @@ Aen. 10, 157. <i>i. cuius rostrum vtrinque ornant leones.</i>
 <i>subiungitur.</i> Subiunctiuus modus dicitur, quia subiungitur alteri ver-
 bo: nam eget aliqua re, vt impleat sententiam, vt si dico, Quum cla-
 mem, quare me tacere dicis? <i>Vid.</i> Priscian. 18 p. 674 <i>seq. edit. Bryling.</i>
-<hw>SVBIVNCTORIVM</hw>,i. n. <i>Vehiculum.</i> l. 10 C. Theod. de curs. publ.
+<hw>SVBIVNCTORIVM</hw>, i. n. <i>Vehiculum.</i> l. 10 C. Theod. de curs. publ.
 <hw>SVBLABIVM</hw>, i. n. <i>Herba.</i> Apul. de Herb. c. 96.
 <hw>SVBLĀBOR</hw>, ĕris, lapsus sum, lābi. [<gr>ὑπολισθαίνω</gr>] <i>Latenter ac</i>
 <i>sensim labi, siue etiam Subtus labi ac decidere.</i> Virg. Georg. 1, 198 Sic

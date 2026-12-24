@@ -92,7 +92,7 @@ Pacuu. Miserent me, lacrimis lingua debiliter stupet.
 <i>Sed legendum</i> Debil, <i>vt</i> facul, famul, <i>post alios monuit Merula</i> p. 453, 15.
 <hw>DEBITIO</hw>, <hw type="alt">DEBITOR</hw>, <hw type="alt">DEBITRIX</hw>, <hw type="alt">DEBITVM</hw>, <hw type="alt">DEBI-</hw>
 <hw type="alt">TVS</hw>, <i>vid.</i> DEBEO.
-<hw>DEBLATĔRO</hw>, āre. [<gr>καταψέλλω</gr>] est stulte loqui, <i>inquit</i> Fést.
+<hw>DEBLATĔRO</hw>, āre. [<gr>καταψέλλω</gr>] est stulte loqui, <i>inquit</i> Fest.
 nam <gr>βλάκας</gr>, stultos vocant Graeci. Non. <i>vero</i> 2, 211 deblaterare, Ob-
 loqui et confingere <i>interpretatur.</i> Plaut. Aulul. 2, 3, 1 — Vbi tu
 es, quae deblaterasti iam vicinis omnibus; meae me filiae daturum

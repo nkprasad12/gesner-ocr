@@ -1,7 +1,7 @@
 <hw>MONITRIX</hw>, icis. f. Tertull.
 <hw>MONITORIVS</hw>, a, um. Adi. Fulmen monitorium, <i>apud</i> Senec.
 Nat. Quaest. 2, 49 <i>quod homines praemonet de rebus futuris.</i>
-<hw>MONELA</hw>, ae. f. <i>Admonitio</i> Tertull. de Patient. c. 8 Praestó est
+<hw>MONELA</hw>, ae. f. <i>Admonitio</i> Tertull. de Patient. c. 8 Praesto est
 dominica monela. Dei monela Idem adu. Marc. 4, 34.
 <hw>MONITIO</hw>, ōnis. f. [<gr>παράγγελσις, ὑπόμνησις</gr>] <i>Fit ante commis-</i>
 <i>sum:</i> Obiurgatio, <i>post turpe factum.</i> Cic. de Amicit. 91 c. 24 Primum,

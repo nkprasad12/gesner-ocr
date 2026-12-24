@@ -27,7 +27,7 @@ Idaeae profert quam Creta sub vmbra Dictamni florentis opem. <i>De</i>
 Dictamno <i>in Numis, vid. Spanh. diss. 6</i> p. 361.
 <hw>DICTATOR</hw>, <hw type="alt">DICTATVRA</hw>, <i>vid.</i> DICO, is.
 <hw>DICTE</hw>, es. f. [<gr>Δίκτη</gr>] <i>Mons est insulae Cretae, Ptolemaeo</i> 3, 17.
-<i>et Straboni 10.</i> Sic dictus à Dicte nympha, quae illic colebatur, <i>vt ait</i>
+<i>et Straboni 10.</i> Sic dictus a Dicte nympha, quae illic colebatur, <i>vt ait</i>
 Seruius.
 <hw>DICTAEVS</hw>, a, um. Adi. [<gr>Δικταῖος</gr>] <i>Vnde</i> Iupiter Dictaeus
 dictus est, quod in eo fuerit nutritus, <i>vt tradit</i> Seruius <i>ad</i> Virg. Ge-

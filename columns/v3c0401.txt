@@ -98,5 +98,5 @@ tores ex eo Seditiosi.
 <hw>NATIO</hw>, <hw type="alt">NATIVITAS</hw>, <hw type="alt">NATIVVS</hw>, <i>vid.</i> NASCOR.
 <hw>NATO</hw>, as. <i>Vid.</i> NO, nare.
 <hw>NATRIX</hw>, īcis. m. <i>et</i> f. [<gr>ἔχις, ἔχιδνα</gr>] <i>Genus serpentis. A</i>
-nandó, <i>quod in aqua quoque venenum spargit.</i> Priscian. 5 Natrix quum
+nando, <i>quod in aqua quoque venenum spargit.</i> Priscian. 5 Natrix quum
 speciem anguis significat, masculinum quoque inuenitur. Cic. Acad.

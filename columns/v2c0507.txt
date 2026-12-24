@@ -88,7 +88,7 @@ Quinctiliano 5, 10, 71. <i>Sed recte ibi legi ostendimus</i>, Non possum to-
 gam praetextam sperare, cum exordium pullum videam. Exordium
 <i>textrinorum verbum est, vt suo loco ostendimus.</i> Pulla <i>vestis maxime</i>
 <i>contraria</i> Praetextae.
-<hw>EXOMNIS</hw>, <i>vel</i> <hw type="alt">EXSOMNIS</hw>, e. Adi. <i>Siné somno, peruigil.</i>
+<hw>EXOMNIS</hw>, <i>vel</i> <hw type="alt">EXSOMNIS</hw>, e. Adi. <i>Sine somno, peruigil.</i>
 Patercul. 2, 127, 4 Tiberius Caesar Seianum Aelium singularem prin-
 cipalium onerum adiutorem in omnia habuit atque habet, virum se-
 veritatis laetissimae, vultu vitaque tranquillum, animo exsomnem.

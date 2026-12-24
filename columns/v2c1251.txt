@@ -18,7 +18,7 @@
 <i>ret, non solum senatum, vt antea, sed equestrem pariter ordinem post le-</i>
 <i>gem Aureliam iudicasse: vt aerarios tribunos, qui deinde cum senatori-</i>
 <i>bus et equitibus iudicarent, etsi non nominauit, non tamen exclusisse</i>
-<i>videatur, qúo modo et</i> Cic. in Verrem 3, 177 <i>locutum videmus. ait</i>
+<i>videatur, quo modo et</i> Cic. in Verrem 3, 177 <i>locutum videmus. ait</i>
 <i>enim, quum Cottae legem significet:</i> Iudicium de iudicibus, et de
 te futurum est: at quo tempore futurum est? nempe eo, quum popu-
 lus Roman. aliud genus hominum, atque alium ordinem ad res iudi-

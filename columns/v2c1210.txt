@@ -91,7 +91,7 @@ Cic. Verr. 4, 47 c. 21 Qui inuestigabant, et perscrutabantur omnia.
 Coniurationem inuestigare, Patefacere, opprimere Id. pro Sull. 85
 c. 30. Incredibilis ad inuestigandum canum sagacitas narium Id. de
 N. D. 2, 158 c. 63.
-<hw>INVESTIGANS</hw>, antis. Part. Vulgata Núm. 5, 15. <i>et</i>
+<hw>INVESTIGANS</hw>, antis. Part. Vulgata Num. 5, 15. <i>et</i>
 Eccles. 12, 9.
 <hw>INVESTIGATIO</hw>, ōnis. f. [<gr>ἐξέτασις, ἴχνευσις</gr>] Cic. de Fin.
 5, 10 c. 4 Qua ex cognitione facilior facta est inuestigatio rerum oc-

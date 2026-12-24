@@ -62,7 +62,7 @@ pist. 10, 43. <i>Quid si melius esset</i> Nicomedienses?
 <hw>NICON</hw>, <i>vid. paullo ante</i> NICO.
 <hw>NICOPHŎRVS</hw>, i. f. <i>Herba, qua victores coronabantur,</i> Smilax
 Plin. 24, 10 s. 49.
-<hw>NICOPŎLIS</hw>, i. f. [<gr>Νικόπολις</gr>] <i>Vrbium plurium nomen.</i> No-
+<hw>NICOPŎLIS</hw>, i. f. [<gr>Νικόπολις</gr>] <i>Vrbium plurium nomen. No-</i>
 <i>bilissima Ciuitas Epiri, a victoria Augusti sic appellata, quia Cleopatram et</i>
 <i>M. Antonium apud Actium bello superauit. Vid.</i> Plin. 4, 1. <i>et</i> Suet. August.
 c. 18.

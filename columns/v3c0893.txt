@@ -25,7 +25,7 @@ omne pistorium opus.
 <hw>PISTORIENSIS</hw>, e. Adi. <i>Ficta vox cum allusione ad</i> Pistorii
 <i>vrbis ciues.</i> Plaut. Capt. 1, 2, 57 <i>vbi</i> genera Pistoriensium militum
 <i>facit</i> Paniceos et Placentinos.
-<hw>PISTV̄RA</hw>, ae. f. <i>Pinsendi artificium et ratio.</i> Plin. 18, 10 Pistú-
+<hw>PISTV̄RA</hw>, ae. f. <i>Pinsendi artificium et ratio.</i> Plin. 18, 10 Pistu-
 ra non omnium facilis. Ibid. 8 Et ipsa autem quae euelluntur, va-
 riam pisturarum rationem habent.
 <hw>PISTRĪNVM</hw>, i. n. <i>et</i> <hw type="alt">PISTRĪNA</hw>, ae. f. [<gr>ἀρτοκοπεῖον, μύλον</gr>]

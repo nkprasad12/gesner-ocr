@@ -97,7 +97,7 @@ Fam. 15, 16 Puto te iam suppudere, quum haec tertia iam epistola an-
 te te oppressit, quam tu schedam, aut literam: sed non vrgeo. Sup-
 pudet me illius rei. Cic. Fam. 9, 1 Scito enim, me posteaquam in vr-
 bem venerim, rediisse cum veteribus amicis, id est cum libris nostris
-in gratiam, etsi idcircó eorum <sic corr="vsum">vrsum</sic> dimiseram, quod iis succense-
+in gratiam, etsi idcirco eorum <sic corr="vsum">vrsum</sic> dimiseram, quod iis succense-
 rem, sed quod eorum me suppudebat.
 <hw>SVPPV̄RO</hw>, āre. [<gr>ἐμπυέομαι, ἀφίσταμαι</gr>] <i>Est Apostema fieri, nempe</i>
 <i>dum subtus pus includitur, vel quum sanies in pus conuertitur, et apostema-</i>

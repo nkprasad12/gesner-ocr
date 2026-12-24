@@ -98,5 +98,5 @@ Theb. 1, 357 Gelidas surgens Erasinus ad Arctos.
 <hw>ERATO</hw>, ûs. f. <i>Musarum vna, quam</i> <gr>ἀπὸ τοῦ ἔρωτος</gr>, <i>h. e. Ab</i>
 <i>amore nomen habere <sic corr="innuit">innnuit</sic></i> Ouid. de Arte Am. 2, 16 Nunc mihi si
 quando, Puer, et Cytherea fauete: Nunc Erato: nam tu nomen
-àmoris habes. <i>Eadem de causa illam in tertio Argonauticôn inuocat</i>
+amoris habes. <i>Eadem de causa illam in tertio Argonauticôn inuocat</i>
 <i>Apollonius. Diodor. vero 5, 1 id nominis sortitam</i> Erato <i>ait, quod docti</i>

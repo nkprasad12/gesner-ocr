@@ -5,7 +5,7 @@ transtuli, Quod tenui stamine atque subtegmine textum erat.
 tum soli non remeant trichiae.
 <hw>TRICHĪLVM</hw>, i. n. <i>vel</i> <hw type="alt">TRICHĬLA</hw>, ae. f. [<gr>τρίχειλον</gr>] <i>Vas est ha-</i>
 <i>bens tria labra, quibus liquor effundi potest.</i> Columella 10, 379 Tum
-módo dependens trichili modo more cylindri, <i>etc. Verum ostendit</i>
+modo dependens trichili modo more cylindri, <i>etc. Verum ostendit</i>
 <i>Gesner. legendum esse</i> trichilis. Trichilas <i>apud</i> Caes. Bell. Ciuil.
 3, 96 <i>stragulae vestis praetenuis genus sunt qui putent. Sed Dionys.</i>
 <i>Vossius negat apud Caesarem legi</i> Trichilas, <i>sed potius</i> Triclinia strata.
@@ -18,7 +18,7 @@ ris frigida arundinibus. <i>Vbi Scaliger,</i> Trichilae <i>nomine intelligit</i>
 <gr>χεῖλος</gr>, <i>vnde</i> <gr>τρίχειλον</gr> <i>nascitur. Proinde legunt,</i> Triclinia vmbrosis
 frigida arundinibus. <i>Vel ne</i> cli <i>syllaba fiat breuis,</i> Triclina vm-
 briferis, <i>etc. vt sit trium duntaxat syllabarum.</i>
-<hw>TRICHĬNVS</hw>,a, um. Adi. Idem quod Tardus, et quasi impeditus,
+<hw>TRICHĬNVS</hw>, a, um. Adi. Idem quod Tardus, et quasi impeditus,
 et siccus: vel sine succo, vt sunt capilli, qui Graece <gr>τρίχες</gr> dicuntur.
 Varro Eudaemonibus, Quod nunc quaestus trichinus erat, nunc
 est vber: vt quaestus sit magnus. <i>Haec</i> Non. 2, 864. <i>Salmas.</i>

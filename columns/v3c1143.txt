@@ -20,7 +20,7 @@ Theb. 1, 383. <i>et</i> 4, 44.
 <hw>PROTAGION</hw>, i. n. Vini genus quod Italicis proximum fece-
 rant Asclepiadis scholae, <i>vt indicat</i> Plin. 14, 7.
 <hw>PROTAGORIVS</hw>, <i>et</i> <hw type="alt">PROTAGORĬCVS</hw>, a, um. <i>Possess.</i>
-<i>a</i> Protágora <i>philosopho.</i> Protagorium responsum Gellius 5, 11.
+<i>a</i> Protagora <i>philosopho.</i> Protagorium responsum Gellius 5, 11.
 <hw>PROTĂSIS</hw>, is. f. [<gr>πρότασις</gr>] <i>Dicitur Propositio.</i> Donatus in
 prol. Ter. Protasis, Primus actus est, initiumque dramatis. <i>Vid.</i> Gell.
 5, 11. Apul. de Syll. Cat. p. 29.

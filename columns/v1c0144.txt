@@ -91,7 +91,7 @@ nostris questus Reddet Aëdon? Calpurn. Eclog. 6, 68 Vocalem
 superet si turpis aëdona bubo.
 <hw>AĒDŎNIVS</hw>, Adi. <i>Quod</i> Aëdonis <i>est</i> Lucan. Paneg. ad Pison. v.
 257 Sic et Aëdonia superantur voce cicadae.
-<hw>AEDON</hw>, <hw>AEDONVS</hw>, <hw>AEDONIS</hw> <i>vid.</i> EDON etc. <i>quómodo</i>
+<hw>AEDON</hw>, <hw>AEDONVS</hw>, <hw>AEDONIS</hw> <i>vid.</i> EDON etc. <i>quomodo</i>
 <i>scribendum est.</i>
 <hw>AEDVI</hw> <i>vbi habitauerint intelligimus ex</i> Caes. B. G. 1, 10 Heluetiis
 esse in animo per agrum Sequanorum et Aeduorum in Santonum fines

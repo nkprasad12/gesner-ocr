@@ -102,4 +102,4 @@ perfundi mortario 203. 223. Terere mortario 45. Teri 106. 111.
 Trita 23. 175. ¶ 2 Mortarium, <i>Lacus et conceptaculum in</i>
 <i>quo calx, siue intrita subigitur seruaturue. Budaeus,</i> Mortarium, <i>locus</i>
 <i>vbi arenatum rutro subigitur.</i> Vitruu. <i>de tectorio loquens,</i> 7, 3 Graecorum
-vero tectores non his rationibus solum vtèndo faciunt opera firma,
+vero tectores non his rationibus solum vtendo faciunt opera firma,

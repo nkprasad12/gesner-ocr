@@ -20,7 +20,7 @@ Quadrati si forte voles effingere formam,
 Aut trinis paribus facies cum membra trigoni:
 Hic poscit quintam partem centesima summa;
 Illic amittit decimam.
-<i>Nempe vt fiat Trigonum, ad centum gradùs addendi viginti, quae quin-</i>
+<i>Nempe vt fiat Trigonum, ad centum gradus addendi viginti, quae quin-</i>
 <i>ta pars est de centum : vt Quadratum habeas demendi de centum decem.</i>
 <i>Inprimis notanda</i> ¶ 2 Centesima [<gr>ἑκατοστὴ, ἑκατοσταῖος</gr>
 <gr>τόκος</gr>] <i>Genus vsurae, cum de centum numis in singulos menses vnus sol-</i>

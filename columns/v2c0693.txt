@@ -14,7 +14,7 @@ tanquam turbine aliquo, aut subita tempestate peruertere.
 <hw>FLVCTIFRAGVS</hw>, <hw type="alt">FLVCTIVAGVS</hw>, <hw type="alt">FLVCTVO</hw>, <hw type="alt">FLV-</hw>
 <hw type="alt">CTVOSVS</hw>, <hw type="alt">FLVCTVS</hw>, <hw type="alt">FLVENTVM</hw>, <hw type="alt">FLVENTISONVS</hw>,
 <hw type="alt">FLVIDVS</hw>, <hw type="alt">FLVITO</hw>, <hw type="alt">FLVMEN</hw>, <i>vid.</i> FLVO.
-<hw>FLVENTINI</hw>,orum. m. [<gr>Φλουεντίνοι</gr>] Italiae Populi, praeterflu-
+<hw>FLVENTINI</hw>, orum. m. [<gr>Φλουεντίνοι</gr>] Italiae Populi, praeterflu-
 enti Arno appositi Plin. 3, 5.
 <hw>FLVMEN</hw>, <i>cum deriuatis ; it.</i> <hw type="alt">FLVMENTANA</hw> Porta, <i>vid.</i>
 <i>mox inter deriuata a</i> FLVO.

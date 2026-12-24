@@ -60,7 +60,7 @@ exilis est, vel rara ipsa vitis, lupini modii tres, vel quatuor in singula
 iugera sparguntur.
 <hw>PEREXOPTATVS</hw>, a, um. Per, magister optime, exopta-
 tus mihi nunc venis Gell. 18, 4.
-<hw>PEREXPEDĪTVS</hw>, a, um. Adi. [<gr>εὐπρόχειρος</gr>] <i>Valdé expedi-</i>
+<hw>PEREXPEDĪTVS</hw>, a, um. Adi. [<gr>εὐπρόχειρος</gr>] <i>Valde expedi-</i>
 <i>tus.</i> Cic. de Fin. 3, 36 c. 11 Sed haec quidem est perfacilis et perexpe-
 dita defensio.
 <hw>PEREXPLICITVS</hw>, a, um. Adi. Iam sexto reditu perexplicito

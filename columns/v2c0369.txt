@@ -90,7 +90,7 @@ cris arcuerunt.
 <hw>ENVPTIO</hw>, ōnis. f. [<gr>ἐκγάμισις</gr>] <i>Vt</i>, Enuptio gentis, <i>pro Iure</i>
 <i>nuptiarum extra gentem.</i> Liu. 39, 19 Vt Hispalae Feceniae datio, di-
 minutio, gentis enuptio, tutoris optio ita esset, quasi ei vir testa-
-mento dedisset. <i>Vid. ibi Gronou. et conf. Turneb. Aduers. 30, 25.</i> Gu-
+mento dedisset. <i>Vid. ibi Gronou. et conf. Turneb. Aduers. 30, 25. Gu-</i>
 <i>ther. de Vet. Iur. Pont.</i> 11, 7.
 <hw>ENVBRVM</hw>, <i>vid.</i> INEBRAE.
 <hw>ENVCLEO</hw>, āre. [<gr>σαφηνίζω, ἐξομαλύνω</gr>] <i>Proprie est Aperire, et</i>

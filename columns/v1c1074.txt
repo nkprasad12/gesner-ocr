@@ -57,7 +57,7 @@ turn. 1, 6. <i>Conf.</i> Gell. 1, 23.
 peccauit Themison. <i>Conf.</i> Tard. 3, 1, 12.
 <hw>COMPECTORATVS</hw>, a, um. Adi. <i>Qui pectori alterius suum</i>
 <i>pectus applicuit.</i> Apul. in Pseudepigraphis Petron. p. 228 Membra
-molli lectulò compectorata adhaerent Veneris glutino.
+molli lectulo compectorata adhaerent Veneris glutino.
 <hw>COMPECTVS</hw>, a, um. <i>Idem quod</i> Compactus Plaut. Pseud. 1, 5,
 129 Sic si sumus compecti, siue consilium vnquam iniuimus De
 istac re.

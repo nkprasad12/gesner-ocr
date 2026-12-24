@@ -57,8 +57,8 @@ pressae marathro guttae Samon. v. 207. <i>Conf.</i> Idem v. 313 <i>et</i> 944.
 <hw>MARĂTHVS</hw>. [<gr>μάραθος</gr>] <i>Herba, cuius meminit</i> Ouidius de
 Medicam. faciei 91 Profuit et marathos bene olentibus addere myrrhis.
 <i>Alii</i> Marathros.
-<hw>MARCELLVS</hw>, i. m. [<gr>Μάρκελλος</gr>] <i>Cognòmen, quo illustrissima</i>
-<i>Claudiae gentis familia plebeia distinguebatur. Intèrpretantur quasi</i> Mar-
+<hw>MARCELLVS</hw>, i. m. [<gr>Μάρκελλος</gr>] <i>Cognomen, quo illustrissima</i>
+<i>Claudiae gentis familia plebeia distinguebatur. Interpretantur quasi</i> Mar-
 tellum <i>i. paruum Martem. Sed v. mox</i> MARCVS. <i>Virtus eorum bello</i>
 <i>in primis Punico secundo enituit.</i> Hor. Carm. 1, 12, 46 Crescit occulto
 velut arbor aeuo Fama Marcelli. Ferox Marcellus Claud. in
@@ -66,7 +66,7 @@ Eutrop. 1, 456.
 <hw>MARCELLEA</hw>. [<gr>Μαρκέλλεια</gr>] <i>Festa instituta Syracusis in</i>
 <i>honorem</i> Marcelli, <i>quod is Siciliam optime rexisset. Horum meminit</i> Cic.
 Verr. 2, 51 <i>et</i> 154.
-<hw>MARCEO</hw>, ui, ēre. [<gr>μαραίνομαι</gr>] <i>A viroré, vigore, succo, viribus</i>
+<hw>MARCEO</hw>, ui, ēre. [<gr>μαραίνομαι</gr>] <i>A virore, vigore, succo, viribus</i>
 <i>destitui: opponitur his, quae a succo turgent, aut alias vehementer viuida</i>
 <i>sunt.</i> Martial. 5, 79 Marcentes tibi porrigentur vuae, <i>i. rugosae, a ma-</i>
 <i>turitate.</i> Liu. 23, 45 Marcere Campana luxuria, vino et scortis, omni-

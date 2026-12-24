@@ -37,7 +37,7 @@ Talis inest habitus, qualem nec dicere moestum, Nec fluidum, laeta
 sed tetricitate decorum, Possumus.
 <hw>TETRINNIO</hw>, īre. Auctor. Philomel. 2, 2 In fluuiisque natans
 forte tetrinnit auis.
-<hw>TETTIGOMĒTRA</hw>, ae. f. [<gr>τεττιγομήτρα</gr>] <i>Cicadarum matrix, vt</i> Or-
+<hw>TETTIGOMĒTRA</hw>, ae. f. [<gr>τεττιγομήτρα</gr>] <i>Cicadarum matrix, vt Or-</i>
 <i>tygometra coturnicum</i> Plin. 11, 26. <i>Nempe</i> Tettix <i>cicada est.</i>
 <hw>TETTIGONION</hw>, i. n. <i>s.</i> <hw type="alt">TETTIGONIA</hw>, ae. f. <i>Parua cicada.</i>
 Plin. 11, 26.
