@@ -10,7 +10,7 @@ Fresnium. <i>Huc ref.</i> Isid. Gloss. Gaberes mortuorum, Gaberina arca.
 6, 768 Hi tibi Nomentum et Gabios, <i>etc.</i>
 <hw>GABINENSIS</hw>, e. Adi. Plin. 2, 94 Quaedam vero terrae ad
 ingressus tremunt, sicut in Gabinensi agro, non procul vrbe Roma,
-<i>etc.</i> <i>Alii legunt</i> Gabiensi.
+<i>etc. Alii legunt</i> Gabiensi.
 <hw>GABĪNVS</hw>, a, um. Adi. [<gr>Γαβίνος</gr>] <i>vt,</i> Gabina Iuno. Virg. Aen.
 7, 612 Gabinus cinctus. Lucan. 1, 595 Turba minor Ritu sequitur
 succincta Gabino, <i>de Pontificibus et sacerdotibus vrbem lustrantibus.</i>
@@ -29,7 +29,7 @@ togam ad mentum exserta — Ipse, <i>Decius,</i> incinctus cinctu Gabino.
 706. Robore freta Gabino Claud. in Cons. Stil. 6, 83.
 <hw>GABINIA</hw>, ae. f. <i>Gens, cuius fuit v. g. ille,</i> qui Ptolemaeum in
 regnum reduxit, <i>vt est apud</i> Cic. pro Sext. 81: <i>idemque Consul, sub</i>
-<i>quo Cicero in exilium missus est</i>: <i>vid.</i> Cic. de Prou. Cons. 2. <i>Add.</i> Id.
+<i>quo Cicero in exilium missus est: vid.</i> Cic. de Prou. Cons. 2. <i>Add.</i> Id.
 Attic. 5, 21.
 <hw>GABINIANVS</hw>, a, um. Adi. <i>Vt,</i> Milites Gabiniani Valer.
 Maxim. 4, 1.
@@ -55,13 +55,13 @@ luit Cic. pro Corn. Balb. 39. Municipium Columel. 7, 2, 4.
 coniicere Caes. Bell. G. 3, 4. <i>Ab hasta distingui videtur</i> Liu. 8, 8. <i>et</i>
 9, 36. Alpina Virgil. Aen. 8, 661. Sil. 1, 629. Gaesos <i>appella-</i>
 <i>bant Galli viros strenuos: vid.</i> Seru. <i>ad</i> Virgil. Aen. 8, 662. <i>Sic maio-</i>
-<i>res nostri</i> Degen, <i>i. Gladium dicebant.</i> <i>Vid. Barth. ad</i> Stat. Theb. 4,
-64. <i>Afris tribuit</i> Sil. 2, 444, <i>vbi vid. Drakenborch.</i> <i>Memorauit</i> Liu.
+<i>res nostri</i> Degen, <i>i. Gladium dicebant. Vid. Barth. ad</i> Stat. Theb. 4,
+64. <i>Afris tribuit</i> Sil. 2, 444, <i>vbi vid. Drakenborch. Memorauit</i> Liu.
 26, 6 <i>inter Poenorum tela. Vid. Vossium de V. Serm. 1, 11.</i>
 <hw>GAGĀTES</hw>, ae. m. [<gr><sic corr="Γαγάτης">Γαγάτες</sic></gr>] <i>Fluuius in Lycia, et Lapidis no-</i>
 <i>men pretiosi in eo primum reperti, quamuis etiam in Britannia abundet.</i>
 Plin. 36, 19 Gagates lapis nomen habet loci et amnis Gagis Lyciae.
-Gagates lapis Scribon. 225. <i>Vid. hic ex Graecis Rhod.</i> <i>Dicitur etiam</i>
+Gagates lapis Scribon. 225. <i>Vid. hic ex Graecis Rhod. Dicitur etiam</i>
 Gagas, <i>Genitiu.</i> gagatis <i>et</i> gagatae. <i>Sed nescio quibus auctoribus.</i> Ga-
 gates lapis masculus et femina <i>est</i> Veget. Mulom. 1, 20, 2. <i>et</i> 4, 12, 3.
 <i>Vid. Salmas. ad</i> Solin. p. 177 sq.

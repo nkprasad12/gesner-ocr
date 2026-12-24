@@ -25,7 +25,7 @@ membra.
 <hw>NVTVS</hw>, <i>vid.</i> NVO.
 <hw>NVX</hw>, nŭcis. f. [<gr>καρίνη, καρύα, κάρυον</gr>] <i>Generale nomen est fru-</i>
 <i>ctibus arborum, qui duro operimento teguntur, vt sunt Amygdalae, Auellanae,</i>
-<i>et huiusmodi</i>, <i>vid.</i> Seru. <i>in</i> Virg. Ecl. 2. <i>Genitiuum plur. doceat</i> Plin.
+<i>et huiusmodi, vid.</i> Seru. <i>in</i> Virg. Ecl. 2. <i>Genitiuum plur. doceat</i> Plin.
 13, 5 s. 10 In nucum genere pistacia nota. Id. 15, 22 Caeteris quid-
 quid est, solidum est, vt in auellanis, et ipso nucum genere, quas an-
 tea abellinas patrio nomine vocabant. Nux, <i>a Nocendo dicitur, vt</i>

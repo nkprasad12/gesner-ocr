@@ -50,7 +50,7 @@ tra dicuntur. Quarto per numerum pedum, quia versus, pro men-
 sura quisque sua, pentametri vel hexametri — intelliguntur. <i>Addi</i>
 <i>debet et hoc, in Iambicis et Trochaicis</i> metrum <i>esse</i> <gr>διποδίαν</gr>, <i>duos pedes in-</i>
 <i>ter se iunctos quorum posterior certe in accurato carmine hic Trochaeus, illic</i>
-<i>Iambus est.</i> <i>Hinc enim</i> Trimetri <i>sunt, qui a</i> pedum <i>numero</i> senarii <i>dicun-</i>
+<i>Iambus est. Hinc enim</i> Trimetri <i>sunt, qui a</i> pedum <i>numero</i> senarii <i>dicun-</i>
 <i>tur. Verbo</i> Metrum <i>est omnis mensura versus, qua longarum et breuium</i>
 <i>Syllabarum numerus et ordo explicatur.</i> Quinctilian. 9, 4, 45 Omnis
 structura ac dimensio et copulatio vocum constat aut numeris (nume-
@@ -81,10 +81,10 @@ mum possunt, hae contra nos ambae faciunt in hoc tempore, summa
 gratia et eloquentia : quarum alteram vereor, alteram metuo. . Elo-
 quentia Hortensii ne me dicendo impediat, non nihil commoueor
 (<i>hoc vtitur iam pro</i> vereor) gratia S. Naeuii ne P. Quinctio noceat, id
-vero non mediocriter pertimesco (metuo) <i>Nihil hic seruile.</i> <i>Et</i> vere-
+vero non mediocriter pertimesco (metuo) <i>Nihil hic seruile. Et</i> vere-
 tur eloquentiam <i>Cicero, quae res cum admiratione quadam coniuncta est</i>
-<i>eius, quod magni facimus;</i> <i>et</i> metuit gratiam Naeuii, <i>vt simpliciter suo</i>
-<i>clienti aduersam.</i> <i>Sic nihil seruile notat</i> metuere <i>in illo.</i>. Quamquam
+<i>eius, quod magni facimus; et</i> metuit gratiam Naeuii, <i>vt simpliciter suo</i>
+<i>clienti aduersam. Sic nihil seruile notat</i> metuere <i>in illo.</i>. Quamquam
 omnia sunt metuenda, nihil magis quam perfidiam timemus Cic. Fam. 1, 5.
 Plus est in metuendo mali, quam in illo ipso, quod timetur Id. ib. 6, 4.
 <i>Sed</i> seruilem <i>metum notat illud,</i> Oderint, dum metuant : <i>vid.</i> Sen. de

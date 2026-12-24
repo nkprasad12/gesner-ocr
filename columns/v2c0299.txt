@@ -74,7 +74,7 @@ cum <i>etiam absentibus accommodari obseruauit Taubm. ad</i> Plaut. p. 614, 841.
 <i>it. Boxhorn. ad Eund. p. 10.</i>
 <hw>ECCILLE</hw>, a, ud. <i>pro</i> Ecce ille <i>etc.</i> Plaut. Aul. 4, 10, 51 Im-
 mo eccillam domi. <i>Et</i> Mil. 3, 1, 194 Habeo eccillam meam cli-
-entam: <i>vtrumque de absente.</i> <i>Sic</i> Persa 2, 3, 65 Toxilo has fe-
+entam: <i>vtrumque de absente. Sic</i> Persa 2, 3, 65 Toxilo has fe-
 ro tabellas tuo hero. PAE. Abi: eccillum domi.
 <hw>ECCISTAM</hw>, <i>pro</i> Ecce istam <i>eadem ratione dixit</i> Plaut. Curc. 5, 2,
 18 Nullam abduxi. TH. Certe eccistam, video.
@@ -83,7 +83,7 @@ Excentricum dicunt. Mart. Capell. 8 p. 287 Terra solaris circuli
 non est centrum, sed eccentros habetur. <i>Add. ib. p. 299.</i>
 <hw>ECCER</hw>, <i>vel</i> <hw type="alt">ECCERE</hw> [<gr>Νὴ τὴν Δήμητρα</gr>] <i>Iurandi Aduerbium.</i>
 Vet. Gloss. Eccer <gr>κατὰ τῆς Δήμητρος</gr>. <i>Meurs. Exercit. Crit.</i> 1 p. 21 Ecer
-<i>legi vult,</i> <i>vt</i> Ecastor. <i>Maneat hoc, haberi a Glossarii auctore pro Aduer-</i>
+<i>legi vult, vt</i> Ecastor. <i>Maneat hoc, haberi a Glossarii auctore pro Aduer-</i>
 <i>bio iurandi per</i> Cererem. Festus, Eccere iusiurandum est, ac si di-
 catur per Cererem, vt Aecastor, Aedepol. (<i>sic editur, pro</i> Ecastor,
 Edepol) Alii Eccere pro Ecce positum accipiunt. <i>Sic sane</i> Charisius

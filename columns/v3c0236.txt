@@ -27,7 +27,7 @@ c. 12. Medipontus <i>autem dictus est, vt vult Turn.</i>8, 6. <i>quod</i> Medi, 
 <i>nium enim ponte Xerxes Hellespontum coniunxerat; cuius tamen vsus esset</i>
 <i>in torculari non facile dixerim, nisi si ad traducendum forte haberetur,</i>
 <i>aut potius crassissimi funes essent ad vehementissime premendum. Aus.</i>
-<i>Popma de instr. fundi</i> p. 31 <i>leg.</i>Meliponti. <i>Vid. Lex. rusticum.</i>
+<i>Popma de instr. fundi</i> p. 31 <i>leg.</i> Meliponti. <i>Vid. Lex. rusticum.</i>
 <hw>MEDITERRANEVS</hw>, <hw type="alt">MEDITVLLIVM</hw>, <i>vid.</i> MEDIVS.
 <hw>MEDĬTOR</hw>, āri. [<gr>μελετάω, φροντίζω, σκέπτομαι</gr>] <i>Curare aliquid,</i>
 <i>vel sola cogitatione animi, vel exercitatione adhibita. Plane respondet ver-</i>

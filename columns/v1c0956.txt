@@ -24,7 +24,7 @@ vortium! <i>Probat hanc lectionem</i> Non. 4, 152. Victor. Varr.
 Lect. 2, 2. Muret. Varr. Lect. 5, 8. ¶ 2 Clauis, <i>vectis.</i>
 Clauem obduxi Plaut. Cas. 5, 2, 7. <i>al. abduxi.</i> Et referat clausa
 quae praeuidet, ostia claui Auctor Moreti v. 15. <i>Vid. Scalig. h. l. p.</i>
-<i>160. it. ad</i> Plaut. <i>l. c.</i> <i>Nempe fluctuat lectio circa verbum</i> clausa; <i>et</i>
+<i>160. it. ad</i> Plaut. <i>l. c. Nempe fluctuat lectio circa verbum</i> clausa; <i>et</i>
 clausam clauem <i>interpretatur tandem Scaliger, vectem, quo intus claudi-</i>
 <i>tur et obseratur ianua. Sed optimum videtur cum Salmasio ad</i> Solin. <i>p.</i>
 <i>656 legere,</i> Casulae qua praeuidet. <i>Interim manet,</i> clauem <i>esse et-</i>
@@ -43,7 +43,7 @@ est, et nisi fulta sit, fertur ad terram: eadem vt se erigat, clauicu-
 lis suis, quasi manibus quidquid est nacta, complectitur. <i>Add.</i> Id.
 de N. D. 2 c. 47. Plin. 23 <i>prooem.</i> Clauiculae ipsae quibus repunt
 vites, tritae et ex aqua potae sistunt vomitionum consuetudinem.
-<hw>CLAVICVLĀTIM</hw>. Adu. <i>Vt</i>, Conchae clauiculatim vndatae,
+<hw>CLAVICVLĀTIM</hw>. Adu. <i>Vt</i>, Conchae clauiculatim vndatae,
 <i>h. e. intortae et crispatae ad similitudinem clauicularum vitis.</i> Plin. 9, 33
 s. 52 Firmioris iam testae murices, et concharum genera: in quibus
 ludentis naturae varietas. <i>Paullo post</i>, Iam distinctione virgulata,

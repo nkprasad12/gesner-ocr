@@ -23,7 +23,7 @@ colorem. Plin. 33, 5. Scytatum <i>legit Hard.</i>
 cumscripsisse, <i>etc. apud</i> Plin. 35, 12 s. 43. <i>Sed quod</i> Vitruuio <i>tribuitur</i>
 Sciagraphia <i>aut</i> Sciographia <i>et cum</i> ichnographia <i>conuenire dicitur, eum</i>
 <i>errorem esse arbitramur, iam notatum a Salmasio ad Solin.</i> p. 577, aE.
-<i>Nam</i> Vitr. 1, 2 p. 6 <i>pr.</i> Scenographia <i>est v. v.</i> <i>Rem, quam nos</i> Scia-
+<i>Nam</i> Vitr. 1, 2 p. 6 <i>pr.</i> Scenographia <i>est v. v. Rem, quam nos</i> Scia-
 graphiam <i>putamus, pulchre dixit</i> Quinct. 10, 2, 7 <i>Si nihil inuentis adde-</i>
 <i>rent homines</i>, Non esset pictura, nisi quae lineas modo extremas vm-
 brae, quam corpora in sole fecissent, circumscriberet.
@@ -33,7 +33,7 @@ brae, quam corpora in sole fecissent, circumscriberet.
 <i>Additur in collectione Scaligerana titulorum Varronis</i>, <gr>ἢ κριομαχία, περὶ</gr>
 <gr>τύφου</gr>, <i>ex quo forte colligas, actum ibi de superborum pugnis, arietum instar</i>
 <i>concursantium, sed saepe etiam vmbram suam aut alienam petentium: nam</i>
-<gr>σκιαμαχεῖν</gr> <i>videtur significare oppugnare vmbram.</i> <i>Vulgo tamen ad pu-</i>
+<gr>σκιαμαχεῖν</gr> <i>videtur significare oppugnare vmbram. Vulgo tamen ad pu-</i>
 <i>gnas non serias, non in sole et puluere, sed in vmbra commissas refertur:</i>
 <i>laudaturque</i> Iuuenalis 7, 173 Ad pugnam qui rhetorica descendit ab
 vmbra. <i>Talem</i> sciamachiam <i>esse volunt, quae describitur</i> Virg. Aen.
@@ -47,7 +47,7 @@ vitate Dei.
 <hw>SCIARE</hw>, es. f. Herba, <i>alias Chamaeleon.</i> Apul. de Herb. c. 25.
 <i>Est Graecum</i> <gr>σκιαρὴ</gr>: <i>vmbrosa.</i>
 <hw>SCIATERICON</hw>, i. n. [<gr>σκιατηρικὸν</gr>] Horologium <i>apud</i> Plinium <i>di-</i>
-<i>citur 2, 76. i. Vmbrae indagatorium.</i> <i>Est autem</i> Solarium, <i>quo hodie</i>
+<i>citur 2, 76. i. Vmbrae indagatorium. Est autem</i> Solarium, <i>quo hodie</i>
 <i>vtimur, ad horas aequales aequinoctialesque colligendas : antiqui autem</i>
 <i>multum operosiore ac difficiliore, ad inaequales et temporales.</i> Alii Scio-
 thericon <i>legunt apud Plinium, vel</i> Sciotericon.
@@ -62,7 +62,7 @@ tor vmbrae, qui Graece <gr>σκιαθήρας</gr> dicitur <i>etc. Docet ibi lin
 4, 12. <i>et Herodoto in Polymnia.</i> Valer. Argon. 2, 8 Iam Sciathos sub-
 sedit aquis. <i>Add.</i> Mela 2, 7.
 <hw>SCIATĬCA</hw>, ae. f. <i>Lumbago, quae vocatur et Morbus</i> sciaticus.
-<i>Vox corrupta est a medicis, pro</i> Ischiacus, <i>ab</i> <gr>ἰσχίον</gr> <i>coxendix.</i> <i>Vid. Voss.</i>
+<i>Vox corrupta est a medicis, pro</i> Ischiacus, <i>ab</i> <gr>ἰσχίον</gr> <i>coxendix. Vid. Voss.</i>
 de L. L. 1, 1 <i>et</i> 2.
 <hw>SCIBILIS</hw>, <i>vid.</i> SCIO.
 <hw>SCIBONES</hw>, <i>Teli genus antiquis apud</i> Gellium 10, 25. <i>vid.</i>

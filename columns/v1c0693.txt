@@ -11,7 +11,7 @@ cabantur, Calabrae nomen datum est, et classi, quod omnis in eam
 populus vocaretur. <i>Nempe</i> Classis <i>est</i> <gr>κάλασις</gr> <i>pro</i> <gr>κάλησις</gr>,
 <gr>ἐκκλησία</gr> conuocatio.
 <hw>CALABARRIO</hw>, ōnis, <i>vel</i> <hw type="alt">CALABARRIVNCVLVS</hw>, i. m.
-<i>Praeco videtur fuisse, qui concionem calaret</i>, <i>i. aduocaret in</i> Curiam Cala-
+<i>Praeco videtur fuisse, qui concionem calaret, i. aduocaret in</i> Curiam Cala-
 bram. Gellius 16, 7 <i>de Laberio,</i> Calabarriunculos dicit, quos vul-
 gus Calabarriones.
 <hw>CĂLABRĬA</hw>, ae. [<gr>Καλαβρία</gr>] <i>Peninsula in extrema Italia, vbi</i>
@@ -38,7 +38,7 @@ Plin. 17, 10 s. 14. <i>Add.</i> Pallad. Sept. 14, 3.
 4, 31 Nostra praestabit Calagurris ambos, <i>Versus Sapph.</i>
 <hw>CALAGVRRITANI</hw>, <i>qui in ea habitant</i> : Plin. 3, 3.
 <hw>CALĂIS</hw>. [<gr>Κάλαϊς</gr>] <i>Boreae et Orithyiae filius, Zethae frater, quos</i>
-<i>ambo alatos fuisse Poëtae fingunt.</i> <i>Vid.</i> Ouid. Met. 6, 716. Propert. 1,
+<i>ambo alatos fuisse Poëtae fingunt. Vid.</i> Ouid. Met. 6, 716. Propert. 1,
 20, 26 <i>de Hyla puero,</i> Hunc duo sectati fratres Aquilonia proles,
 Hunc super et Zethes, hunc super et Calais. <i>Est etiam</i> Calais, <i>Nomen</i>
 <i>pueri, apud</i> Hor. Carm. 3, 9, 14 Me torret face mutua Thurini Ca-
@@ -62,11 +62,11 @@ pharum (<i>f.</i> Nympharum) insulas dici, quas etiam recentior asseren-
 tium Varro se vidisse testatur; quae in medium stagnum a continenti
 procedentes cantu tibiarum primo in circulum motae, dehinc ad li-
 tora reuertuntur. <i>Turnebus ad</i> Varron. <i>l. c. siue Adu. 4, 6 conficit ex</i>
-<i>loco Graeci scriptoris Solionis</i>, <i>Lacum esse</i> Calaminam, <i>prope fuisse</i> Nym-
+<i>loco Graeci scriptoris Solionis, Lacum esse</i> Calaminam, <i>prope fuisse</i> Nym-
 pharum templum, insulas <i>dictas</i> Saltuares. <i>Porro</i> Saltuares <i>esse eas-</i>
 <i>dem</i> Choreusas <i>i.</i> <gr>χορευούσας</gr> Varronis, <i>monuit Scaliger.</i>
 <hw>CALAMINTHA</hw>, ae, <i>vel</i> <hw type="alt">CALAMINTHE</hw>, es. f. [<gr>καλαμίνθη</gr>]
-<i>Species menthae vel pulegii</i>, <i>in quem</i> Sisymbrium degenerat <i>ap.</i> Plin. 19,
+<i>Species menthae vel pulegii, in quem</i> Sisymbrium degenerat <i>ap.</i> Plin. 19,
 10 s. 57. <i>Add.</i> Apul. de Herbis c. 70.
 <hw>CALAMIS</hw>, ĭdis. m. [<gr>Καλαμὶς</gr>] <i>Nomen statuarii, qui equos ab-</i>
 <i>solutos et perfectos effinxit.</i> Ouid. ex Pont. 4, 1, 33 Vindicat vt Calamis

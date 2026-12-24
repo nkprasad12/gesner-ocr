@@ -65,7 +65,7 @@ ordinati hostes, effusi et fessi Idem 35, 29. Inordinatissimi pili Plin.
 <hw>INORDINALITER</hw>. Adu. C. Aurel. Acut. 3, 4.
 <hw>INORIOR</hw>, īri. Dep. [<gr>ἀνίσχω</gr>] <i>Idem quod simplex Orior.</i> Tac.
 Ann. 11, 23 Recentia haec: quid si memoria eorum inoriretur?
-<hw>INORNO</hw>, āre. <i>Exornare</i> : <i>Act.</i> Tertull. adu. Valent. c. 12. <i>Pass.</i>
+<hw>INORNO</hw>, āre. <i>Exornare : Act.</i> Tertull. adu. Valent. c. 12. <i>Pass.</i>
 Idem de Anima c. 19.
 <hw>INORNĀTVS</hw>, a, um. Adi. [<gr>ἄκοσμος</gr>] <i>Non ornatus.</i> Cic. in
 Orat. 29 Dum intelligamus, hoc esse Atticum in Lysia, non quod te-

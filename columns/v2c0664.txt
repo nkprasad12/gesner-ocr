@@ -98,5 +98,5 @@ turit <i>fictum sit ad exemplum Ciceroniani</i> Sullaturit. Fimbriaturit <i>ergo
 sed a nominibus quoque deriuata sunt quaedam, vt a Cicerone <i>subucu-</i>
 <i>latum</i>, et ab Asinio <i>Fimbriatum</i> et <i>Fibulatum</i>.
 <hw>FIMVS</hw>, i. m. [<gr>κόπρος</gr>] <i>quod animalia egerunt. Deriuant qui-</i>
-<i>dam a </i><gr>φύω</gr><i>, gigno, quia agros feraces facit.</i> Isidor. 17, 2 Fimus est,
+<i>dam a</i> <gr>φύω</gr>, <i>gigno, quia agros feraces facit.</i> Isidor. 17, 2 Fimus est,
 qui per agros iacitur, et dictus fimus, quod fiat imus, id est stercus,

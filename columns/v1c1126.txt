@@ -91,8 +91,8 @@ pro Caecin. 94 c. 32 Qui colonus habuit conductum de Cesennia fun-
 dum, quum idem ex eadem conductione fuerit in fundo. <i>Add.</i> Liu.
 43, 16. Cic. de Inuent. 1, 74 c. 40 Quare in longis argumentatio-
 nibus, ex conductionibus, aut ex contrario complecti oportet, <i>etc.</i>
-Conductionem <i>vocat, quam Graeci <gr>συναγωγήν</gr>. Est etiam Morbi species,</i>
-<i>quam Graeci <gr>σπασμὸν</gr> vocant. vt,</i> Conductio praecordiorum membro-
+Conductionem <i>vocat, quam Graeci</i> <gr>συναγωγήν</gr>. <i>Est etiam Morbi species,</i>
+<i>quam Graeci</i> <gr>σπασμὸν</gr> <i>vocant. vt,</i> Conductio praecordiorum membro-
 rum, neruorum Cael. Aurel. Acut. 2, 3, 16. <i>et</i> 3, 18, 177.
 <hw>CONDVCTVS</hw>, ûs. m. <i>Contractio.</i> Cael. Aur. Acut. 2, 15 Con-
 ductu superciliorum.

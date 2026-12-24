@@ -4,7 +4,7 @@ sutius illis.
 <hw>HIRSVTIA</hw>, ae. f. Solinus c. 38 Durissimum dorso tergus est,
 ventri mollius. Setarum hirsutiae nullae Idem 42.
 <hw>HIRTIVS</hw>, i. m. [<gr>Ἵρτιος</gr>] Consul cum Pansa Collega in praelio ab
-Antonio caesus, <i>cui parentat</i> Cic. Philipp. 14 <i>extr.</i> <i><sic corr="Scripsit">Sripsit</sic> librum 8</i> de
+Antonio caesus, <i>cui parentat</i> Cic. Philipp. 14 <i>extr. <sic corr="Scripsit">Sripsit</sic> librum 8</i> de
 Bello Caesaris Gallico <i>etc.</i>
 <hw>HIRTVS</hw>, a, um. Adi. [<gr>λάσιος</gr>] <i>Idem quod Hirsutus: vt</i> Hir-
 tus setis musculus marinus Plin. 11, 37. Spinigeris stirpibus hirtus

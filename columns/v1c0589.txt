@@ -1,4 +1,4 @@
-<i>mum,</i> Donati <i>quaedam ex libello de</i> Barbarismo p. 1767 <i>Putsch.</i> <i>Est igi-</i>
+<i>mum,</i> Donati <i>quaedam ex libello de</i> Barbarismo p. 1767 <i>Putsch. Est igi-</i>
 <i>tur</i> Barbarismus vna pars orationis vitiosa in communi sermone: in
 poëmate vero Metaplasmus. Item Barbarismus in nostra loquela: in
 peregrina Barbarolexis dicitur. ( Barbara lexis. Diomedes l. 2 p. 446
@@ -33,7 +33,7 @@ spuuntur. Nos cauenda hic omnia vitia praeloquuti, controuersiam
 de nomine, pertinacibus relinquamus. <i>Haec vltima Donati tenenda,</i>
 <i>vt effugiamus contentiones Grammaticorum. Comparandi etiam rhetores,</i>
 <i>vt</i> Quinctil. 1, 5 <i>et</i> 10. <i>Add.</i> Auct. ad Herenn. 4, 12. <i>Item</i> Isidor. 1, 31.
-<i>Voss. de Vitiis Serm. 1, 1 et 2.</i> <i>et</i> Gell. 13, 6. <i>et</i> 5, 20. <i>Exemplum</i>
+<i>Voss. de Vitiis Serm. 1, 1 et 2. et</i> Gell. 13, 6. <i>et</i> 5, 20. <i>Exemplum</i>
 <i>elegans est</i> Martial. 6, 16 <i>in eum, qui vt videretur purus putus Romanus,</i>
 <i>et de magna familia, nomen mutarat</i>, Cinnam, Cinname, te iubes vo-
 cari: Non est hic, rogo, Cinna, barbarismus?
@@ -41,7 +41,7 @@ cari: Non est hic, rogo, Cinna, barbarismus?
 BARBA.
 <hw>BARBĬTOS</hw>, i. m. et f. <i>et</i> <hw type="alt">BARBITON</hw>, i. n. [<gr>βάρβιτος</gr>] <i>Fi-</i>
 <i>dium genus s. instrumentum musicum, tribus chordis tensum, quod docet</i>
-<i>Scal. Poët. 1, 49, et</i> <gr>βαρύμιτον</gr> <i>a graui sono dictum.</i> <i>Conf.</i> Turneb.
+<i>Scal. Poët. 1, 49, et</i> <gr>βαρύμιτον</gr> <i>a graui sono dictum. Conf.</i> Turneb.
 Aduers. 9, 13. Hor. Carm. 1, 32, 4 — age dic Latinum Barbite
 carmen. Od. 3, 26, 3 Nunc arma, defunctumque bello Barbiton hic
 paries habebit. <i>Fem.</i> Ouid. Epist. 21, 8 Non facit ad lacrimas

@@ -26,12 +26,12 @@ gere. <i>Add.</i> Senec. de Benef. 1, 14.
 <i>lum exercens.</i>
 <hw>STACHYS</hw>, ys. m. <i>Est Graecum</i> <gr>στάχυς</gr>, <i>quod Spicam significat.</i>
 <i>Frutex, marrubio similis, sed longior, folia ferens numerosa, hirsuta,</i>
-<i>etc. inquit Dioscorides.</i> <i>Dicta autem quasi</i> Spica <i>ob caulem, quem ex se</i>
+<i>etc. inquit Dioscorides. Dicta autem quasi</i> Spica <i>ob caulem, quem ex se</i>
 <i>mittit, floribus et semine spicatum.</i> Plin. 24, 15 Ea quoque, quae sta-
 chys vocatur, porri similitudinem habet, longioribus foliis, pluri-
 busque, et odoris iucundi, colorisque in luteum inclinati. Pellit
 menstrua.
-<hw>STACTE</hw>, es. f. [<gr>στακτὴ</gr>] <i>Quasi</i> Stillaticiam <i>dicas.</i> <i>Est nempe</i>
+<hw>STACTE</hw>, es. f. [<gr>στακτὴ</gr>] <i>Quasi</i> Stillaticiam <i>dicas. Est nempe</i>
 <i>Pinguitudo myrrhae de cortice stillans, Graeci</i> <gr>στάζειν</gr> <i>dicunt.</i> Lucret. 2,
 846 Sicut amaracini blandum stactaeque liquorem. <i>Pro vnguento et</i>
 <i>odoramento sumsit.</i> Columel. 10, 173 Et melior stacte ponatur
@@ -76,7 +76,7 @@ ontius, qui fecit stadiodromon Astylon, qui Olympiae ostenditur.
 <hw>STADIĀLIS</hw>, e. Adi. <i>Vt,</i> Stadialis ager habebat passus CXXV, id
 est pedes DCXXV: cuius mensura octies comparata milliarium fa-
 cit, qui constat quinque millibus pedum. Ex libello variorum aucto-
-rum De limitibus. p. 298 <i>Rigalt.</i> <i>Conf. Baldi Lex. p. 115.</i>
+rum De limitibus. p. 298 <i>Rigalt. Conf. Baldi Lex. p. 115.</i>
 <hw>STADIĀTVS</hw>, a, um. Adi. Vitruu. 5, 11 Porticus stadiatae.
 <hw>STAGIRA</hw>, ae. f. [<gr>Στάγειρα</gr>] <i>Oppidum in finibus Macedoniae, ad</i>
 <i>sinum Strymonium Aristotelis peripatetici patria, qui inde</i> Stagirites <gr>Στα-</gr>

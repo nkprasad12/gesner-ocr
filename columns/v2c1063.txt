@@ -61,7 +61,7 @@ nis iure incusata.
 <hw>INCVSATOR</hw>, ōris. m. <i>Idem ac Accusator.</i> Cod. 12 t. 36 l. 18
 §. 8 Incusatori licentia denegetur.
 <hw>INCVSABILIS</hw>, e. Adi. <i>Compar. apud</i> Tertull. ad Nation. 1, 12.
-<hw>INCVSATIVVS</hw>, a, um. Adi. <i>Idem, quod Accusatiuus</i> : <i>vt,</i>
+<hw>INCVSATIVVS</hw>, a, um. Adi. <i>Idem, quod Accusatiuus : vt,</i>
 Casus incusatiuus Diomed.
 <hw>INCVSTODĪTVS</hw>, a, um. Adi. [<gr>ἀφύλακτος</gr>] <i>Non custoditus.</i>
 Martial. 1, 35 Incustoditis et apertis Lesbia semper Liminibus pec-

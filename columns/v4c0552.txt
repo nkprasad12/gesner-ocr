@@ -62,7 +62,7 @@ c. 75 Tu autem stertera, etiamnum ploras. <i>Al.</i> Sterteia. <i>Vid. Schef-</i
 <hw>STESICHŎRVS</hw>, i. m. [<gr>Στησίχορος</gr>] <i>Nomen Poëtae Lyrici nobilis.</i>
 Hor. Carm. 4, 9, 8 Stesichorique graues camoenae. <i>Ideo dictus est</i> Stesi-
 chorus, <i>quasi stator quidam chori, quod primus saltare ad citharam insti-</i>
-<i>tuit, hoc est</i> choream, <i>ducere.</i> <i>Dicitur et scripsisse Helenae vitupera-</i>
+<i>tuit, hoc est</i> choream, <i>ducere. Dicitur et scripsisse Helenae vitupera-</i>
 <i>tionem, ex quo visu priuatum fuisse, rursusque ob palinodiam visum recu-</i>
 <i>perasse. Vid.</i> Interpr. Hor. Epod. 17, 42 <i>sq.</i> Quinctil. 10, 1.
 <hw>STHENĔLVS</hw>, i. m. [<gr>Σθένελος</gr>] <i>Capanei et Euadnes filius in</i>
@@ -87,7 +87,7 @@ dium candido marmore vitae protegitur. Stibadium <i>apud</i> Mar-
 tial. 14, 87 <i>de se,</i> Accipe lunata scriptum testudine sigma Octo capit:
 veniat quisquis amicus erit. Sigma <i>intellige semicirculare, simile</i>
 <i>Latinae</i> C. <i>Conf.</i> Seru. <i>ad</i> Virg. Aen. 1. Sidon. Ep. 2, 2. Isid. 20, 1.
-<i>Salmas. in</i> Hist. Aug. p. 185 <i>seq.</i> <i>et</i> 194 <i>seq.</i>
+<i>Salmas. in</i> Hist. Aug. p. 185 <i>seq. et</i> 194 <i>seq.</i>
 <hw>STIBIVM</hw>, i. n. <i>siue</i> <hw type="alt">STIBI</hw> (<i>Genit.</i> Stibis Scribon. 27. 34) <i>ab-</i>
 <i>solute;</i> [<gr>στίμμι</gr>] <i>spumosus lapis, candicans et nitens: qui in argenti</i>
 <i>metallis inuenitur, et apud antiquos ad medicinae vsum plurimum valuit:</i>

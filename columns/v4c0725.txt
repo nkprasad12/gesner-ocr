@@ -36,7 +36,7 @@ Inscr. 1, 40 p. 76. <i>Salmas. ad</i> Lamprid. Elagab. c. 7. <i>Ferret. Mus. La-
 <i>huius sacrificii est</i> Prudent. Perist. 10, 1011 <i>sqq.</i>
 <hw>TAVROBOLIOR</hw>, <i>vnde</i> <hw type="alt">TAVROBOLIATVS</hw>, qui sacrificium
 <i>taurobolii fecit, ap.</i> Lamprid. in Elagab. c. 7. <i>vbi conf. Salm.</i>
-<hw>TAVROBOLVS</hw>, i. m. <i>Sacerdos</i> Taurobolium <i>celebrans.</i> <i>Frag-</i>
+<hw>TAVROBOLVS</hw>, i. m. <i>Sacerdos</i> Taurobolium <i>celebrans. Frag-</i>
 <i>mentum veteris poëmatis, quod vulgauit Salmas. ad</i> Lamprid. Elag. 7
 Quis tibi Taurobolus vestem mutare suäsit, <i>etc.</i>
 <hw>TAVROPHTHALMON</hw>, i. n. <i>Herba ap.</i> Apul. de Herb. c. 79.

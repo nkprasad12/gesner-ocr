@@ -2,7 +2,7 @@ dine, quo dato errasset recordatus <i>etc. Nimirum licebat retractare</i>
 <i>calculum male datum, vt mox videbimus. Etiam</i> Cic. de Orat. 1 c.
 50 <i>de eod. Mucio,</i> pila bene et duodecim scriptis ludere, <i>quam lectio-</i>
 <i>nem ex libris optimis eruit P. Victorius</i> V. L. 5, 13. <i>Non audiendus</i>
-<i>Pearcius, qui</i> Scriptos <i>lapides s. calculos intelligit.</i> <i>Nihil tale Festus,</i>
+<i>Pearcius, qui</i> Scriptos <i>lapides s. calculos intelligit. Nihil tale Festus,</i>
 <i>quem laudat. Quin</i> Scripta <i>sunt</i> lineae <i>in</i> tabula <i>s.</i> alueo <i>lusorio, seu</i>
 forum <i>malis.</i> Ouid. Art. 3, 363 Est genus in totidem tenui ratio-
 ne redactum Scriptula, quot menses lubricus annus habet. <i>Ac ne</i>
@@ -62,7 +62,7 @@ lusum. <i>Haec de</i> duodecim Script<supplied source="ONB">or</supplied>um <i>l
 <hw>SCRIPTVLVM</hw>, i. n. <i>Diminutum e</i> Scripto. <i>Ratio nominis for-</i>
 <i>te ea, quod</i> lineam <i>minimae diuisionis in pede Romano notaret.</i> Scri-
 ptum <i>autem</i> <gr>γραμμὴν</gr>, <i>i.</i> lineam <i>esse, modo vidimus.</i> Scriptulum <i>certe</i>
-<i>non</i> scripulum <i>aut</i> scrupulum <i>cum habent libri optimi,</i> <i>vid.</i> Victor. V.
+<i>non</i> scripulum <i>aut</i> scrupulum <i>cum habent libri optimi, vid.</i> Victor. V.
 L. 5, 13. <i>tum inde probatur, quod Graeci</i> <gr>γράμμα</gr> <i>vocarunt, et nota de-</i>
 <i>signarunt ex prima, vel primis duabus, illius vocabuli literis corrupta,</i>
 <i>quas notas dant Gronouius de Pec. Vet. 3, 15 p. 395. Eisenschmidius,</i>
@@ -88,9 +88,9 @@ vllum in illa insula. <i>Sic MSS.</i> Martial. 4, 89 <i>Iam Hadrianus</i>
 <i>Iunius obseruauerat</i> argenti sex scriptula: <i>et sic ediderat</i> Scriuerius.
 <i>Tamen posteriores</i> scrupula <i>reduxere. Sic etiam</i> Ouid. Med. fac. 92
 Profuit et marathros bene olentibus addere myrrhis Quinque trahant
-marathri scrupula, myrrha nouem, <i>reliquit Burm.</i> <i>Et Torrenius</i>
+marathri scrupula, myrrha nouem, <i>reliquit Burm. Et Torrenius</i>
 Val. Max. 4, 4, 9 Eadem gens (Aelia) nullum ante scrupulum argenti
-habuit, quam Paullus <i>etc.</i> <i>Nos</i> scripula <i>reliquimus apud</i> Columel-
+habuit, quam Paullus <i>etc. Nos</i> scripula <i>reliquimus apud</i> Columel-
 lam 5, 1, 8 <i>sqq. quod in Florentinis MSS. obseruauerat Politianus, cum</i>
 <i>alii dedissent</i> scrupula. <i>Idem plane factum</i> Varron. de R. R. 1, 10, 2.
 <i>Quibus locis ad mensuram agri et partes iugeri refertur. Nempe habet</i>

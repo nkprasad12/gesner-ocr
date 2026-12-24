@@ -6,7 +6,7 @@
 <hw>CALAVRĒA</hw>, <i>siue</i> <hw type="alt">CALAVRĬA</hw>. [<gr>Καλαύρεια</gr> <i>s.</i> <gr>Καλαυρία</gr>] <i>In-</i>
 <i>sula maris Mediterranei in sinu Argolico contra Troezenium, Demosthe-</i>
 <i>nis interitu nobilitata</i> Plin. 4, 12 s. 19 <i>De qua insula prouerbio datus lo-</i>
-<i>cus</i>, pro Delo Calauria, <i>in mutui beneficii memoria.</i> <i>Fertur enim in fa-</i>
+<i>cus</i>, pro Delo Calauria, <i>in mutui beneficii memoria. Fertur enim in fa-</i>
 <i>bulis, Neptunum cum Latona permutationem fecisse, et data Delo, Calau-</i>
 <i>riam habitasse. Vid. Erasmi Chiliadas. Hinc intelligas illud</i> Ouid. Met.
 7, 384 Inde Calaureae Latoidos aspicit arua. <i>Vid. Burm.</i>
@@ -31,7 +31,7 @@ tem magno Calchanta tumultu Protrahit in medios. V. Sil. 13, 38.
 <hw>CALCHEDONIVS</hw>, <i>vid.</i> CARCHEDONIVS.
 <hw>CALCIARIVM</hw>, <i>vid.</i> CALX, <i>pro posteriore parte pedis.</i>
 <hw>CALCIFRAGA</hw>, ae. [<gr>ἔμπετρος</gr>] <i>Herba</i> in maritimis montibus
-fere in saxo nascens, <i>a calculis frangendis ita dicta</i>, <i>de qua vid.</i> Plin. 27,
+fere in saxo nascens, <i>a calculis frangendis ita dicta, de qua vid.</i> Plin. 27,
 9 s. 51. Herba <gr>σκολοπένδριον</gr>, quam nos calcifragam appellamus
 Scribon. 150.
 <hw>CALCITRO</hw>, <hw>CALCO</hw>, <i>vid.</i> CALX.
@@ -88,7 +88,7 @@ Praelia militibus, plena tamen ipse phalange,
 Aut etiam pauco spoliata milite vincis,
 Et tibi captiua resonat manus vtraque turba.
 <i>Totum describere locum non piguit, cum studiosi multi careant illo car-</i>
-<i>mine: et ita disertus sit</i>, <i>vt vix dubitationem relinquat.</i> <i>Itaque illo in</i>
+<i>mine: et ita disertus sit, vt vix dubitationem relinquat. Itaque illo in</i>
 <i>primis vsus est ad declarandum calculorum ludum Salmas. ad</i> Vopisci
 Proc. 13 p. 737 <i>sqq.</i> ¶ 4 <i>De</i> calculis <i>felicitatis indicibus</i>
 Plin. 7, 40 Vana mortalitas — computat more Thraciae gentis,

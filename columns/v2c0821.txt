@@ -44,7 +44,7 @@ cis 86. Glycyrrhidia <i>scribitur in antiquis MSS. et Iensoniana edi-</i>
 <hw>GLYCYRRHIZITES</hw>, ae. m. <i>Vinum glycyrrhiza conditum.</i>
 Colum. 12, 35.
 <hw>GLYCYMĒLVM</hw>, i. n. [<gr>γλυκύμηλον</gr>] <i>Diosc. 1, 136.</i>
-<hw>GLYCYSIDE</hw>, es. f. <i>Herba</i>, <i>Diosc.</i> 3, 148. Plin. 24, 4. <i>et</i> 27,
+<hw>GLYCYSIDE</hw>, es. f. <i>Herba, Diosc.</i> 3, 148. Plin. 24, 4. <i>et</i> 27,
 10. Glycysida nigra, quam Poeoniam Graecorum quidam appellant
 Scribon. 166. <i>Conf.</i> quae Rhod. in Lex. Scrib. notauit.
 <hw>GLYCYSIS</hw>, <i>pro Glycyside</i>, Apul. de Herb. c. 64.

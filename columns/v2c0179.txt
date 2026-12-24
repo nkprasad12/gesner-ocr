@@ -11,7 +11,7 @@ Dimicatio.
 <hw>DIMICĀTOR</hw>, ōris. m. <i>apud</i> Lactant. <i>esse dicitur.</i>
 <hw>DIMIDIVS</hw>, a, um. Adi. <i>siue</i> <hw type="alt">DIMIDIVM</hw>, i. n. [<gr>ἥμισυς</gr>,
 <gr>ἥμισυ</gr>] A Dimensione dicitur, <i>vt vult</i> Donatus. <i>Alii a</i> Medius <i>dedu-</i>
-<i>cunt, quasi Per medium diuisus.</i> <i>Est autem</i> Dimidium, <i>Pars dimidiati</i>
+<i>cunt, quasi Per medium diuisus. Est autem</i> Dimidium, <i>Pars dimidiati</i>
 <i>altera.</i> Gell. 3, 14 Dimidiatum, nisi ipsum quod diuisum est, dici
 haud conuenit; Dimidium vero est, non quod ipsum dimidiatum est,
 sed quae ex dimidiato pars altera est. Macrob. Sat. 2, 3 Cum in ea

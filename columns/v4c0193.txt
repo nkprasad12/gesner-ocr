@@ -18,7 +18,7 @@ Scriptorum quaeque retexens, <i>retractans, mutans.</i>
 <hw>RETEXTVS</hw>, a, um. Partic. Ouid. Amor. 3, 9, 30 <sic corr="Tardaque">Turdaque</sic> no-
 cturno tela retexta dolo.
 <hw>RETIARIVS</hw>, <hw type="alt">RETICVLVM</hw>, <hw type="alt">RETICVLVS</hw>, <i>vid.</i> RETE.
-<hw>RETĬCEO</hw>, ēre. [<gr>ἀποσιωπάω</gr>] <i>Tacendo reprimere et retinere ali-</i>
+<hw>RETĬCEO</hw>, ēre. [<gr>ἀποσιωπάω</gr>] <i>Tacendo reprimere et retinere ali-</i>
 <i>quid, et proprie de iis dicitur, quae dolorem siue solicitudinem afferunt.</i> Ter.
 Heaut. 1, 1, 33 Ne lacruma: atque istuc quidquid est, fac me vt sciam.
 ne retice Cic. de Legib. 2, 41 Quoniam mihi sermo est apud deos, ni-

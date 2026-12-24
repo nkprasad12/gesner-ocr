@@ -16,10 +16,10 @@ tanquam turbine aliquo, aut subita tempestate peruertere.
 <hw type="alt">FLVIDVS</hw>, <hw type="alt">FLVITO</hw>, <hw type="alt">FLVMEN</hw>, <i>vid.</i> FLVO.
 <hw>FLVENTINI</hw>,orum. m. [<gr>Φλουεντίνοι</gr>] Italiae Populi, praeterflu-
 enti Arno appositi Plin. 3, 5.
-<hw>FLVMEN</hw>, <i>cum deriuatis</i> ; <i>it.</i> <hw type="alt">FLVMENTANA</hw> Porta, <i>vid.</i>
+<hw>FLVMEN</hw>, <i>cum deriuatis ; it.</i> <hw type="alt">FLVMENTANA</hw> Porta, <i>vid.</i>
 <i>mox inter deriuata a</i> FLVO.
 <hw>FLVO</hw>, xi, xum, (<i>olim</i> fluctum <i>et</i> flutum) ĕre. [<gr>ῥέω</gr>] <i>De natu-</i>
-<i>rali motu aquarum dicitur, vt</i> Flare <i>de motu aëris</i> : <i>Sed latius patet, ac</i>
+<i>rali motu aquarum dicitur, vt</i> Flare <i>de motu aëris : Sed latius patet, ac</i>
 fluere <i>dicuntur liquida omnia non modo, sed quaecunque motu ita facili</i>
 <i>et velut lubrico mouentur, vnde porro Metaphorice tum ad copiam signifi-</i>
 <i>candam, tum ad successus rerum faciles, et velut spontaneos ac naturales,</i>
@@ -48,7 +48,7 @@ Caesarem hunc adolescentem, per quem adhuc sumus, si verum fateri
 volumus, fluxisse ex fonte consiliorum meorum. Haec omnia ex
 eodem fonte fluxerunt Cic. de N. D. 3 c. 19. Totis vallibus fluere,
 <i>magnorum amnium est</i> Quinctil. 5, 14. Carmen vena pauperiore
-fluit Ouid. ex Pont. 4, 2, 20. Ignis fluere <i>dicitur</i> : <i>vid. Cerd. ad</i>
+fluit Ouid. ex Pont. 4, 2, 20. Ignis fluere <i>dicitur : vid. Cerd. ad</i>
 Virg. Aen. 3, 572. <i>et Iac. Gronou. ad</i> Gell. 17, 10. <i>Oratio</i> ita libere
 fluebat, vt nusquam adhaeresceret Cic. in Bruto 274 c. 79. Ora-
 tio fluit ex lingua alicuius melle dulcior Cic. de Senect. 31 c. 10. Ora-

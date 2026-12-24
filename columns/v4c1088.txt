@@ -18,8 +18,8 @@ contendunt patrem et filium, incipiunt diuidere illos potius quam vnare.
 <hw>VOCABVLVM</hw>, <hw type="alt">VOCALIS</hw>, <hw type="alt">VOCATIVVS</hw>, <hw type="alt">VOCATOR</hw>,
 <hw type="alt">VOCIFEROR</hw>, <hw type="alt">VOCIVO</hw>, <i>et</i> <hw type="alt">VOCO</hw>, <i>vid.</i> VOX.
 <hw>VOCONIA</hw> <i>gens, cuius fuit</i> Q. Voconius, <i>cui debetur</i> Lex Voco-
-nia, de mulierum hereditatibus, <i>quas capere illas vetuit.</i> <i>Mentio</i>
-<i>illius</i> Cic. Verr. 1 c. 42. <i>it.</i> pro Balbo c. 8 <i>etc.</i> <i>Accurate illam illu-</i>
+nia, de mulierum hereditatibus, <i>quas capere illas vetuit. Mentio</i>
+<i>illius</i> Cic. Verr. 1 c. 42. <i>it.</i> pro Balbo c. 8 <i>etc. Accurate illam illu-</i>
 <i>strauit Iac. Perizonius diss. de Lege</i> Voconia; <i>quae est in Triade.</i>
 ¶ 2 Voconia pira <i>laudat</i> Plin. 15, 15.
 <hw>VOCONTII</hw>, orum. m. Pl. [<gr>Οὐοκόντιοι</gr>] <i>Galliae Narbonensis populi,</i>
@@ -52,7 +52,7 @@ impediit, ne Catilina ob accusationem repetundarum peteret Consu-
 latum. <i>Auctor</i> Pedianus. Volcatii Sedigiti <i>iudicia de Poëtis, vid.</i> Gell.
 15, 24. <i>Est etiam</i> Volcatius Gallicanus <i>inter scriptores Historiae Augustae.</i>
 <hw>VOLĒMA</hw>, ōrum. n. [<gr>βόλημα</gr>] Pira <i>bona et grandia : eo quod</i>
-<i>impleant</i> volam <i>manus.</i> <i>Laudatur</i> Catoni 7, 3. Columel. 5, 10, 18.
+<i>impleant</i> volam <i>manus. Laudatur</i> Catoni 7, 3. Columel. 5, 10, 18.
 <i>et</i> 12, 4. Virg. Georg. 2, 88 — Nec surculus idem Crustumiis,
 Syriisque piris, grauibusque volemis.
 <hw>VOLENTIA</hw>, <i>vid.</i> VOLO, vis.

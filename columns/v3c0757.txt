@@ -99,7 +99,7 @@ accessio est aedis prope, aut pultatio est.
 <hw>PELLOS</hw>, <i>siue</i> <hw type="alt">PELLVS</hw>, i. m. <i>Earum aujum genus, quae a La-</i>
 <i>tinis</i> Ardeae, <i>siue</i> Ardeolae <i>dicuntur.</i> Plin. 10, 60. <gr>πέλλος</gr>, <i>fuscus,</i>
 <i>cinereus.</i>
-<hw>PELLONIA</hw>, ae. f. <i>Dea, quae pellendis hostibus praeerat.</i> <i>Vid.</i>
+<hw>PELLONIA</hw>, ae. f. <i>Dea, quae pellendis hostibus praeerat. Vid.</i>
 Arnob. 4 p. 128. August. Ciu. Dei 4, 21.
 <hw>PELLV̄CEO</hw>, xi, ēre. [<gr>διαφαίνω</gr>] <i>Per medium lucere.</i> Quinctil.
 7, 10 <i>extr.</i> Sed vt inter se vincti, atque ita coëuntes, ne commissura
