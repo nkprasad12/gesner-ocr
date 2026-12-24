@@ -77,7 +77,7 @@ Cato R. R. c. 75.
 <hw>TESTVATIVS</hw>, <i>vel</i> <hw type="alt">TESTVACEVS</hw>, a, um. Adi. Varro de
 L. L. 4, 22 Quod in testu calido coquebatur. Panes testuacei, <gr>κλιβα-</gr>
 <gr>νίται</gr> Gloss.
-<hw>TESTV̄DO</hw>, ínis. f. [<gr>χελώνη</gr>] <i>Animal amphibium tardigradum,</i> sic
+<hw>TESTV̄DO</hw>, ĭnis. f. [<gr>χελώνη</gr>] <i>Animal amphibium tardigradum,</i> sic
 dictum, <i>vt ait</i> Varro L. L. 4, 13 p. 21, 34 quod testa tegatur. Mascula
 testudo Scribon. 16. Marinae testudinis sanguis aridus 177. <i>conf.</i>
 Plin. 32, 2 <i>et</i> 4. Testudo palustris Pall. 1, 35. In testudinis corio

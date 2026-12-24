@@ -11,7 +11,7 @@ cano conuiuis tuis. <i>Vtroque loco intelligimus</i>, Macrocolla <i>esse amplio-
 <i>ligraphos scripta transferrentur.</i>
 <hw>MACROLOGIA</hw>, ae. f. Isidor. 1, 33 Macrologia, longiloquium
 res non necessarias comprehendens.
-<hw>MACRONÓSIA</hw>. [<gr>μακρονοσία</gr>] <i>Longa aegrotatio esse dicitur</i>
+<hw>MACRONOSIA</hw>. [<gr>μακρονοσία</gr>] <i>Longa aegrotatio esse dicitur</i>
 Augustini.
 <hw>MACROR</hw>, <i>vid.</i> MACER.
 <hw>MACTATOR</hw>, <hw type="alt">MACTE</hw>, <i>etc. vid. post</i> MACTO.

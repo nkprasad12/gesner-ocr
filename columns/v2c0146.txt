@@ -19,7 +19,7 @@ Dex, <i>vnde fit</i> Dicis, <i>vt ex</i> Iudex iudicis. <i>Multum in hoc nomine 
 <i>gerunt viri docti. Vid. praeter laudatos, Petr. Pithoeum Aduers. 2, 13.</i>
 <i>et And. Schott. Obseru. Hum. 5, 23. Est etiam peculiaris C. S. Schurz-</i>
 <i>fleischii de hac formula Diss. 1703 habita.</i>
-<hw>DÍCISIO</hw>, ōnis. f. <i>Decisio est.</i> Pacti dicisionisue causa inter se
+<hw>DICISIO</hw>, ōnis. f. <i>Decisio est.</i> Pacti dicisionisue causa inter se
 sunt censiti Frontin. de Colon. p. 113 Goes. p. 333 Keuch. <i>nisi et leg.</i>
 decisionis.
 <hw>DĬCO</hw>, āre. [<gr>ἱερόω, ἀνατίθημι</gr>] <i>Est plus quam destinare; tradere</i>

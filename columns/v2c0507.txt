@@ -96,7 +96,7 @@ veritatis laetissimae, vultu vitaque tranquillum, animo exsomnem.
 <hw>EXOMNIO</hw>, <i>vel</i> <hw type="alt">EXSOMNIO</hw>, āre. Euigilare. Gloss. Gr. Lat.
 <gr>διυπνίζομαι</gr>, Exsomnio, expergiscor. <i>Item</i> Exsuscitare. Exsomniat,
 <gr>ἐξυπνίζει</gr>. <i>Eaedem</i> Gloss.
-<hw>ÈXOMOLOGĒSIS</hw>, is. f. [<gr>ἐξομολόγησις</gr>] <i>Confessio. Verbo mere</i>
+<hw>EXOMOLOGĒSIS</hw>, is. f. [<gr>ἐξομολόγησις</gr>] <i>Confessio. Verbo mere</i>
 <i>Graeco vtuntur tamen</i> Tertull. de Poenitent. c. 9. <i>Et</i> Saluian. ad
 Eccles. prooemio.
 <hw>EXONĔRO</hw>, āre. [<gr>ἀποφορτίζω</gr>] <i>Onus deponere, aut eo liberare</i>

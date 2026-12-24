@@ -66,7 +66,7 @@ LVSTRATORI PROSAPIAE SVAE.
 <hw>ILLVSTRĀTRIX</hw>, īcis. f. Sarisb. 7, 9 Illustratrix gratia.
 <hw>ILLVSTRATVS</hw>, ûs. m. <i>Dignitas</i> Illustrium, <i>de quibus</i> n. 2.
 <i>apud</i> Cassiod. Var. 6, 11.
-<hw>ILLVTIBÍLIS</hw>, e. Adi. [<gr>ἀνέκπλυτος</gr>] <i>Quod elui non potest, et</i>
+<hw>ILLVTIBĬLIS</hw>, e. Adi. [<gr>ἀνέκπλυτος</gr>] <i>Quod elui non potest, et</i>
 <i>luto expurgari.</i> Plaut. Men. 1, 2, 57 Nae ex istoc loco spurcatur nasum
 odore illutibili. <i>vid. Boxhorn.</i>
 <hw>ILLVTIBARBVS</hw>, a, um. Adi. <i>Intonsus.</i> Apul. Flor. 1, 3

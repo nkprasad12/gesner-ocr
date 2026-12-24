@@ -54,7 +54,7 @@ cipiet. Non potui longius hyperbaton facere Plin. Ep. 8, 7.
 Quasi turbate per hyperbaton struxit Tertull. de Resurr. Chr. c. 43.
 <i>Add.</i> Ascon. de Praet. Sicil. p. 114. Hyperbaton <i>Longino est, Sen-</i>
 <i>tentiae, non Voculae transgressio.</i>
-<hw>HYPÉRBOLE</hw>, es. <i>s.</i> <hw type="alt">HYPERBOLA</hw>, ae. f. [<gr>ὑπερβολὴ</gr>] Iu-
+<hw>HYPERBOLE</hw>, es. <i>s.</i> <hw type="alt">HYPERBOLA</hw>, ae. f. [<gr>ὑπερβολὴ</gr>] Iu-
 lius Ruffinianus, Hyperbole aliis schema, aliis tropus videtur : cae-
 terum fit, quum excedit veritatem sententia. <i>Apud</i> Virg. Aen. 12, 84
 Qui candore niues anteirent, cursibus auras. <i>Hactenus Iulius</i>

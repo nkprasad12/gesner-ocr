@@ -7,7 +7,7 @@ satis cogitatum, vtram potius harum mihi artem expetessam. Idem
 Mil. 4, 1, 13 Festiua femina quae te amat tuam quae expetissit pul-
 chritudinem. Id. ibid. 4, 6 Illam multae sibi expetissunt. <i>Vid.</i>
 <i>Parei Lex. Crit.</i>
-<hw>EXPIABILIS</hw>, <hw type="alt">EXPIAMENTVM</hw>, <hw type="alt">EXPIÁTIO</hw>, <i>vid.</i> EXPIO.
+<hw>EXPIABILIS</hw>, <hw type="alt">EXPIAMENTVM</hw>, <hw type="alt">EXPIATIO</hw>, <i>vid.</i> EXPIO.
 <hw>EXPICIO</hw> <i>s.</i> <hw type="alt">EXSPICIO</hw> <i>potest Primitiuum videri verbi</i> EXPE-
 CTO. <i>v. v.</i>
 <hw>EXPĪLO</hw>, āre. [<gr>περισυλάω</gr>] <i>Deripere, depraedari, et videtur ve-</i>

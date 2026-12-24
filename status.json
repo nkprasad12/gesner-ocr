@@ -5,7 +5,8 @@
   "ocr_unreviewed": 0,
   "missing_scan": 0,
   "remaining": 0,
-  "exported_at": "2026-12-24T05:21:28Z",
+  "columns_with_checked_lines": 2649,
+  "exported_at": "2026-12-24T07:40:30Z",
   "columns": {
     "v1c0001": "human_reviewed",
     "v1c0002": "human_reviewed",

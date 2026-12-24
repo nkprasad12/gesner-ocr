@@ -101,5 +101,5 @@ sti. Subscriptores approbatoresque habere Gell. 5, 21.
 <hw>APPRŎBVS</hw>, <i>siue</i> <hw type="alt">ADPROBVS</hw>. Adi. [<gr>προσδόκιμος</gr>] <i>Valde pro-</i>
 <i>bus, est</i> Caecilii Triumpho, Herocles hospes est mihi, adolescens adpro-
 bus, <i>apud</i> Gell. 7, 7.
-<hw>APPRÒBE</hw>. Adu. [<gr>προσδοκίμως</gr>] <i>pro Valde probe.</i> Gell. 7, 7. <i>Sic</i>
+<hw>APPRŎBE</hw>. Adu. [<gr>προσδοκίμως</gr>] <i>pro Valde probe.</i> Gell. 7, 7. <i>Sic</i>
 Nisi me ille, et ego illum nossem approbe Plaut. Trin. 4, 2, 115.

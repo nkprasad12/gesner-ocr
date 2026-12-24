@@ -58,7 +58,7 @@ anatinam parari, <i>int. carnem. vid.</i> ibi Not. Burm. p. 275.
 <i>anatum.</i> Item, Anataria aquila, <i>quae anates circa lacus venatur</i> Plin.
 10, 3 <i>Aeliano</i> <gr>νηττοφόνος</gr>.
 <hw>ANAS</hw>, <i>pro Fluuio, vid.</i> ANA.
-<hw>ANASCÉVE</hw>, es. f. [<gr>ἀνασκευὴ</gr>] <i>Destructio rei propositae, cui op-</i>
+<hw>ANASCĒVE</hw>, es. f. [<gr>ἀνασκευὴ</gr>] <i>Destructio rei propositae, cui op-</i>
 <i>ponitur</i> Catasceue. <i>vid.</i> Isidor. 2, 12. <i>et</i> Quinctil. 2, 4, 18 Opus de-
 struendi confirmandique narrationes, quod <gr>ἀνασκευὴ</gr> et <gr>κατασκευὴ</gr> vo-
 catur.
