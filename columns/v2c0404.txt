@@ -76,7 +76,7 @@ num Plin. 37, 10.
 <i>Huc atque illuc ire temere, Vagari, motu incerto ferri.</i> Cloatius Verius
 <i>apud</i> Gell. 16, 12 <i>pr.</i> Errare, inquit, dictum est <gr>ἀπὸ τοῦ ἔῤῥειν</gr>. ver-
 sumque infert Homeri (Odyss. X, 72) <gr>Ἔῤῥ᾽ ἐκ νήσου θᾶσσον</gr>. <i>Melius</i>
-<i>huc conuenit</i> Odyss. Δ, 367 <gr>Ἥ μ’ οἴῳ ἔῤῥοντι συνήντετο νόσφιν ἑταίρων</gr>.
+<i>huc conuenit</i> Odyss. <gr>Δ</gr>, 367 <gr>Ἥ μ’ οἴῳ ἔῤῥοντι συνήντετο νόσφιν ἑταίρων</gr>.
 Cic. Tuscul. 3, 63 Qui miser in campis moerens errabat Aleis.
 Cic. de Orat. 1, 209 Ne Vagari et errare cogatur oratio. Huc et
 illuc Ouid. Met. 11, 357. Claud. Cons. Hon. 6, 408 Laribus seiuncta po-

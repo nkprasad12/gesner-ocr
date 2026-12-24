@@ -74,7 +74,7 @@ Summaque pandens Suppara velorum perituras colligit auras. <i>Ad</i>
 <i>lige inuersae</i> ∇, <i>sic vnum tantum pedem habebit, quod alter ait Scholiast.</i>
 <i>quamquam sunt, quae suadeant habuisse communem antennam velo, et pe-</i>
 <i>dem vnum in altum versum, alligatum ad malum, qua ratione ordinaria</i>
-<i>forma Δ seruari potest. Conf. Scalig. ad</i> Fest. <i>Turneb. Adu. 21, 4. Lips.</i>
+<i>forma</i> <gr>Δ</gr> <i>seruari potest. Conf. Scalig. ad</i> Fest. <i>Turneb. Adu. 21, 4. Lips.</i>
 <i>ad</i> Sen. <i>l. c. Barth. ad</i> Stat. <i>l. c. Et quae dedimus in</i> CANTABRVM.
 <i>vid.</i> PES n. 8. Seneca Ep. 77 <i>pr. de</i> nauibus Alexandrinis, Solis
 enim licet supparum intendere, quod in alto omnes habent naues;

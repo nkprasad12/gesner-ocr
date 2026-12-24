@@ -19,7 +19,7 @@ borum (<i>i.</i> Labororum <i>s.</i> Labarorum) <i>qui nempe</i> Labari <i>curam
 <hw>LABASCO</hw>, <i>vid.</i> LABO, as.
 <hw>LABDA</hw> <i>euphoniae causa dicitur, quae alias Lambda.</i> ¶ 2 <i>Ho-</i>
 <i>mo impudicus</i> Varroni ap. Non. 2, 13. Auson. Epigr. 128 Cui ipse linguam
-cum dedit suam, Λ est, <i>quod ad execrabilem turpitudinem lingentium</i>
+cum dedit suam, <gr>Λ</gr> est, <i>quod ad execrabilem turpitudinem lingentium</i>
 <i>pertinere, res loquitur: et vidit Vossius Etymol. p. 275. Hinc</i>
 <hw>LABDACE</hw>, es. f. <i>de Muliere, quae</i> <gr>λεσβιάζει</gr>, in Priapeiis, n. 78.
 <i>al.</i> Landace.

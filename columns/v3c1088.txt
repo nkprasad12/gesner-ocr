@@ -9,7 +9,7 @@ que in ipsa lege dictum puto.
 transisti procuratiunculae pretio.
 <hw>PRŌ̆CVRATOR</hw>, ōris. m. [<gr>ἐπίτροπος, ἐπιμελητὴς, διοικητὴς,</gr>
 <gr>κηδεμὼν</gr>] <i>Late patet vis huius Nominis, quam complexus videtur</i> Vlpian.
-l. 1 π. De Procuratoribus (<i>totus ille titulus inspiciendus erit omnia scire</i>
+l. 1 <gr>π.</gr> De Procuratoribus (<i>totus ille titulus inspiciendus erit omnia scire</i>
 <i>volenti</i>) Procurator est, qui aliena negotia mandatu domini admini-
 strat: <i>quin etiam iniussu</i> s. sine mandatu, vt l. 35 <i>pr.</i> eod. <i>Talis videtur</i>
 Procurator Voluntarius Cic. Bruto 17 c. 4 Ego a te, huius voluntarius

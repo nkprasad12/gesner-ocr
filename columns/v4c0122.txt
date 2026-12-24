@@ -57,7 +57,7 @@ dem discerpserunt. Vet. Gloss. Regauiolus <gr>σπίννος</gr>. <i>it.</i> <g
 <gr>ὀρνύφιον</gr>. <i>Agit de ea aue Simonis Falc. Aurati Epistola ad Scalig. in Syl-</i>
 <i>loge Burm. T. 2 p. 312.</i>
 <hw>REGALIS</hw>, <i>vid.</i> REGO.
-<hw>REGAMMANS</hw>, antis. <i>Figurâ literae</i> Γ, <i>gamma, formatus,</i>
+<hw>REGAMMANS</hw>, antis. <i>Figurâ literae</i> <gr>Γ</gr>, <i>gamma, formatus,</i>
 Lineae Var. de Limit. Goes. p. 254. Via, <i>vel</i> limes Aggen.
 ibid. p. 62.
 <hw>REGAVIOLVS</hw>, <i>vid.</i> REGALIOLVS.

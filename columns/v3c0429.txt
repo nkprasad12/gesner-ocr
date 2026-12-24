@@ -59,7 +59,7 @@ quid nimis.
 <hw>NEQVITER</hw>, <hw type="alt">NEQVITIA</hw>, <i>etc. Vid.</i> NEQVAM.
 <hw>NĒREVS</hw>, ei. m. [<gr>Νηρεὺς</gr>] <i>Marinus deus, Oceani et Tethyos fili-</i>
 <i>us, qui ex sorore Doride Nereïdas quinquaginta genuit, quas recenset Ho-</i>
-<i>merus</i> Iliad. Σ, 37. <i>Antiquissimus Deorum ex eorum sententia, qui omnia</i>
+<i>merus</i> Iliad. <gr>Σ</gr>, 37. <i>Antiquissimus Deorum ex eorum sententia, qui omnia</i>
 <i>ex aqua orta putabant. Pro mari passim ponunt Poëtae.</i> Hinc Pers. 1,
 94 Et qui caeruleum dirimebat Nerea delphin. Profundus Stat.
 Theb. 5, 49. Spumeus Nereus saeuit tridenti Virg. Aen. 2, 419.
