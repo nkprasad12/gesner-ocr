@@ -14,7 +14,7 @@ paullum volatu, tunc emoritur <i>Ex</i> Plin. 11, 36. Id. 10, 74. <i>vbi</i>
 <hw>PYRAMA</hw>, <i>vt legit Sipontinus, vel potius</i> <hw type="alt">PHYRAMA</hw>, ae. f.
 Lacrymae genus ex Metopio arbore stillans pingue et resinosum
 Plin. 12, 28.
-<hw>PYRĂMIS</hw>, ïdis. f. [<gr>πυραμὶς</gr>] <i>Moles maxima in quadrata basi</i>
+<hw>PYRĂMIS</hw>, ĭdis. f. [<gr>πυραμὶς</gr>] <i>Moles maxima in quadrata basi</i>
 <i>ita constructa, vt e lato in acutum tendat in formam flammae, quae latior</i>
 <i>surgens, in acutum desinit: quales Romae adhuc exstant duae, iam vetu-</i>
 <i>state fatiscentes.</i> Pyramides erant in Aegypto, Structurae ex qua-

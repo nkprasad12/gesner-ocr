@@ -50,7 +50,7 @@ tur, aut suspecti sunt, qui inueniuntur, iubere debet edi rationes:
 itemque synopsin bonorum pupillarium, aduocatumque pupillo dare.
 <i>conf. Cuiac. Obs.</i> 8, 1. Synopsis <i>pro descriptione aedificii, ap.</i> Fron-
 tin. de Limit. agror.
-<hw>SYNTAGMA</hw>, ätis. n. [<gr>σύνταγμα</gr>] <i>Ad verbum coordinatio, et</i>
+<hw>SYNTAGMA</hw>, ătis. n. [<gr>σύνταγμα</gr>] <i>Ad verbum coordinatio, et</i>
 <i>apud Graecos ad rem militarem pertinet. Sed librum s. opus coordinatum</i>
 <i>et constructum, apud</i> Cic. Fam. 8, 3 Illud nunc a te peto, si eris (vt
 spero) otiosus, aliquod ad nos <gr>σύνταγμα</gr> conscribas. Duo magna syn-
@@ -67,7 +67,7 @@ morbis sumtae.
 <i>ctus, exhaustus aegritudine.</i> Plin. 22, 23 Praecordium vitiis syn-
 tecticis, comitialibus in vino, in aqua mulsa linguae paralysi. <i>Vid.</i>
 Idem 28, 8 <i>et</i> 9.
-<hw>SYNTHĒMA</hw>, ätis. n. [<gr>σύνθημα</gr>] <i>Compositio, vel aliquid, de</i>
+<hw>SYNTHĒMA</hw>, ătis. n. [<gr>σύνθημα</gr>] <i>Compositio, vel aliquid, de</i>
 <i>quo conuenit inter plures, vt Signum bellicum, Tessera vigiliarum, tes-</i>
 <i>sera epistolaris, commendatrix eius, qui eam reddebat. In Pandectis item</i>
 <i>Graecis</i> Synthemata <i>vocantur</i> Diplomata, <i>quae his dabantur, qui cursu</i>

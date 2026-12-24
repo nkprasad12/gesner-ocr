@@ -47,7 +47,7 @@ sidera, cum Zeto pondera, <i>etc.</i>
 <hw>ZEVGITES</hw>, ae. m. Zeugitae Pl. <i>Calamorum genus.</i> Plin. 11, 12.
 <i>et</i> 16, 36 s. 66. <i>Nempe</i> <gr>ζεῦγοι</gr> Hesychio <gr>βρόχοι ὀρνίθων</gr>. <i>Sunt autem</i>
 Zeugitae arundines <i>s.</i> calami aucupatorii.
-<hw>ZEVGMA</hw>, ätis. n. [<gr>ζεῦγμα</gr>] <i>Latine</i> Connexio, <i>siue</i> Adiunctio
+<hw>ZEVGMA</hw>, ătis. n. [<gr>ζεῦγμα</gr>] <i>Latine</i> Connexio, <i>siue</i> Adiunctio
 <i>dicitur. Figura, quum plures sensus vno connectuntur verbo. Quod tri-</i>
 <i>bus modis fit. Aut praeposito verbo, ad quod reliqua respiciant: vt,</i>
 Vicit pudorem libido, timorem audacia, rationem amentia. <i>Aut</i>

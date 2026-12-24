@@ -1,9 +1,9 @@
 <hw>LIBANIOS</hw>. Adi. <i>De odore vuae vel turis: vid.</i> Plin. 14, 18.
-<hw>LIBANITIS</hw>, ïdis. f. <i>Polium vocatur apud</i> Apul. de Herb. c. 57.
+<hw>LIBANITIS</hw>, ĭdis. f. <i>Polium vocatur apud</i> Apul. de Herb. c. 57.
 <hw>LIBANOCHNES</hw>, is. f. <i>Gemma, quae turis similitudinem osten-</i>
 <i>dit, sed succum mellis.</i> Plin. 37, 10. <i>Quo loco legitur a quibusdam</i> Liba-
 nochros ; <i>et ita legitur in Edit. Harduin.</i>
-<hw>LIBANŌTIS</hw>, ïdis. f. [<gr>λιβανωτὶς</gr>] <i>Herba odorem turis reddens,</i>
+<hw>LIBANŌTIS</hw>, ĭdis. f. [<gr>λιβανωτὶς</gr>] <i>Herba odorem turis reddens,</i>
 <i>quae putatur a nostris, rosmarinus dicitur.</i> Plin. 19, 12. 20, 16. 21, 10,
 26, 8. Apul. de Herb. c. 79 <i>et</i> 106.
 <hw>LIBANŎTVS</hw>, i. m. <i>Ventus flans inter Liba, id est Africum et</i>

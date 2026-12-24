@@ -15,7 +15,7 @@ lenam illam suam: <gr>Νῆφε καὶ μέμνησ᾽ ἀπιστεῖν ἄρ
 <hw>EPICHARMIVS</hw>, a, um. Adi. Cic. de Petit. Cons. 30 Epi-
 charmium illud teneto, neruos atque artus esse sapientiae, non teme-
 re credere.
-<hw>EPICHĒRĒMA</hw>, ätis. n. [<gr>ἐπιχείρημα</gr>] Quinctil. 5, 10, 4 Epi-
+<hw>EPICHĒRĒMA</hw>, ătis. n. [<gr>ἐπιχείρημα</gr>] Quinctil. 5, 10, 4 Epi-
 cherema Valgius aggressionem vocat; Celsus autem indicat non no-
 stram administrationem, sed ipsam rem, quam aggredimur, i. e. Ar-
 gumentum, quo aliquid probaturi sumus, etiam si nondum verbis ex-
@@ -53,7 +53,7 @@ cessit Epichysis. <i>Nomen habet</i> <gr>ἀπὸ τοῦ ἐπιχύειν</gr>
 <i>Vnde nonnulli etiam</i> Infundibulum <i>hoc nomine appellant.</i> Plaut. Rud.
 5, 2, 32 Sinus, Epichysis, cantharus, gaulus cyathusque. <i>Vid. Tur-</i>
 <i>neb. Aduers. 22, 30. et Scalig. ad</i> Varr. <i>l. c.</i>
-<hw>EPICITHARISMA</hw>, ätis. n. [<gr>ἐπικιθάρισμα</gr>] <i>Vltima pars fabu-</i>
+<hw>EPICITHARISMA</hw>, ătis. n. [<gr>ἐπικιθάρισμα</gr>] <i>Vltima pars fabu-</i>
 <i>lae, quam cantu citharae finirent.</i> Tertull. adu. Val. c. 33.
 <hw>EPICLINTES</hw>, ae. m. <i>Ab</i> <gr>ἐπικλίνω</gr>, <i>inclino. Terrae motus.</i>
 Apul. de Mundo p. 398. <i>Ed. Colu.</i>

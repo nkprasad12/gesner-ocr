@@ -63,7 +63,7 @@ Epomphalia <i>v. v.</i>
 <i>Speciatim carmen, quo celebretur victoria.</i> Sueton. Neron. c. 43 Affir-
 mauit se laetum inter laetos cantaturum epinicia, quae iam nunc sibi
 componi oporteret. <i>Conf. Voss. Instit. Orat.</i> 3 p. 417.
-<hw>EPĬNYCTIS</hw>, ïdis. f. [<gr>ἐπινυκτὶς</gr>] <i>a</i> Celso 5, 28 <i>ita describitur</i>,
+<hw>EPĬNYCTIS</hw>, ĭdis. f. [<gr>ἐπινυκτὶς</gr>] <i>a</i> Celso 5, 28 <i>ita describitur</i>,
 Pessima pustula, quae <gr>ἐπινυκτὶς</gr> vocatur. Ea colore vel subliuida, vel
 subnigra, vel alba esse consueuit. Circa hanc autem vehemens inflam-
 matio est; et cum aperta est, reperitur intus exulceratio mucosa, co-
@@ -74,7 +74,7 @@ impositum <i>etc. Est enim locus classicus. Add.</i> Plin. 23, 8. <i>et</i> 36, 
 <i>Est et Vlcus in oculo.</i> Idem 6, 43, 21 Illitis foliis sanantur et ambusta
 et epinyctides: ita vocatur vlcus aciem hebetans et in angulo oculi
 perpetuo humore manans.
-<hw>EPIPACTIS</hw>, ïdis. f. [<gr>ἐπιπακτὶς</gr>] <i>Herba ab aliis Elleborine dicta,</i>
+<hw>EPIPACTIS</hw>, ĭdis. f. [<gr>ἐπιπακτὶς</gr>] <i>Herba ab aliis Elleborine dicta,</i>
 <i>exiguis foliis, iecinoris vitiis vtilis, et contra venena pota. Diosc. 4, 104.</i>
 <i>Conf.</i> Plin. 13, 20 s. 34 <i>vbi restituit hoc nomen Harduinus, cum legeretur</i>
 Epicactis.

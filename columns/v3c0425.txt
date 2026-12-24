@@ -65,7 +65,7 @@ Macer. 1, 5. <i>et</i> Seren. 420 <i>et</i> 503. ¶ 2 Nepeta, [<gr>Νέπετα<
 laeum, <i>Aries qui Phryxum et Hellen per mare vexit</i> Valer. Argon. 1, 56.
 <hw>NEPHELION</hw>, i. n. [<gr>νεφέλιον</gr>] <i>Eadem herba, quae Personatia.</i>
 Apul. de Herb. c. 36.
-<hw>NEPHRĪTIS</hw>, ïdis. f. <i>Renum morbus dicitur, saepe lapide magni-</i>
+<hw>NEPHRĪTIS</hw>, ĭdis. f. <i>Renum morbus dicitur, saepe lapide magni-</i>
 <i>tudinis visendae, vel in renum altero, vel in vreteris inorto impactoque,</i>
 <i>a quo prouenit colico haud absimilis dolor. Sic Cael.</i> 4, 20. <i>Vtitur</i>
 Isidor. 4, 7.

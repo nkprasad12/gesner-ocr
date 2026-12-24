@@ -38,7 +38,7 @@ Fortunat. 8, 5, 305.
 <i>luc.</i> 7, 13. <i>vestis alba, cubitum (vnde illi nomen est) purpureum contextum</i>
 <i>habens.</i> A Varr. de L. L. 4, 30 <i>inter Ornamenta muliebria ponitur,</i>
 <i>secundum coniecturam Scalig. in Coniectan. p.</i> 57.
-<hw>PARAPEGMA</hw>, ätis. n. [<gr>παράπηγμα</gr>] <i>est Canon, aut organi species</i>
+<hw>PARAPEGMA</hw>, ătis. n. [<gr>παράπηγμα</gr>] <i>est Canon, aut organi species</i>
 <i>Astronomici.</i> Cael. 8, 8 Parapegma (<i>inquit</i>) <i>ad scenae rationem</i>
 <i>pertinet nihil: est enim eo nomine canon, aut organi species astronomici,</i>
 <i>quod significat</i> Vitruu. 9, 7 Parapegmatum disciplinas <i>nuncupans, qui-</i>

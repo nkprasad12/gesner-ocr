@@ -32,7 +32,7 @@ Aelio Vero c. 5 Nam lectum eminentibus quatuor Anacliteriis fecerat.
 <i>Vid.</i> Casaub. et Salmas. p. 232 sq.
 <hw>ANACOELIASMVS</hw>, i. m. [<gr>ἀνακοιλιασμὸς</gr>] <i>Medicamentum</i>, Cael.
 Aurel. Tard. 2, 14 n. 213. <i>quod</i> Ventrifluum <i>vocat ibid.</i> n. 194.
-<hw>ANACOLLĒMA</hw>, ätis. n. [<gr>ἀνακόλλημα</gr>] <i>Cataplasma restringens</i>
+<hw>ANACOLLĒMA</hw>, ătis. n. [<gr>ἀνακόλλημα</gr>] <i>Cataplasma restringens</i>
 Veget. Veter. <i>saepe vtitur, sed scribitur fere</i> Anacollima. <i>Vid.</i> 4, 22, 1
 <i>vbi definit</i> emplastrum, quod diuulsa coniungit. <i>Conf.</i> 3, 18, 7.
 4, 23, 1 <i>etc.</i>
@@ -70,7 +70,7 @@ cap. 10 et 78.
 <hw>ANACTORIVS</hw>, a, um. Idem quod Acarnanius. <i>vt</i>, Anactoria
 ora Sil. 15, 299 <i>ab</i> Anactorea <i>oppido ad sinum Ambracium, de quo</i>
 Plin. 4, 1.
-<hw>ANĂDĒMA</hw>, <i>vel</i> <hw type="alt">ANADESMA</hw>, ätis. n. <i>Vtrumque enim reperi-</i>
+<hw>ANĂDĒMA</hw>, <i>vel</i> <hw type="alt">ANADESMA</hw>, ătis. n. <i>Vtrumque enim reperi-</i>
 <i>tur</i> [<gr>ἀνάδημα</gr> <i>et</i> <gr>ἀνάδεσμα</gr>] <i>Fasciae, redimicula, varii generis taeniae,</i>
 <i>sic vocari possunt.</i> Lucret. 4, 1122 Et bene parta patrum, fiunt anade-
 mata, mitrae, <i>h. e. quae bona magno labore a maioribus parta sunt et</i>

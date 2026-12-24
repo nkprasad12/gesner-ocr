@@ -31,7 +31,7 @@ Rhadamanthus habet durissima regna, <i>etc. conf.</i> Ouid. Met. 9, 436.
 <i>ciatae blanditur amator apud</i> Lucret. 4, 1160 <gr>Ῥαδινὴ</gr> vero est iam mor-
 tua tussi.
 <hw>RHAETIA</hw>, <hw type="alt">RHAETI</hw>, <i>vid.</i> RHETIA, <i>etc.</i>
-<hw>RHAGAS</hw>, ädis. f. <i>et</i> <hw type="alt">RHAGADIA</hw>, orum. n. [<gr>ῥαγὰς</gr>] Rhagades
+<hw>RHAGAS</hw>, ădis. f. <i>et</i> <hw type="alt">RHAGADIA</hw>, orum. n. [<gr>ῥαγὰς</gr>] Rhagades
 <i>vocantur Scissurae siue fissa, quae in sede, pedibus, labiis, aliaue qua</i>
 <i>corporis parte proueniunt ; dictae a verbo Graeco</i> <gr>ῥήσσω</gr>, <i>quod significat</i>
 <i>Rumpo.</i> Plin. 23, 4 Attrita sanat et furfures, rhagadas, condylo-
@@ -95,7 +95,7 @@ cem Nymphaeque, Hyalaeque, Rhanisque.
 rhapheion.
 <hw>RHAPHANE</hw>, es. f. <i>Oppidum.</i> Plin. 6, 14 Reliqua Medorum
 oppida, Phausia, Agamzua, Apamia Rhaphane cognominata.
-<hw>RHAPHANĪTIS</hw>, ïdis. f. <i>Iridis Illyricae genus primum.</i> Plin.
+<hw>RHAPHANĪTIS</hw>, ĭdis. f. <i>Iridis Illyricae genus primum.</i> Plin.
 21, 7 Illyrica quoque <i>(de</i> Iride <i>loquitur)</i> duorum generum est, Rha-
 phanitis a similitudine, quae et melior : Rizotomos subrufa, optima,
 quae contactu sternutamenta mouet. Illa herba caulem habet cubi-

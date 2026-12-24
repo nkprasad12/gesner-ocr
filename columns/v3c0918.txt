@@ -6,7 +6,7 @@ Romanos ac Persea, fuit: idemque finis inclyti per Europae plerum-
 que atque Asiam omnem regni.
 <hw>PLERINVS</hw>, a, um. <i>legitur a nonnullis ap.</i> Gell. 4, 19 <i>pr. alii</i>
 <i>vero</i>, Si plurimo cibo nimioque somno vterentur.
-<hw>PLEROMA</hw>, ätis. n. [<gr>πλήρωμα</gr>] <i>Plenitudo. vid.</i> Tertull. de Prae-
+<hw>PLEROMA</hw>, ătis. n. [<gr>πλήρωμα</gr>] <i>Plenitudo. vid.</i> Tertull. de Prae-
 script. c. 49.
 <hw>PLEROPĬCVS</hw>, a, um. Adi. <i>Termini epitheton.</i> Frontin. de Colon.
 <i>Goes.</i> p. 131 Plebe deficiente aliis paucioribus ager est assignatus, ter-
@@ -18,7 +18,7 @@ minis pleropicis. <i>Nemo explicat: quid si</i> pleroticus, <gr>πληρωτικ
 mina in Annalibus. Quicunque propter pleuitatem agro publico eie-
 cti sunt. Plebitas <i>melius fortasse legeretur, a Plebe, propter</i>
 <i>cognationem literarum</i>, V <i>et</i> B.
-<hw>PLEVRĪTIS</hw>, ïdis. f. [<gr>πλευρῖτις</gr>] <i>Dolor laterum: nam</i> <gr>ἡ πλευρὰ</gr>
+<hw>PLEVRĪTIS</hw>, ĭdis. f. [<gr>πλευρῖτις</gr>] <i>Dolor laterum: nam</i> <gr>ἡ πλευρὰ</gr>
 <i>appellatur tunica succingens costas, inter quam et ipsas costas dum sanies</i>
 <i>colligitur, et apostema generatur</i>, Pleuritis <i>appellatur morbus. vid.</i> Vi-
 truu. 1, 6. <i>et</i> Cael. Aurel. Acut. 2, 13. Pleuritides, <i>Regulae dicun-</i>

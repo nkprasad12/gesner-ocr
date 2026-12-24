@@ -1,5 +1,5 @@
 <hw>EREPTIO</hw>, ōnis. f. Cic. Verr. 4, 10.
-<hw>ERIS</hw>, ïdis. f. [<gr>Ἔρις</gr>] Discordia, <i>dea, v. v.</i> Pomum Eridis <i>in</i>
+<hw>ERIS</hw>, ĭdis. f. [<gr>Ἔρις</gr>] Discordia, <i>dea, v. v.</i> Pomum Eridis <i>in</i>
 <i>Prouerbium abiit.</i> Hygin. fab. 92 Iouis (<i>i. Iupiter</i>) cum Thetis Peleo
 nuberet, ad epulum dicitur omnes deos conuocasse, excepta Eride, id
 est Discordia: quae cum postea superuenisset, nec admitteretur ad

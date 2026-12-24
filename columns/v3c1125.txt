@@ -1,6 +1,6 @@
 Marc. 3, 120 Magnus rex atque propheta. <i>de Dauide. Idem nomen Ie-</i>
 <i>remiae tribuitur ab</i> Eodem ib. v. 169.
-<hw>PROPHĒTIS</hw>, ïdis: <i>et</i> <hw type="alt">PROPHETISSA</hw>, ae. f. [<gr>προφητὶς</gr>]
+<hw>PROPHĒTIS</hw>, ĭdis: <i>et</i> <hw type="alt">PROPHETISSA</hw>, ae. f. [<gr>προφητὶς</gr>]
 <i>Quae futura praedicit.</i> Tertull. de Praescript. c. 51. <i>conf. Voss. de</i>
 <i>L. L. 1, 12.</i>
 <hw>PROPHETĪA</hw>, ae. f. [<gr>προφητεία</gr>] <i>Inspiratio vel reuelatio diuina,</i>

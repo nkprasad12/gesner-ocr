@@ -3,7 +3,7 @@ Plin. 21, 20. Scribon. 170. 177. Ponticum Phu Id. 176.
 <hw>PHY</hw>. [<gr>ὦ</gr>] Interiectio mirantis, <i>teste</i> Donat. Ter. Adelph. 3, 3,
 59 (4, 49) Syre, praeceptorum plenus istorum ille. s. phy: domi
 habuit vnde disceret?
-<hw>PHYCIS</hw>, ïdis. f. [<gr>φυκὶς</gr>] Piscis est verno tempore varius, reli-
+<hw>PHYCIS</hw>, ĭdis. f. [<gr>φυκὶς</gr>] Piscis est verno tempore varius, reli-
 quis anni partibus candidus, ex alga nidificans, et in nido oua pari-
 ens Plin. 9, 26. <i>et</i> 32, 11.
 <hw>PHYCITES</hw>, ae. m. [<gr>φυκίτης</gr>] Gemma algae colorem habens
@@ -75,7 +75,7 @@ culeatarum, sed mitioribus aculeis, ab radice tantum foliata. Plin.
 21, 16.
 <hw>PHYLLANTHION</hw>, i. n. [<gr>φυλλάνθιον</gr>] <i>cognomento</i> Dyticon,
 <i>herba est Democrito, purpuram tingentibus vtilis. Hermol. in Corol.</i>
-<hw>PHYLLIS</hw>, ïdis. f. [<gr>φύλλις</gr>] (<i>inquit</i> Seruius) Regina Thracum
+<hw>PHYLLIS</hw>, ĭdis. f. [<gr>φύλλις</gr>] (<i>inquit</i> Seruius) Regina Thracum
 fuit, et Lycurgi Thracum regis filia. Haec Demophoontem The-
 sei filium regem Atheniensium redeuntem de Troiano bello dilexit,
 et in coniugium suum rogauit; ille ait ante se ordinaturum rem suam,

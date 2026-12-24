@@ -31,7 +31,7 @@ cute Reges, Tigranemque meum.
 <hw>TIGRANOCERTA</hw>, ae. f. [<gr>Τιγρανόκερτα</gr>] <i>Oppidum in mon-</i>
 <i>tanis maioris Armeniae</i>, Plin. 6, 11. <i>a Tigrane conditum, vnde et nomen</i>
 <i>accepit, quasi</i> Tigranis <i>ciuitas. Nam</i> Certa <i>orientis lingua vrbem sonat.</i>
-<hw>TIGRIS</hw>, is, <i>vel</i> ïdis. c. [<gr>τίγρις</gr>] <i>Animal velocissimum:</i> quod a
+<hw>TIGRIS</hw>, is, <i>vel</i> ĭdis. c. [<gr>τίγρις</gr>] <i>Animal velocissimum:</i> quod a
 velocitate nomen habet. Varro de L. L. 4, 20 <i>pr.</i> Tigris, qui est vt
 Leo varius, qui viuus capi adhuc non potuit: vocabulum a lingua Ar-
 menia. Nam ibi et sagitta, et quod vehementissimum flumen, dici-

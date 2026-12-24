@@ -43,7 +43,7 @@ tinogr. Abacus, Delphica, <gr>Μινιστέριον</gr>, p. 1, 33. <i>et</i> D
 <i>i.</i> Delfica <gr>μινιστέριον</gr>. <i>Add. Wow. ad</i> Petron. c. 22 p. 75 <i>Burman.</i>
 <hw>DELPHITICVS</hw>, a, um. Adi. <i>Apud</i> Martial. 11, 22. <i>Sed placet</i>
 <i>Scriuerii coniectura,</i> Quam quae de phthisico lapsa est armilla cinaedo.
-<hw>DELPHIS</hw>, ïdis. f. <i>Pro sacerdote Delphica vsus est</i> Martial. 9, 43
+<hw>DELPHIS</hw>, ĭdis. f. <i>Pro sacerdote Delphica vsus est</i> Martial. 9, 43
 Nec Delphis tua mentiatur vlli. ¶ 2 Delphis <i>autem</i> m.
 <i>idem qui Delphin, quia Dicatalectum Graecis. Vid.</i> Auien. Phaenom.
 v. 700.

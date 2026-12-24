@@ -35,7 +35,7 @@ leucopaeatus.
 6 <i>et</i> 23, 3.
 <hw>LEVCOPHTHALMOS</hw>, i. m. <i>Gemma.</i> Plin. 37, 10 Leuco-
 phthalmos rutila alias, oculi speciem candidam, nigramque continet.
-<hw>LEVCŌPIS</hw>, ïdis. f. [<gr>λευκῶπις</gr>] <i>Albos oculos habens. Ita Graeci</i>
+<hw>LEVCŌPIS</hw>, ĭdis. f. [<gr>λευκῶπις</gr>] <i>Albos oculos habens. Ita Graeci</i>
 <i>vocant Artemisiam ob flores albos.</i> Apul. de Herb. c. 10.
 <hw>LEVCOSTICTOS</hw>, i. m. <i>Lapis ab albis punctis nomen habens.</i>
 Plin. 36, 7 Rubet porphyrites in eadem Aegypto: ex eo candidius in-

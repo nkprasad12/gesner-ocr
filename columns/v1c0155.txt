@@ -18,7 +18,7 @@ mat imperiosus, et omne Claudat iter <i>etc.</i> ¶ 3 <i>Fuisse et</i>
 (Melanippen <i>hanc an</i> Menalippen <i>vocant alii</i>) <i>nepos, Boeoti frater.</i>
 <i>Vid.</i> Hygin. f. 186. <i>Sed non facile est dicere aliquid certi. Vid. Com-</i>
 <i>ment. ad Homeri</i> Od. K. pr.
-<hw>AEOLIS</hw>, ïdis. <i>vel</i> <hw type="alt">AEOLIA</hw> <i>Primo fuit in Graecia propria, quae</i>
+<hw>AEOLIS</hw>, ĭdis. <i>vel</i> <hw type="alt">AEOLIA</hw> <i>Primo fuit in Graecia propria, quae</i>
 <i>deinde fuit</i> Aetolia. ¶ 2 <i>In Asia fuit a Colonis Graecis ita</i>
 <i>dicta</i>, Aeolis, quondam Mysia appellata, <i>vt ait</i> Plin. 5, 30 s. 32 <i>quae</i>
 <i>interdum Troadem et omnem oram Hellesponti complectitur. Contribui-</i>
@@ -64,7 +64,7 @@ mos timuere sororum, <i>per Synecd. pluralis intelligitur Macareus Aeoli</i>
 <i>Nisi tamen respexit</i> Ouidius ad Homeri Od. K, 7 <i>vbi</i> Aeolum <i>vento-</i>
 <i>rum tyrannum sex filias suas totidem filiis suis matrimonio iunxisse</i>
 <i>canitur.</i>
-<hw>AEOLIS</hw>, ïdis. <i>Aeoli filia, vel neptis. Sic vocatur</i> Halcyone
+<hw>AEOLIS</hw>, ĭdis. <i>Aeoli filia, vel neptis. Sic vocatur</i> Halcyone
 Ouid. Met. 11, 574 Aeolis interea tantorum ignara malorum Dinume-
 rat noctes.
 <hw>AEOLIVS</hw>, a, um. Adi. [<gr>Ἀιόλιος</gr>] <i>ab Aeolide regione.</i> Hor. Carm.

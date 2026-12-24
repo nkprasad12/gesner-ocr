@@ -70,7 +70,7 @@ Tertull. adu. Valent. c. 8.
 <hw>HENOTICON</hw>, i. n. [<gr>ἑνοτικὸν</gr>] <i>Zenonis Imp. promulgatum ad</i>
 <i>Eutychianos conciliandos cum orthodoxis. Vid. Euagr. 3, 17.</i>
 <hw>HENVI</hw>, <i>Gemma Indica.</i> Plin. 37, 10. <i>Al.</i> Menui.
-<hw>HEPAR</hw>, ätis. n. [<gr>ἥπαρ</gr>] <i>Latine Iecur dicitur. Certe apud Cel-</i>
+<hw>HEPAR</hw>, ătis. n. [<gr>ἥπαρ</gr>] <i>Latine Iecur dicitur. Certe apud Cel-</i>
 <i>sum, Plinium, Caelium, Apicium nondum reperi.</i> Hepatis suppura-
 tiones <i>sunt ap.</i> Marcell. Empir. c. 32. ¶ 2 Hepar, <i>Piscis</i>
 <i>genus</i> Plin. 32, 11.
@@ -93,7 +93,7 @@ canium <i>Latine dicas.</i> <gr>Ἧφαιστος</gr> <i>enim Vulcanus est. Vid
 <hw>HEPHAESTION</hw>, <i>Herba scelerata.</i> Apul. de Herb. c. 8.
 <hw>HEPHAESTĪTES</hw>, ae. m. Genus lapidis, quae naturam habet
 speculi in reddendis imaginibus, quamquam rutila Plin. 37, 10.
-<hw>HEPSEMA</hw>, ätis. n. [<gr>ἕψημα</gr>] <i>Vini cocti genus.</i> Plin. 14, 9.
+<hw>HEPSEMA</hw>, ătis. n. [<gr>ἕψημα</gr>] <i>Vini cocti genus.</i> Plin. 14, 9.
 <i>Vid.</i> DEFRVTVM <i>et</i> SAPA.
 <hw>HEPTA</hw>. [<gr>ἑπτὰ</gr>] <i>Septem, composita quaedam ingreditur.</i>
 <hw>HEPTAGONIAE</hw>, arum. f. <i>Nomen loci, quasi tu septem angulos dicas.</i>

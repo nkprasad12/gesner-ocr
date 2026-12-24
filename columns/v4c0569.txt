@@ -101,5 +101,5 @@ quit, et ad stranguriam dat radicis vncias quatuor. Cic. Tusc. 2,
 sua praebeat. <i>conf.</i> Cato de R. R. 127. Cels. 2, 1. Plin. 20, 5 <i>et</i> 30, 8.
 Apul. de Herb. c. 106 n. 1 p. 357.
 <hw>STRANGVRIOSVS</hw>, a, um. Marc. Empir. c. 26.
-<hw>STRATAGĒMA</hw>, <i>siue verius</i> <hw type="alt">STRATEGĒMA</hw>, ätis. n. [<gr>στρα-</gr>
+<hw>STRATAGĒMA</hw>, <i>siue verius</i> <hw type="alt">STRATEGĒMA</hw>, ătis. n. [<gr>στρα-</gr>
 <gr>τήγημα</gr>] <i>Sic vocantur callida facta, astuta consilia, ducum s. stratego-</i>

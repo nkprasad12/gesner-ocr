@@ -83,7 +83,7 @@ de R. R. 2, 11.
 <i>guinis colore.</i> Plin. 36, 26 Fit et tincturae genere Obsidianum, ad
 escaria vasa et totum rubens vitrum, atque non translucens, haeman-
 thinon appellatum.
-<hw>HAEMA</hw>, ätis. n. [<gr>αἷμα</gr>] <i>Sanguinem Graecis significat, et non</i>
+<hw>HAEMA</hw>, ătis. n. [<gr>αἷμα</gr>] <i>Sanguinem Graecis significat, et non</i>
 <i>modo composita plura ingreditur; sed nomina dat, adiuncto epitheto,</i>
 <i>pluribus herbis apud</i> Apul. de Herb. <i>passim.</i>
 <hw>HAEMATĪTES</hw>, ae. m. [<gr>αἱματίτης</gr>] Lapidis genus, ruboris

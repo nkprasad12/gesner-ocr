@@ -3,7 +3,7 @@ tum purpura: quidam candidum ac perlucidum, quasi a naueo, quod
 putamen quorundam pomorum est, tenuissimum, non sine candore:
 vt Liuius, <i>ait</i> in Odyssea, Simul ac lacrimas de ore noëgaeo detersit, id
 est candido. Festus.
-<hw>NOĒMA</hw>, ätis. n. [<gr>νόημα</gr>] <i>Genus sententiarum: de quo sic</i> Quinct.
+<hw>NOĒMA</hw>, ătis. n. [<gr>νόημα</gr>] <i>Genus sententiarum: de quo sic</i> Quinct.
 8, 5 Est et quod appellatur a nouis <gr>νόημα</gr>, qua voce omnis intellectus
 accipi potest. Sed hoc nomine donarunt ea, quae non dicunt, ve-
 rum intelligi volunt: vt in eum, quem saepius a ludo redemerat
@@ -87,7 +87,7 @@ gant. Eae etiam nomata et carcinomata dicuntur.
 <hw>NOMANANDRIA</hw>, ae. f. [<gr>νομανανδρία</gr>] <i>Ignauia in praefectu-</i>
 <i>ris.</i> Cic. Att. 5, 11 <i>extr. Al.</i> <gr>νομανδρία</gr>. <i>Locus varie tractatus, merito</i>
 <i>suspectus Ernesto meo.</i>
-<hw>NOMAS</hw>, ädis. f. [<gr>Νομὰς</gr>] <i>Numidia.</i> Martialis 8, 55 Cui diade-
+<hw>NOMAS</hw>, ădis. f. [<gr>Νομὰς</gr>] <i>Numidia.</i> Martialis 8, 55 Cui diade-
 ma daret marmore picta Nomas. <i>i. Numidia marmore, quod Numidicum</i>
 <i>vocant, abundans.</i> Nomas, <i>Veneficae nomen videtur apud</i> Propert. 4,
 7, 45 Aut Nomas arcanas tollat versuta saliuas. <i>Afram intelligit, e</i>

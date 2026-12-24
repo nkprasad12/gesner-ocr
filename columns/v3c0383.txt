@@ -28,7 +28,7 @@ Cic. de Finib. 2, 18 Omnes Danai aut Mycenenses, Attica pubes, reli-
 quique Graeci, <i>etc.</i>
 <hw>MYCENAEVS</hw>, a, um. Adi. [<gr>Μυκηναῖος</gr>] Dux Mycenaeus, <i>Aga-</i>
 <i>memnon</i> Ouid. Trist. 2, 400.
-<hw>MYCENIS</hw>, ïdis. f. <i>pro Iphigenia Mycenaea</i> Ouid. Met. 12, 34.
+<hw>MYCENIS</hw>, ĭdis. f. <i>pro Iphigenia Mycenaea</i> Ouid. Met. 12, 34.
 <hw>MYCETIAS</hw>, ae. m. [<gr>μυκητίας</gr>] Terrae motus, cum sub pedi-
 bus mugit solum Apul. de Mundo p. 247. <i>vid.</i> MYCEMATIAS.
 <hw>MYCITHVS</hw>, <i>vid.</i> ANAXILAVS.
@@ -59,7 +59,7 @@ Carm. 2, 12, 22.
 <hw>MYGDONĬDES</hw>, ae. m. Patronym. [<gr>Μυγδονίδης</gr>] <i>Quod pro gen-</i>
 <i>tili ponunt Poëtae.</i> Virg. Aen. 2, 342 Iuuenisque Coroebus Myg-
 donides.
-<hw>MYGDŎNIS</hw>, ïdis. f. Patronym. [<gr>Μυγδονὶς</gr>] Ouid. Met. 6, 45
+<hw>MYGDŎNIS</hw>, ĭdis. f. Patronym. [<gr>Μυγδονὶς</gr>] Ouid. Met. 6, 45
 Mygdonidesque nurus.
 <hw>MYIA</hw>, <i>vid.</i> MYA.
 <hw>MYIAGRVS</hw>, <i>vid.</i> MYAGRVS.

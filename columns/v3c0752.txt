@@ -2,7 +2,7 @@
 1, 20, 33 <i>vbi legitur</i>, Hic erat Arganthi Phlegrae sub vertice montis.
 Phlegra <i>enim illis in locis nusquam audita est, ac proinde</i> Pegae <i>legendum</i>
 <i>censet Turnebus 11, 15.</i> Pege <i>dedit Brouckh.</i>
-<hw>PEGMA</hw>, ätis. n. [<gr>πῆγμα</gr>] <i>Machina e pluribus tignis, asseribus,</i>
+<hw>PEGMA</hw>, ătis. n. [<gr>πῆγμα</gr>] <i>Machina e pluribus tignis, asseribus,</i>
 <i>tabulis coagmentata, cuius varii vsus, variaeque ob id ipsum formae esse</i>
 <i>possunt. Nomen est a</i> <gr>πήγνυμι</gr>, <i>quod Latino</i> pango, figo, compingo,
 <i>respondet. Incipiamus a simplicioribus rebus, quibus hoc nomen tribui-</i>

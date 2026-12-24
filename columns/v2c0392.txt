@@ -25,7 +25,7 @@ vrit equarum.
 <hw>EQVILA</hw>, ae. f. <i>pro</i> Equula, <i>parua vel iuuencula</i> Equa: Non. 2,
 290 <i>ex</i> Varron. Lege Maenia, Nemo est tam negligens, quin summa
 diligentia eligat asinum, qui suam saliat equilam.
-<hw>EQVES</hw>, ïtis. c. [<gr>ἱππεὺς, ἱπποβάτης, ἱππότης, ἔφιππος</gr>] <i>Proprie</i>
+<hw>EQVES</hw>, ĭtis. c. [<gr>ἱππεὺς, ἱπποβάτης, ἱππότης, ἔφιππος</gr>] <i>Proprie</i>
 <i>qui insidet equo, et sic Adiectiuum certe appositum esse solet: deinde qui</i>
 <i>equo militat: tertio apud Romanos (vt hodie quoque apud Europaeos ple-</i>
 <i>rosque</i>) <i>ordinis et gradus cuiusdam in ciuitate nomen est. In primis au-</i>

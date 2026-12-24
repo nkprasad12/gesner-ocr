@@ -19,7 +19,7 @@ Iustin. 8, 1. Phocensium desperatio: <i>De stultis et insanis consiliis dici</i>
 <i>temporaneus Theognidis. Natus est 59. Olympiade. Scripsit Heroicum</i>
 <i>carmen et Elegias, item Paraeneticum carmen ex libris Sibyllinis, vt vo-</i>
 <i>lunt, decerptum. Vid. Suidam.</i>
-<hw>PHOEBAS</hw>, ädis. f. [<gr>Φοιβὰς</gr>] <i>Fatiloqua, quae Phoebei numinis</i>
+<hw>PHOEBAS</hw>, ădis. f. [<gr>Φοιβὰς</gr>] <i>Fatiloqua, quae Phoebei numinis</i>
 <i>concepto afflatu fureret et agitaretur, in bacchantis imaginem.</i> Sidonius . . .
 Nec sic intortum violatae Phoebados (<i>Cassandrae</i>) vltrix (<i>Minerua</i>)
 In Danaos fulmen iecit. <i>Iterum de ead. re</i> Carm. 15, 2 Phoebados Iliacae

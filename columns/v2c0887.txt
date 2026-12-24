@@ -6,7 +6,7 @@ quoniam septies eadem vox redditur.
 <hw>HEPTAPHYLLON</hw>, i. n. <i>Septifolium.</i> Apul. de Herb. 116.
 <hw>HEPTAPYLOS</hw>, <i>vel</i> <hw type="alt">HEPTAPYLON</hw>, <i>Septem portas habens.</i>
 Apul. Met. 4 p. 146, 25 Vix Thebas heptapylos accessimus.
-<hw>HEPTAS</hw>, ädis. f. Numerus septenarius heptas nunc vocatur,
+<hw>HEPTAS</hw>, ădis. f. Numerus septenarius heptas nunc vocatur,
 apud veteres septas Macrob. Somn. Sc. 1, 6. <i>Add.</i> Mart. Capella 7 p. 241.
 <hw>HEPTASTADIVM</hw>, i. n. <i>Agger, per spatium septem stadiorum in</i>
 <i>mare iactus, quo Pharos insula continenti adiecta est. Vid.</i> Ammian.

@@ -77,7 +77,7 @@ Stich. 2, 1, 76 Ac periuratiunculas parasiticas.
 <hw>PERIXYOMĔNOS</hw>, <i>i. Distringens se. sc. in balneo. Ita</i> An-
 tigoni nobile opus ex aere circumsculptum <i>appellat</i> Plin. 34, 8. <i>Graece</i>
 <gr>περιξυόμενος</gr>.
-<hw>PERIZŌMA</hw>, ätis. n. [<gr>περίζωμα</gr>] <i>Id omne, quo circumcingimur,</i>
+<hw>PERIZŌMA</hw>, ătis. n. [<gr>περίζωμα</gr>] <i>Id omne, quo circumcingimur,</i>
 <i>Pudendorum operimentum, velamen, quod a</i> Varrone <i>etiam dicitur</i> Suffi-
 bulum, <i>a</i> Cicerone Subligaculum. <i>Vsus est hac voce interpres</i> Gene-
 seos 3, 7 Fecerunt (<i>inquit</i>) sibi perizomata.

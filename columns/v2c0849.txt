@@ -55,7 +55,7 @@ Propert. 3, 10, 18 Lydia Gygaeo tincta puella lacu.
 <hw>GYLIPPVS</hw>, i. m. <i>Vir Lacedaemonius bello praeclarus; de quo</i>
 Tibull. <i>ad</i> Messal. 4, 200 Non magni potior sit fama Gylippi. <i>Adde</i>
 Iustin. 4, 4. <i>et de alio</i> Virgil. Aen. 1, 272.
-<hw>GYMNAS</hw>, ädis. f. [<gr>γυμνὰς</gr>] <i>Exercitium.</i> Stat. Silu. 4, 2, 47
+<hw>GYMNAS</hw>, ădis. f. [<gr>γυμνὰς</gr>] <i>Exercitium.</i> Stat. Silu. 4, 2, 47
 Sic lubrica ponit Membra Therapnaea resolutus gymnade Pollux.
 Festa Gymnas Idem Silu. 3, 1, 43. Stat. Theb. 4, 106 Chalcis, et
 Herculea turpatus gymnade vultus Amnis. Intelligit Acheloum. Id.

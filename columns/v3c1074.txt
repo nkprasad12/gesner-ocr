@@ -93,7 +93,7 @@ siti debeant inserendam accipere, militaribus eiusdem deuotissimae
 scholae stipendiis vel priuilegiis potiatur. <i>Est igitur epistola, qua quis</i>
 probatum <i>se ostendit, testimonium publicum.</i>
 <hw>PROBE</hw>, <hw type="alt">PROBITAS</hw>, <hw type="alt">PROBITER</hw>, <i>vid.</i> PROBVS.
-<hw>PROBLĒMA</hw>, ätis. n. [<gr>πρόβλημα</gr>] <i>Est Propositio, interrogationem</i>
+<hw>PROBLĒMA</hw>, ătis. n. [<gr>πρόβλημα</gr>] <i>Est Propositio, interrogationem</i>
 <i>annexam habens. Vid.</i> Gell. Praef. Cic. Att. 12, 2 Iam explicandum
 est <gr>πρόβλημα</gr>, si quid acturus es. Suet. de Gram. c. 4 Institutionum
 ad eloquentiam parandam quaedam genera, vt problemata, periphrases,

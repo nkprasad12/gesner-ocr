@@ -78,9 +78,9 @@ va Pelopeïa Ouid. Met. 8, 625.
 <i>i. familia.</i> Moenia Virg. Aen. 2, 193. <i>i. Graeca, nominatim Argos.</i>
 <hw>PELOPĒIS</hw>, ĭdis. f. Patronym. [<gr>Πελοπηῒς</gr>] Vndae Pelopeides
 Ouid. Fast. 4, 285.
-<hw>PELOPEIAS</hw>, ädis. f. <i>Aliud</i> Patronym. [<gr>Πελοπηΐας</gr>] Mycenae
+<hw>PELOPEIAS</hw>, ădis. f. <i>Aliud</i> Patronym. [<gr>Πελοπηΐας</gr>] Mycenae
 Pelopeiades Ouid. Met. 6, 414.
-<hw>PELŌRIS</hw>, ïdis. f. [<gr>πελωρὶς</gr>] <i>Conchae genus, chama maius, in-</i>
+<hw>PELŌRIS</hw>, ĭdis. f. [<gr>πελωρὶς</gr>] <i>Conchae genus, chama maius, in-</i>
 <i>quit Eustathius, idcircoque</i> peloris <i>propter magnitudinem appellatur.</i>
 <i>Quid si locus, vbi primum capta et appellata est, nomen dedit?</i> Horat.
 Serm. 2, 4, 32 Murice Baiano melior Lucrina peloris. Plin. 32, 11
@@ -92,7 +92,7 @@ Cic. Verr. 5, 6 Illis, quibus Siciliam propinquam fuisse dicis, facilius
 fuerit, ad Oceanum peruenire, quam ad Peloridem accedere. Auien.
 Descript. Orbis 636 Celsa Peloris. <i>Dionysius Afer</i> 472 <gr>ἠνεμόεσ-</gr>
 <gr>σα Πελωρίς.</gr>
-<hw>PELORIAS</hw>, ädis. f. <i>Idem.</i> Ouid. Fast. 4, 479 Iamque Peloria-
+<hw>PELORIAS</hw>, ădis. f. <i>Idem.</i> Ouid. Fast. 4, 479 Iamque Peloria-
 dem, Lilybeaque iamque Pachynon Lustrabat.
 <hw>PELŌRVS</hw>, i. m. [<gr>Πέλωρος</gr>] Promontorium Siciliae Italiam ver-
 sus, a Peloro gubernatore nauis Annibalis, ibi sepulto Pomponius 2, 7.

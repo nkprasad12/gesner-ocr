@@ -41,7 +41,7 @@ caput Graia redimita mitella.
 37 In vesica lupi lapillus, qui Syrites appellatur.
 <hw>SYRIVM</hw>, i. n. <i>Oleum aut succus expressus lilii.</i> Plin. 21, 19. <i>et</i> 23, 4.
 <hw>SYRIVS</hw>, <i>vid.</i> SIRIVS.
-<hw>SYRMA</hw>, ätis. n. [<gr>σύρμα</gr>] <i>Quasi tu</i> Tractorium <i>dicas, pars est</i>
+<hw>SYRMA</hw>, ătis. n. [<gr>σύρμα</gr>] <i>Quasi tu</i> Tractorium <i>dicas, pars est</i>
 <i>vestis fluxa et prolixa, humumque verrens, qualis erat tibicinum et fidici-</i>
 <i>num.</i> Solin. . . Vestitur syrmate. Martial. 12, 96 Aptasti
 longum tu quoque syrma tibi. <i>add.</i> Id. 4, 49. Vt tener incessus

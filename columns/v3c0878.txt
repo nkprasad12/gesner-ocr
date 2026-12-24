@@ -1,4 +1,4 @@
-<hw>PHYMA</hw>, ätis. n. [<gr>φῦμα</gr>] <i>quasi tu enatum quiddam dicas, quid</i>
+<hw>PHYMA</hw>, ătis. n. [<gr>φῦμα</gr>] <i>quasi tu enatum quiddam dicas, quid</i>
 <i>sit doceat</i> Cels. 5, 28 Phyma est tuberculum furunculo simile, sed ro-
 tundius, et planius saepe etiam maius. Nam furunculus oui dimi-
 dii magnitudinem raro explet, nunquam excedit: Phyma etiam latius
@@ -10,7 +10,7 @@ discutit.
 <hw>PHYNON</hw>, ŏnis. m. <i>Collyrium Euelpidis.</i> Cels. 6, 6, 20 Id quo-
 que Euelpidis, quod Phynona appellabat, hic vtile est <i>etc. Ponit</i>
 <i>enim deinde Collyrii totam descriptionem.</i>
-<hw>PHYRAMA</hw>, ätis. n. [<gr>φύραμα</gr>] <i>massam farinaceam notat proprie:</i>
+<hw>PHYRAMA</hw>, ătis. n. [<gr>φύραμα</gr>] <i>massam farinaceam notat proprie:</i>
 <i>est et Gummis genus</i> Plin. 12, 23.
 <hw>PHYSEMATA</hw>, um. n. [<gr>φυσήματα</gr>] <i>quasi tu bullas aut vesicas, certe in-</i>
 <i>flatum quiddam, dicas, sunt velut abortus quidam margaritarum, caua cor-</i>
@@ -66,7 +66,7 @@ tis, physiologiam peruertitis.
 Cic. de Fato 10 c. 5 Quid Socratem, nonne legimus quemadmodum
 notarit Zopyrus physiognomon, qui se profitebatur hominum mores,
 naturasque ex corpore, oculis, vultu, fronte pernoscere.
-<hw>PHYTEVMA</hw>, ätis. n. <i>Herba est amatoria, quare ob id eam con-</i>
+<hw>PHYTEVMA</hw>, ătis. n. <i>Herba est amatoria, quare ob id eam con-</i>
 <i>temnunt, qui de herbarum viribus aliquid scriptum accuratius reliquerunt.</i>
 <i>Vid. Dioscoridem</i> 4, 125. Plin. 27, 12 s. 99 Phyteuma quale sit, de-
 scribere superuacuum habeo, cum sit vsus eius tantum ad amatoria.

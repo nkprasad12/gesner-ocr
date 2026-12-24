@@ -70,7 +70,7 @@ conis ad fastidium. Proscriptio Sen. de Benef. 2, 11. Lactant. 2, 4
 <hw>TRIXĀGO</hw>, <i>vid.</i> TRISSAGO.
 <hw>TRIXALIS</hw>, is. f. <i>Genus locustae.</i> Plin. 30, 6. <i>et</i> 13 <i>et</i> 14.
 <hw>TRIXIS</hw>, <i>nomen arboris, quam describimus ex Plinio sub</i> CICI.
-<hw>TROAS</hw>, ädis. f. [<gr>Τρωὰς</gr>] <i>Asiae regio Hellesponto adiacens, pa-</i>
+<hw>TROAS</hw>, ădis. f. [<gr>Τρωὰς</gr>] <i>Asiae regio Hellesponto adiacens, pa-</i>
 <i>rens Troianis, eadem quondam</i> Aeolis <i>et</i> Mysia <i>appellata, auctore</i> Plin.
 5, 30. Mela 1, 18 <i>pr.</i> Proxima regio, ex quo ab Aeolis incoli coepit,
 Aeolis facta, ante Mysia, et qua Hellespontum attingit, Troianis pos-

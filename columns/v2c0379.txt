@@ -77,7 +77,7 @@ aut iis, quae vocantur Epidemiticis — grauare nostros <i>etc.</i>
 ff. de Off. Procons.
 <hw>EPIDEMICVS</hw>, a, um. Adi. <i>Vt</i>, Morbus epidemicus <i>Medicis</i>
 <i>vulgo, qui per populum grassatur.</i>
-<hw>EPIDERMIS</hw>, ïdis. f. [<gr>ἐπιδερμὶς</gr>] <i>Cuticula est exterior in corpo-</i>
+<hw>EPIDERMIS</hw>, ĭdis. f. [<gr>ἐπιδερμὶς</gr>] <i>Cuticula est exterior in corpo-</i>
 <i>re nostro, alteriusue animalis, e vera cute veluti efflorescens, adeo tenuis,</i>
 <i>vt vel atterendo, vel scalpendo facile possit lacerari. Nomen inde habet,</i>
 <i>quod</i> <gr>ἐπὶ τῷ δέρματι</gr>, <i>h. e. Super veram cutem sita sit.</i>
@@ -87,7 +87,7 @@ ff. de Off. Procons.
 <i>dant.</i> Cic. in Orat. 37 c. 11 Dulce igitur orationis genus, et solutum
 et effluens, sententiis argutum, verbis sonans est in illo epidictico ge-
 nere. <i>Add.</i> ib. c. 61.
-<hw>EPIDIDYMIS</hw>, ïdis. f. [<gr>ἐπιδίδυμις</gr>] <i>Latine Supergeminalis. est</i>
+<hw>EPIDIDYMIS</hw>, ĭdis. f. [<gr>ἐπιδίδυμις</gr>] <i>Latine Supergeminalis. est</i>
 <i>Pars quaedam animalis, Gemini, h. e. Testiculi capiti superimpositi, id</i>
 <i>quod nomen ipsum prae se fert, ex qua multae fistulae seroso quodam hu-</i>
 <i>more plenae ad testem permeant. Galen. 1 de Semine.</i>

@@ -24,7 +24,7 @@ eius sanguinis gustatu incipere dixerimus. <i>de menstruis.</i> Continua-
 tio coniunctioque naturae, quam vt dixi vocant <gr>συμπάθειαν</gr> eiusmodi,
 vt thesaurus ex ouo intelligi debeat Cic. de Diuin. 2, 124. <i>Conf.</i>
 Gell. 19, 7 <i>tit.</i>
-<hw>SYMPERASMA</hw>, ätis. n. [<gr>συμπέρασμα</gr>] <i>Conclusio, connexio.</i>
+<hw>SYMPERASMA</hw>, ătis. n. [<gr>συμπέρασμα</gr>] <i>Conclusio, connexio.</i>
 Mart. Capell. p. 98 <i>et</i> 127. <i>Conf.</i> Quinctil. 5, 14.
 <hw>SYMPHONĬA</hw>, ae. f. [<gr>συμφωνία</gr>] <i>Consonantia, musicus concen-</i>
 <i>tus.</i> Cic. pro Cael. 35 c. 15 Accusatores quidem, libidines, amores,

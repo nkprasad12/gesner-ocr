@@ -45,7 +45,7 @@ infundere, <i>etc.</i>
 14, 3 s. 4, 8 Scirpula passo acino. <i>it.</i> c. 9 Passum fieri certum est ex vua
 — scirpula. <i>Variat vehementer lectio apud Columellam.</i> Scripula
 <i>etiam boni libri in loco priore Plinii.</i>
-<hw>SCIRRHŌMA</hw>, ätis. n. [<gr>σκίῤῥωμα</gr>] <i>aut</i> <hw type="alt">SCIRRHVS</hw>, i. m.
+<hw>SCIRRHŌMA</hw>, ătis. n. [<gr>σκίῤῥωμα</gr>] <i>aut</i> <hw type="alt">SCIRRHVS</hw>, i. m.
 [<gr>σκίῤῥος</gr>] <i>Tumor doloris expers ab humore melancholico, vt finit Gor-</i>
 <i>raeus.</i> Plin. 7, 15 <i>postquam de</i> Mola <i>egit, mulierum morbo,</i> Simile
 quiddam et viris in ventre gignitur, quod vocant scirrhon. Idem

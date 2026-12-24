@@ -68,7 +68,7 @@ Plaut. Curc. 3, 7, 5 <i>Thessaliam ipsam ioculariter ita videtur appellasse,</i>
 <i>quia pars eius a Centauris inhabitata dicitur Poëtis.</i>
 <hw>CENTENARIVS</hw>, <hw>CENTENVS</hw>, <hw>CENTESIMVS</hw>, <hw>CEN-</hw>
 <hw>TIES</hw>, <i>vid.</i> CENTVM.
-<hw>CENTICEPS</hw>, ïtis. [<gr>ἑκατογκέφαλος</gr>] <i>Qui centum habet capita.</i>
+<hw>CENTICEPS</hw>, ĭtis. [<gr>ἑκατογκέφαλος</gr>] <i>Qui centum habet capita.</i>
 Horat. Carm. 2, 13, 34 Illis carminibus stupens Demittit atras bellua
 centiceps Aures. <i>i. Cerberus, a multitudine anguium instar iubae collum</i>
 <i>illius cingentium.</i>

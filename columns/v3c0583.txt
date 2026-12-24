@@ -33,7 +33,7 @@ in os reddita in veram aluum ruminantis modo refert. <i>Vid.</i> Martial.
 <i>aut non sit, aut satis idoneum non sit, ipsi nomen effingimus, aut imitatio-</i>
 <i>nis, aut significationis gratia. Inde sunt</i> Rudere, Vagire, Murmurare,
 Sibilare. <i>Vid.</i> Isid. 1, 36. <i>et Voss. p. 2. Rhet.</i>
-<hw>ONONIS</hw>, ïdis. f. [<gr>ὀνωνὶς, ίδος</gr>] <i>Herba, de qua</i> Plin. 21, 16 s. 58
+<hw>ONONIS</hw>, ĭdis. f. [<gr>ὀνωνὶς, ίδος</gr>] <i>Herba, de qua</i> Plin. 21, 16 s. 58
 Spinosorum etiamnum aliud genus Ononis. In ramis enim spinas ha-
 bet, apposito folio rutae simili, toto caule foliata in modum coronae:
 sequitur a frugibus, aratro inimica, viuaxque praecipue. <i>Vocatur</i>
@@ -41,7 +41,7 @@ sequitur a frugibus, aratro inimica, viuaxque praecipue. <i>Vocatur</i>
 <hw>ONOPORDVM</hw>, i. n. <i>q. d. Crepitus asini,</i> Plin. 27, 12 s. 87
 <i>Herba</i>, quam si comederint asini, crepitus reddere dicuntur, <i>etc.</i>
 <hw>ONOPYXOS</hw>, i. f. <i>Herba spinosa.</i> Plin. 21, 16.
-<hw>ONOSMA</hw>, ätis. n. <i>Herbae genus.</i> Plin. 27, 12 s. 86.
+<hw>ONOSMA</hw>, ătis. n. <i>Herbae genus.</i> Plin. 27, 12 s. 86.
 <hw>ONVRIS</hw>, is. f. <i>Herba eadem, quae Oenotheta</i> Plin. 26, 11.
 <i>Diosc.</i> 4, 113.
 <hw>ONVS</hw>, ĕris. n. [<gr>φορτίον, ὄχθος, γόμος</gr>] <i>Pondus.</i> Cic. pro Lege

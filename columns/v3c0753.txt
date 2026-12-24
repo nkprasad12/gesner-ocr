@@ -27,7 +27,7 @@ lium) <i>vocat p. p.</i> c. 38 Buccinum per se damnatur. Pelagio admodum
 alligatur. <i>Et</i> c. 40 Pretia medicamento (<i>sic vocat purpurae colorem</i>)
 sunt quidem pro fertilitate litorum viliora: non tamen vsquam pelagii
 centenas libras quinquagenos numos excedere.
-<hw>PELĂMIS</hw>, ïdis. <i>vel</i> <hw type="alt">PELAMYS</hw>, y̆dis. f. (<i>vtrumque enim</i>
+<hw>PELĂMIS</hw>, ĭdis. <i>vel</i> <hw type="alt">PELAMYS</hw>, y̆dis. f. (<i>vtrumque enim</i>
 <i>reperitur, eadem et apud Graecos varietate</i> <gr>πηλαμὺς</gr> <i>et</i> <gr>πηλαμὶς</gr>) <i>nomen</i>
 thynni <i>piscis a semestri vsque ad anniculum.</i> Iuuen. Sat. 7, 120 Siccus
 petasunculus et vas Pelamidum. Plin. 9, 15 s. 18 Thynni mares
@@ -53,7 +53,7 @@ omnibus colligitis bonos illos quidem viros, sed certe non pereruditos.
 <i>miscua.</i>
 <hw>PELASGVS</hw>, a, um. Adi. Pubes Pelasga Virg. Aen. 9, 154.
 Classis Ouid. Met. 13, 268. Gens Idem ibid. 12, 7.
-<hw>PELASGIAS</hw>, ädis. f. [<gr>Πελασγιὰς</gr>] Patronym. <i>pro Gentili,</i>
+<hw>PELASGIAS</hw>, ădis. f. [<gr>Πελασγιὰς</gr>] Patronym. <i>pro Gentili,</i>
 <i>vel Adiectiuo;</i> Vrbes Pelasgiades Ouid. Epist. 9, 3.
 <hw>PELE</hw>, es. f. <i>Insula ad Petram Herculis.</i> Plin. 32, 2 Nec illa in no-
 vissimis mira, amaros esse disces ad Pelen insulam, et ad Clazomenas.
@@ -78,7 +78,7 @@ Argon. 1, 143.
 <hw>PELĪDES</hw>, ae. m. Patronym. [<gr>Πηλείδης</gr>] <i>a</i> Peleo <i>patre dictus</i>
 <i>est</i> Achilles. Ouid. Epist. 8, 83 Pelides vtinam vitasset Apollinis
 arcus. Fortis Virg. Aen. 5, 808. Idem Aen. 12, 350.
-<hw>PĒLĬAS</hw>, ädis. f. [<gr>Πηλιὰς</gr>] Pelias hasta, <i>Qua Achilles vtebatur</i>
+<hw>PĒLĬAS</hw>, ădis. f. [<gr>Πηλιὰς</gr>] Pelias hasta, <i>Qua Achilles vtebatur</i>
 Ouid. Epist. 3, 126.
 <hw>PĒLĒĬVS</hw>, a, um. Adi. Sil. 13, 803 Aequantem Peleïa facta,
 <i>i. Achillis.</i>

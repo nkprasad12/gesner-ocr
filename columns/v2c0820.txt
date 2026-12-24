@@ -1,5 +1,5 @@
 <hw>GLOSSOPETRA</hw>, ae. f. <i>Gemma.</i> Isidor. 16, 14. Solin. c. 50.
-<hw>GLOTTIS</hw>, ïdis. f. [<gr>γλωττὶς</gr>] <i>Latine Lingua dicitur. Hinc</i>
+<hw>GLOTTIS</hw>, ĭdis. f. [<gr>γλωττὶς</gr>] <i>Latine Lingua dicitur. Hinc</i>
 Plin. 10, 23 <i>auem (quae rex coturnicum appellatur)</i> glottida <i>vocauit:</i>
 Glottis, <i>inquit</i>, praelongam exerit linguam, vnde ei nomen.
 <hw>GLVBO</hw>, i, ĭtum, ĕre. [<gr>ἀποδέρω</gr>] <i>Corticem detrahere.</i> Cato de

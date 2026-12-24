@@ -46,7 +46,7 @@ nominabant. Hinc illi Lycurgi, hinc Pittaci, hinc Solones.
 <hw>PITTHEVS</hw>, ei. m. [<gr>Πιτθεὺς</gr>] <i>Auus Thesei maternus, qui Troe-</i>
 <i>zene regnauit, et primus rhetoricam docuisse et scripsisse dicitur. Vid.</i>
 <i>Plutarch. in Theseo; et Pausan. in Corinth.</i>
-<hw>PITTHEIS</hw>, ïdis, f. Patronym. Pittheidos Aethrae filius Ouid.
+<hw>PITTHEIS</hw>, ĭdis, f. Patronym. Pittheidos Aethrae filius Ouid.
 Epist. 10, 131 <i>de Theseo.</i>
 <hw>PITTHEÏVS</hw>, a, um. Adi. Ouid. Epist. 4, 107 Pittheïa regna,
 <i>Troezene, vbi</i> Pittheus <i>regnauit.</i>
@@ -89,12 +89,12 @@ Quartum (<i>genus nucis pineae</i>) pityida vocant, e pinastris, singularis
 remedii aduersus tussim. <i>Add. Diosc. 1, 87.</i>
 <hw>PITYÏNVS</hw>, a, um. Adi. [<gr>πιτύϊνος</gr>] Resina pityina, <i>apud</i>
 Marc. Empir. <i>Adde</i> Theod. Priscian. 2.
-<hw>PITYLISMA</hw>, <i>vid.</i> PITYSMA, ätis. n. <i>Cui nomini</i> Pitylisma
+<hw>PITYLISMA</hw>, <i>vid.</i> PITYSMA, ătis. n. <i>Cui nomini</i> Pitylisma
 <i>substituere volebat</i> Polit. <i>Misc. c. 38.</i>
 <hw>PITYOCAMPAE</hw>, arum. f. [<gr>πιτυοκάμπαι</gr>] <i>Vermes siue erucae e</i>
 <i>pinu arbore nascentes.</i> Plin. 23, 2 Pinorum erucas, quas pityocampas
 vocant. <i>Add.</i> Id. 28, 9 <i>et</i> 29, 4.
-<hw>PĪTYSMA</hw>, ätis. n. [<gr>πίτυσμα</gr>] <i>Est modici vini effusio vel gustan-</i>
+<hw>PĪTYSMA</hw>, ătis. n. [<gr>πίτυσμα</gr>] <i>Est modici vini effusio vel gustan-</i>
 <i>tium, et fastidiose reiicientium, quod in ore habebant, vel etiam poculi re-</i>
 <i>liquias cum sono in pauimentum elidentium, qui proprie</i> Cottabus <i>vocatur,</i>
 <i>vbi vid.</i> Vitruu. 7, 4 <i>cum docuisset pauimentum tricliniis aptum facere</i>,

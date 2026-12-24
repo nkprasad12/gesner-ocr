@@ -58,7 +58,7 @@ draulicorum noui et ignoti generis <i>est</i> Suet. Ner. c. 41. <i>Vid. Tur-</i>
 <hw>HYDREVS</hw>, a, um. Adi. <i>Aquatilis.</i> Mart. Capell. 7 p. 237 Hy-
 dreo germine pullulare.
 <hw>HYDREVM</hw>, i. n. <i>Aquatio, puteus.</i> Solin. 67. <i>Vid. Salm. in loc.</i>
-<hw>HYDREVMA</hw>, ätis. n. <i>Idem.</i> Plin. 6, 23.
+<hw>HYDREVMA</hw>, ătis. n. <i>Idem.</i> Plin. 6, 23.
 <hw>HYDRIA</hw>, ae. f. [<gr>ὑδρία</gr>] <i>Vrna ad capiendam aquam.</i> Cic. Verr.
 2, 47 c. 19 Hydriae argenteae. Idem Verr. 4, 97 In hoc fano lori-
 cas, galeasque aeneas, caelatas opere Corinthio, hydriasque grandes,

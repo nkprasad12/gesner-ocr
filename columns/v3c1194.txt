@@ -44,7 +44,7 @@ Non est quod puerum, luperce, vexes:
 Longum est, si velit ad Pyrum venire:
 Et scalis habito tribus sub altis.
 <hw>PYRATICVM</hw>, <i>s.</i> <hw type="alt">PYRATVM</hw>, <i>vid. supra loco suo.</i>
-<hw>PYSMA</hw>, ätis. n. [<gr>πύσμα</gr>] <i>Interrogatio ad quam vnica tantum</i>
+<hw>PYSMA</hw>, ătis. n. [<gr>πύσμα</gr>] <i>Interrogatio ad quam vnica tantum</i>
 <i>voce respondendum est.</i> Martian. Cap. 5 p. 171.
 <hw>PYTHAGŎRAS</hw>, ae. m. [<gr>Πυθαγόρας</gr>] Samius Philosophus,
 patre Demarato locuplete ac negotiatore, in Aegyptum primo, mox

@@ -93,7 +93,7 @@ Nominatiuo casu, numero singulari, Marcus Porcius Cato dixit, lite-
 rarum radices amaras esse, fructus iucundiores. Genitiuo Casu, M.
 Catonis dictum fertur — Datiuo Casu, M. Catoni placuit dicere, <i>etc.</i>
 <i>Neque enim opus est, puerilia ista persequi.</i>
-<hw>CHRISMA</hw>, ätis. n. [<gr>χρίσμα</gr>] <i>Vnctio.</i> Tertull. de Baptis. 7
+<hw>CHRISMA</hw>, ătis. n. [<gr>χρίσμα</gr>] <i>Vnctio.</i> Tertull. de Baptis. 7
 Christus dicitur a Chrismate, quod est vnctio. Isid. 6, 19 Chrisma
 Graece, Latine vnctio nominatur: ex cuius nomine et Christus dici-
 tur, et homo post lauacrum sanctificatur. Nam sicut in baptismo pec-

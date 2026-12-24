@@ -15,7 +15,7 @@ Latine dicitur Discriminatio.
 <hw>PARADIAZEVXIS</hw>, is. f. [<gr>παραδιάζευξις</gr>] <i>Est Figura in oratione, quae</i>
 <i>fit, quoties quid per</i> aut <i>particulam ita disiungitur, vt tamen per</i> et <i>con-</i>
 <i>iunctum intelligatur.</i> Imp. in l. pen. C. De verb. sign.
-<hw>PARADIGMA</hw>, ätis. n. [<gr>παράδειγμα</gr>] <i>Latine Exemplum dicitur.</i>
+<hw>PARADIGMA</hw>, ătis. n. [<gr>παράδειγμα</gr>] <i>Latine Exemplum dicitur.</i>
 Iulius Rufinianus p. 28 Paradigmatos quidem triformis est ratio. Nam
 exemplum aut personas tantum exhibet sine sermone, aut sermonem
 sine personis, aut simul vtrumque. Personam sine sermone, vt Cic.
@@ -74,7 +74,7 @@ onis accipiunt: vnde vulgo etiam Olympionicas et caeteros victores
 sacrorum certaminum <i>paradoxos</i> vocant, magis consuetudine quam ra-
 tione ducti. Nam vt opinor <gr>παράδοξον</gr> est, quod est <gr>παρὰ τὴν δόξαν</gr>,
 id est, contra opinionem bonam.
-<hw>PARADRŎMIS</hw>, ïdis. f. [<gr>παραδρομὶς</gr>] <i>Latine Ambulatio dicitur.</i>
+<hw>PARADRŎMIS</hw>, ĭdis. f. [<gr>παραδρομὶς</gr>] <i>Latine Ambulatio dicitur.</i>
 Vitruu. 5, 11 <i>extr.</i> Proxime autem xystum et duplicem porticum desi-
 gnentur hypaethrae ambulationes, quas Graeci <gr>παραδρομίδας</gr>, nostri xy-
 sta appellant, in quas per hiemem ex xysto sereno caelo athletae pro-

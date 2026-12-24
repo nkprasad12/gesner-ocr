@@ -10,7 +10,7 @@ Symposiacorum Gell. 17, 11. Plutarchus in Symposiacis dicit Id.
 <i>Conuiuantes</i> <hw type="alt">SYMPOTAE</hw>, <gr>συμπόται</gr>, <i>dicuntur. Cuius Femininum est</i>
 <hw type="alt">SYMPOTRIA</hw>, <gr>συμπότρια</gr>, <i>compotrix. Sed omnia Graeca, Latina</i>
 <i>auctoritate carent.</i>
-<hw>SYMPTŌMA</hw>, ätis. n. <i>Accidens.</i> Symptomata, <i>Accessiones, seu</i>
+<hw>SYMPTŌMA</hw>, ătis. n. <i>Accidens.</i> Symptomata, <i>Accessiones, seu</i>
 <i>accessoria mala, quae ad iustum morbum</i> <gr>συμπίπτουσιν</gr>, <i>hoc est accidunt.</i>
 <i>Vid.</i> Cels. 3, 1 <i>et</i> 10.
 <hw>SYMPVVIVM</hw>, <i>vid.</i> SIMPVLVM.

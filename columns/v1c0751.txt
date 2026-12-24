@@ -61,7 +61,7 @@ Plin. 37, 9.
 <hw>CAPNION</hw>, i. n. <i>Herba eadem, quae</i> Capnus Plin. 25, 13.
 <hw>CAPNĪTES</hw>, ae. m. Gemma est plurimis spiris fumida, in Cap-
 padocia et in Phrygia nascens, ebori similis Plin. 37, 10.
-<hw>CAPNĪTIS</hw>, ïdis. f. [<gr>καπνίτις</gr>] Cadmiae species tenuissima,
+<hw>CAPNĪTIS</hw>, ĭdis. f. [<gr>καπνίτις</gr>] Cadmiae species tenuissima,
 quae e fornacibus flamma atque flatu egesta, cameris lateribusque for-
 nacum adhaeret. <i>Vid.</i> Plin. 34, 10.
 <hw>CAPNOS</hw>, i. Herba, <i>cuius meminit</i> Plin. 23, 13. <i>et</i> 16, 7 Capnon

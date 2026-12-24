@@ -73,7 +73,7 @@ tiis Sen. Contr. 25. <i>Add.</i> Id. Contr. 12.
 <gr>σωμος</gr>]. <i>Tria habens corpora.</i> Virg. Aen. 6, 289 Et forma tricorporis vm-
 brae. Inde tricorpora tergemini vis Geryonaï Lucret. 5, 28. <i>al.</i> tri-
 pectora. Geryonis peteret quum longa tricorporis arua Sil. 3, 422.
-<hw>TRICVSPIS</hw>, ïdis. Adi. [<gr>τριγλωχίνος</gr>] <i>Tres habens cuspides.</i>
+<hw>TRICVSPIS</hw>, ĭdis. Adi. [<gr>τριγλωχίνος</gr>] <i>Tres habens cuspides.</i>
 Ouid. Met. 1, 330 Positoque tricuspide telo Mulcet aquas re-
 ctor pelagi.
 <hw>TRIDENS</hw>, entis. m. [<gr>τρίαινα</gr>] <i>Quod habet tres dentes, vt Neptu-</i>

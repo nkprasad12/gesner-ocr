@@ -53,7 +53,7 @@ Plin. 37, 10 <i>et</i> 11. Solin. c. 40.
 <hw>PHLOMVS</hw>, i. m. [<gr>φλόμος</gr>] Verbascum, <i>quo pro ellychnio vtuntur.</i>
 Plin. 25, 10 s. 73. Verbascum Graeci phlomon vocant etc. <i>Add.</i> Apul.
 de Herb. 71.
-<hw>PHLOMIS</hw>, ïdis. f. [<gr>Φλομὶς</gr>] <i>Herbae nomen Phlomo affinis. Cer-</i>
+<hw>PHLOMIS</hw>, ĭdis. f. [<gr>Φλομὶς</gr>] <i>Herbae nomen Phlomo affinis. Cer-</i>
 <i>te post</i> Phlomon s. verbascum Plin. l. c. s. 74 Sunt et Phlomides duae
 hirsutae, rotundis foliis, humiles. Tertia Lychnitis vocatur etc.
 <i>Vid.</i> LYCHNITIS.
@@ -95,7 +95,7 @@ caeensium foederata.
 can. 3, 301. <i>Al.</i> Phocias.
 <hw>PHOCION</hw>, ōnis. m. [<gr>Φωκίων</gr>] <i>Atheniensis, ex Nepote notus ob</i>
 <i>innocentiam.</i>
-<hw>PHOCIS</hw>, ïdis. f. [<gr>Φωκὶς</gr>] <i>teste</i> Liuio 32, 18 Parua regio Grae-
+<hw>PHOCIS</hw>, ĭdis. f. [<gr>Φωκὶς</gr>] <i>teste</i> Liuio 32, 18 Parua regio Grae-
 corum, Apollinis oraculo insignis, in qua est ciuitas Delphi.
 ¶ 2 <i>Est item</i> Phocis Pomponio 1, 17 <i>extr.</i> Ioniae ciuitas: <i>quam Strabo</i>
 Phocaeam <i>vocat, a qua</i> Phocaeenses <i>cum diphthongo, s.</i> Phocaei, <i>vt a</i> Pho-

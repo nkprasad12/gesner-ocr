@@ -61,7 +61,7 @@ iaceat.
 <hw>MAGISTRIVVS</hw>, a, um. Adi. <i>Id.</i> Apul. Flor. 4 p. 36 Pueritia
 apud magistriuos. <i>Sed</i> Stewech. p. 27. <i>et</i> Elmenhorst. p. 359 et pueri-
 tia apud vos, et magistriuos.
-<hw>MAGMA</hw>, ätis. n. [<gr>μάγμα</gr>] <i>Pastillus et massa facta ex vnguento-</i>
+<hw>MAGMA</hw>, ătis. n. [<gr>μάγμα</gr>] <i>Pastillus et massa facta ex vnguento-</i>
 <i>rum faecibus.</i> Plin. 13, 2 Siccis odoribus constant, quae diapasmata
 vocantur. Nam faecem vnguenti magma appellant. Magma croci,
 quod quasi Recrementum est eius Cels. 5, 18. <i>adde</i> Scribon. Larg.

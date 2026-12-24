@@ -80,7 +80,7 @@ Dioscuri <i>apud</i> Cic. N. D. 3, 53 c. 21.
 <hw>ALEOS</hw>, Amnis Erythris (<i>in Asia minore</i>) pilos gignit in Corpori-
 bus Plin. 31, 2 s. 10.
 <hw>ALERIA</hw>, Corsicae colonia a Sylla dictatore deducta Plin. 3, 6.
-<hw>ALES</hw>, ïtis. c. <i>Subst.</i> [<gr>ὄρνις, οἰωνὸς</gr>] Auis <i>dicta ab alis. Sunt</i>
+<hw>ALES</hw>, ĭtis. c. <i>Subst.</i> [<gr>ὄρνις, οἰωνὸς</gr>] Auis <i>dicta ab alis. Sunt</i>
 Alites <i>proprie maiores aues :</i> Plin. 10, 19 s. 22 Nunc de secundo ge-
 nere (<i>i. auibus digitatis</i>) dicamus, quod in duas diuiditur species,
 oscines et alites. Illarum generi cantus oris, his magnitudo differen-

@@ -87,7 +87,7 @@ Vitruu. 10, 8.
 <hw>HEXAPTOTON</hw>, i. n. Isidor. 1, 6. Priscian. 5 p. 673 <i>pr.</i>
 <i>Nempe sic vocatur nomen, quod sex diuersos casus habet, vt Nomina se-</i>
 <i>cundae Declinationis in</i> VS <i>numero Singulari.</i>
-<hw>HEXAS</hw>, ädis. f. <i>Numerus senarius.</i> Mart. Capell. 7, 240 Bis
+<hw>HEXAS</hw>, ădis. f. <i>Numerus senarius.</i> Mart. Capell. 7, 240 Bis
 terni hexas fit.
 <hw>HEXASTĬCHVM</hw>, i. n. [<gr>ἑξάστιχον</gr>] <i>Hordeum dicitur, cuius</i>
 <i>spicae sex ordines habent: sicut</i> Distichum, <i>quod duos.</i> Columel. 2, 9

@@ -74,7 +74,7 @@ pureis. <i>Conf.</i> Plin. 27, 12.
 <hw>LEVCANTHVS</hw>, i. m. [<gr>λεύκανθος</gr>] <i>Herba.</i> Apul. de Herb. c. 92.
 <hw>LEVCARGILLION</hw>, i. n. Plin. 17, 7 Leucargillion vocant
 candidum argillam, qua in Megarico <sic corr="agro">argo</sic> vtuntur.
-<hw>LEVCAS</hw>, ädis. f. [<gr>Λευκὰς</gr>] <i>Et</i> <hw type="alt">LEVCADIA</hw> <i>Petra, promon-</i>
+<hw>LEVCAS</hw>, ădis. f. [<gr>Λευκὰς</gr>] <i>Et</i> <hw type="alt">LEVCADIA</hw> <i>Petra, promon-</i>
 <i>torium Epiri circa Ambraciam, in quo etiam</i> LEVCADIVS <i>Apollo, qui</i>
 <i>idem</i> Actiacus, <i>colitur. Ab hac Petra desiliisse in mare dicuntur inue-</i>
 <i>nusti desperatique amantes, et morbo suo liberati. Locus classicus est</i>

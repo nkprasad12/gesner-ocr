@@ -9,7 +9,7 @@ lis: et in Luna veneficia arguente mortalitate, et ob id crepitu dis-
 sono auxiliante. <i>Hinc quoque medici recentiores vocant</i> animi deli-
 quium, <i>pro defectu illo, quem quidam syncopen vocant, licet nomen illud</i>
 <i>apud antiquum nondum repererim.</i>
-<hw>DELIQVVM</hw>, i. n. [<gr>η[?]ττον</gr>] <i>i. Minus.</i> Plaut. Cas. 2, 2, 33 Siue
+<hw>DELIQVVM</hw>, i. n. [<gr><sic corr="ἧττον">ηττον</sic></gr>] <i>i. Minus.</i> Plaut. Cas. 2, 2, 33 Siue
 amet, siue quod lubet, id faciat, quando tibi nil domi Deliquom'st.
 <i>i. nihil tibi desit propterea. Conf.</i> Fest. <i>et Douz. ad loc.</i>
 <hw>DELICTVM</hw>, i. n. [<gr>πλημμέλεια</gr>] <i>Minus fere quam</i> Peccatum,

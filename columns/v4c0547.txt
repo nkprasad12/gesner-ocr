@@ -4,7 +4,7 @@ nucleus inducatur, <i>etc. Et deinde,</i> Statuminatione facta rudus inducatur.
 <hw>STATVS</hw>, <i>vid.</i> STO.
 <hw>STEATITES</hw>. [<gr>στεατίτης</gr>] Gemma <i>est,</i> seui <i>qualemcunque similitudi-</i>
 <i>nem ostentans, quod Graeci</i> <gr>στέαρ</gr> <i>vocant. Vid.</i> Plin. vlt. 11.
-<hw>STEATOMA</hw>, ätis. n. [<gr>στεάτωμα</gr>] <i>Tumor est foris in corpore apparens,</i>
+<hw>STEATOMA</hw>, ătis. n. [<gr>στεάτωμα</gr>] <i>Tumor est foris in corpore apparens,</i>
 <i>pinguem intus materiam continens, seuo simillimam, vnde et nomen accepit:</i>
 <i>nam</i> <gr>στέαρ, ατος</gr>, <i>vt modo dictum, seuum significat</i> Plin. 26, 14. Eadem
 et contra Steatomata efficax. <i>Conf.</i> Cels. 7, 6. <i>et</i> 8, 6.

@@ -9,7 +9,7 @@ acinis hederae, sed mollibus, flore candido <i>etc.</i>
 ram nigram <i>appellat.</i>
 <hw>CISSEVS</hw>, i. m. [<gr>Κισσεὺς</gr>] <i>Rex Thraciae, pater Hecubae vxoris</i>
 <i>Priami a quo,</i>
-<hw>CISSEIS</hw>, ïdis. f. [<gr>Κισσήϊς</gr>] <i>Ipsa Hecuba.</i> Virg. Aen. 7, 320
+<hw>CISSEIS</hw>, ĭdis. f. [<gr>Κισσήϊς</gr>] <i>Ipsa Hecuba.</i> Virg. Aen. 7, 320
 Cisseis praegnans ignes enixa iugales. <i>Add.</i> 10, 705.
 <hw>CISSION</hw>, i. n. <i>Hedera nigra.</i> Apul. c. 98.
 <hw>CISSOS</hw>, i. m. [<gr>κίσσος</gr>] Hedera <i>Graecis vocatur, qui</i> Geopon. 11, 30
@@ -17,7 +17,7 @@ Cisseis praegnans ignes enixa iugales. <i>Add.</i> 10, 705.
 <i>nomen fecisse.</i> Plin. 16, 34 s. 62. <i>speciei nomen videtur facere:</i> Est et
 rigens edera, quae sine adminiculo stat, sola omnium generum ob id
 vocata Cissos. E diuerso non nisi humi repens chamaecissos.
-<hw>CISSITIS</hw>, ïdis. f. Gemma Plin. 37, 11 s. 73 Cissitis in candido
+<hw>CISSITIS</hw>, ĭdis. f. Gemma Plin. 37, 11 s. 73 Cissitis in candido
 perlucet ederae foliis, quae totam tenent.
 <hw>CISSYBIVM</hw>, <i>non</i> CISSYMBIVM, i. n. [<gr>Κισσύβιον</gr>] <i>Poculi</i>
 <i>genus Graeci, de quo</i> Macrob. Sat. 5, 21 Cissybii autem, vt de Homero

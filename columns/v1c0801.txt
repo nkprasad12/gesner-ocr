@@ -94,7 +94,7 @@ phitheatro et dimitti iussit. <i>Male hic edebatur</i> Catamidiare, <i>quod Ca-<
 padocia venit. <i>Hoc, et nihil praeter hoc</i> Plin. 37, 10 s. 56.
 <hw>CATORCHITES</hw>, ae. m. <i>Vini ficticii genus, de quo</i> Plin. 14, 16 s. 19.
 <i>Sic</i> fit et Sycites e fico, quem alii palmiprimum, alii catorchiten vocant.
-<hw>CATORTHŌMA</hw>, ätis. n. [<gr>κατόρθωμα</gr>] <i>Recte factum interpre-</i>
+<hw>CATORTHŌMA</hw>, ătis. n. [<gr>κατόρθωμα</gr>] <i>Recte factum interpre-</i>
 <i>tatur</i> Cic. de Fin. 3, 45 c. 14 Quemadmodum opportunitas (sic enim
 appellemus <gr>εὐκαιρίαν</gr>) non fit maior productione temporis (habent
 enim suum modum quaeque opportuna dicuntur) sic recta effectio

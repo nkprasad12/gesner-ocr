@@ -30,7 +30,7 @@ anguis Ophelten. <i>Conf.</i> Idem Theb. 4, 733. ¶ 2 <i>Alius</i>
 <hw>OPHEOSTAPHY̆LE</hw>, es. f. <i>Frutex capparis.</i> Plin. 13, 23.
 <hw>OPHIACA</hw>, orum. n. pl. Idem 20, 23 Petridius ophiaca scripsit:
 <gr>ὀφιακὰ</gr> <i>medicamenta contra serpentes, vt</i> <gr>θηριακά</gr>.
-<hw>OPHIAS</hw>, ädis. f. Ophii filia, Combe. Ouid. Met. 7, 383.
+<hw>OPHIAS</hw>, ădis. f. Ophii filia, Combe. Ouid. Met. 7, 383.
 <hw>OPHIĂSIS</hw>, is. f. [<gr>ὀφίασις</gr>] <i>Vitium est capitis, pueris praeser-</i>
 <i>tim familiare, ab occipite plerumque originem ducens, indeque vsque ad</i>
 <i>aures et frontem paullatim serpens, donec vtrinque fines quasi capite et cau-</i>

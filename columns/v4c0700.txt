@@ -47,7 +47,7 @@ ff. de colleg. et corp.
 <gr>συσσιτία ἑταίρων</gr>, <i>Sodalium conuictus, adiuuat.</i>
 <hw>SYSTALTICVS</hw>, a, um. Adi. [<gr>συσταλτικὸς</gr>] <i>Vi contrahendi</i>
 <i>instructus.</i> Tropi in rhythmopoeia systaltici Mart. Capella 9 p. 335.
-<hw>SYSTĒMA</hw>, ätis. n. [<gr>σύστημα</gr>] <i>Compages, constitutio. Sic</i> Syste-
+<hw>SYSTĒMA</hw>, ătis. n. [<gr>σύστημα</gr>] <i>Compages, constitutio. Sic</i> Syste-
 ma mundi, <i>est Vniuersi compages.</i> <i>Vid.</i> Mart. Capel. 9 p. 320 <i>et</i> seq.
 <hw>SYSTŎLE</hw>, es. f. [<gr>συστολὴ</gr>] <i>Correptio, figura est quum longa</i>
 <i>syllaba contra eius naturam corripitur. vt apud</i> Virg. Aen. 1, 77 Con-

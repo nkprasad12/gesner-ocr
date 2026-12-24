@@ -47,7 +47,7 @@ lenae, lucida sidera. <i>praecipue vero Voss. Idolol. 1, 13. Add.</i> CA-
 STOR et POLLVX.
 <hw>DIOSCORON</hw>, Insula est in finibus Italiae, e regione Lacinii pro-
 montorii. Plin. 3, 10.
-<hw>DIOSCVRIAS</hw>, ädis. <i>vel</i> <hw type="alt">DIOSCVRIĂDA</hw>, ae. f. Vrbs in
+<hw>DIOSCVRIAS</hw>, ădis. <i>vel</i> <hw type="alt">DIOSCVRIĂDA</hw>, ae. f. Vrbs in
 Colchide nunc deserta, quondam adeo clara, vt nonnulli prodiderint,
 in eam trecentas nationes, quae dissimilibus linguis vterentur, descen-
 disse, et postea a Romanis centum triginta interpretibus negotia ibi

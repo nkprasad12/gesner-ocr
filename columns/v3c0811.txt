@@ -101,5 +101,5 @@ plaustro permeabilis.
 <hw>PERMESSVS</hw>, i. m. [<gr>Πέρμησσος</gr>] <i>Fluuius Boeotiae ex</i>
 <i>Helicone proueniens, Phoebo et Musis sacer.</i> Virg. Ecl. 6, 64 Tum ca-
 nit errantem Permessi ad flumina Gallum.
-<hw>PERMESSIS</hw>, ïdis <i>vel</i> ĭdos. Patronym. Martial. 1, 72 Quid
+<hw>PERMESSIS</hw>, ĭdis <i>vel</i> ĭdos. Patronym. Martial. 1, 72 Quid
 tibi cum Cyrrha, quid cum Permessidos vnda?

@@ -17,7 +17,7 @@ Pallad. 12, 7 <i>de pruno;</i> Oleastri epiurum infige radici. <i>Eundem ibi</i>
 <hw>EPIZEVXIS</hw>, is. f. [<gr>ἐπίζευξις</gr>] <i>Coniugatio: Figura, quum dictio in</i>
 <i>versu absque medio aliarum repetitur. v. g.</i> Virg. Aen. 9, 427 Me me
 adsum qui feci. <i>Et apud</i> Ter. Andr. 1, 5, 48 O Mysis, Mysis.
-<hw>EPIZYGIS</hw>, ïdis. f. <i>Apud</i> Vitruu. 10, 15 <i>et</i> 17 <i>pars balistae, ferreus</i>
+<hw>EPIZYGIS</hw>, ĭdis. f. <i>Apud</i> Vitruu. 10, 15 <i>et</i> 17 <i>pars balistae, ferreus</i>
 <i>axiculus, qui orificio modioli appositus, transuersos neruos continet, dum</i>
 <i>ipsa modioli versione torquentur et intenduntur.</i>
 <hw>EPOCHA</hw>, <i>s.</i> <hw type="alt">EPOCHE</hw>, ae. f. <i>Graecum</i> <gr>ἐποχὴ</gr>, <i>quam</i> retentio-
@@ -81,7 +81,7 @@ teruenire.
 <hw>EPOLONOS</hw> dicebant antiqui, quos nunc Epulones dicimus. Da-
 tum autem est his nomen, quod epulas indicendi Ioui, caeterisque
 diis potestatem haberent. Festus.
-<hw>EPŌMIS</hw>, ïdis. f. <i>Est Graecum</i> <gr>ἐπωμὶς</gr>, <i>quo vtuntur Graeci inter-</i>
+<hw>EPŌMIS</hw>, ĭdis. f. <i>Est Graecum</i> <gr>ἐπωμὶς</gr>, <i>quo vtuntur Graeci inter-</i>
 <i>pretes de parte vestitus sacerdotalis, quae humeros tegit.</i> Vulgatus Su-
 perhumerale <i>ad verbum reddidit:</i> Hieronymus ad Fabiolam de Vestitu
 sacerdot. Ephod <i>Hebraicum retinet.</i>
