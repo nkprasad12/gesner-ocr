@@ -8,7 +8,7 @@ Diplomatic digital edition of Johann Matthias Gesner, *Novus Linguae et Eruditio
 - **Processed (`columns/`)**: 4,962 (4,962 through the review process + 0 awaiting it)
 - **Missing scans**: 0
 - **Remaining**: 0
-- **Exported at**: 2026-12-24T16:00:12Z
+- **Exported at**: 2026-12-24T19:37:04Z
 
 ## What was checked
 
@@ -16,7 +16,7 @@ This text has not been proofread in full.
 
 - Each column was transcribed twice, independently, by machine. The two versions were compared line by line.
 - About 87% of lines matched. Most of the rest were settled automatically: small differences by rule, larger ones by a third machine reading of the scan.
-- A person looked at the lines that were still in doubt, and at a random sample of the others. That covers one or more lines in 2,767 of the 4,962 columns; in the other columns no line was checked by a person.
+- A person looked at the lines that were still in doubt, and at a random sample of the others. That covers one or more lines in 2,773 of the 4,962 columns; in the other columns no line was checked by a person.
 - In the random sample, 1 of 509 lines where the two versions matched was wrong. Where they differed in wording, numbers or Greek and the difference was settled automatically, 14 of 163 were wrong.
 
 ## Directory Layout

@@ -43,7 +43,7 @@ ta duci, pergraecari, fidicinas, tibicinas Ducere. Essi hic et v. praec.
 <i>Pareus dedit, nescio an ex libro antiquo. Certe non commemorant Gram-</i>
 <i>matici. Et cum</i> Ducere <i>Pareus quoque reliquerit: retinendum interea</i>
 esse <i>videtur.</i>
-<hw>EDENDVS</hw>, a, um. Partic. [<gr>ἐδεστέος</gr>] Cic. de Amicit. 69 Mul-
+<hw>EDENDVS</hw>, a, um. Partic. [<gr><sic corr="ἐδεστέος">ἐδέστεος</sic></gr>] Cic. de Amicit. 69 Mul-
 tos modios salis simul edendos esse, vt amicitiae munus expletum sit.
 Edendi pecoris actor Ouid. Her. 1, 95. <i>i. mactandi.</i>
 <hw>ESĬTO</hw>, āre. Frequent. [<gr>συχνῶς ἔδω</gr>] Furfureum panem esita-

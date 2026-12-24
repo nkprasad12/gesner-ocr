@@ -34,7 +34,7 @@ Non. 1, 79 <i>al.</i> curiosior.
 podem dixit.
 <hw>CARĪNA</hw>, ae. f. [<gr>τροπις, στείρα</gr>] Infima pars nauis, <i>auctore</i> Fe-
 sto Pompeio: <i>siue Trabes ea, qua nauis fundatur.</i> Caes. Bell. Ciuil. 1, 54
-Carinae primum, ac statumina ex leui materia fiebant; reliquum cor-
+Carinae primum, ac statumina ex leui materia fieba<supplied source="ONB">nt:</supplied> reliquum cor-
 pus nauium viminibus contextum coriis integebatur. Liu. 22, 20 In-
 sequuti trepidam hostium classem, naues omnes, quae non aut per-
 fregerant proras litore illisas, aut carinas fixerant vadis, religatas pup-

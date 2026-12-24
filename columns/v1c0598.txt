@@ -63,7 +63,7 @@ praelio victus Alexander bello victus esset. <i>Tamen</i> Bellum <i>pro</i> Prae
 lio <i>aliquando ponitur.</i> Sallust. fragm. In eo bello trecenti milites desi-
 derati. <i>Et</i> Catil. 9, 4 Vindicatum est in eos — qui tardius, re-
 uocati, bello excesserant. <i>Plura ad h. l. Cortius. Sic</i> Varro de L. L.
-6, 3 p. 75, 27 Rorarii dicti a rore, qui bellum committebant ante,
+6, 3 p. 75, 27 Rorarii dicti a rore, qui bellum committebant a<supplied source="ONB">nte:</supplied>
 ideo quod ante rorat, quam pluit. Florus 1, 18, 8 Actum erat, nisi
 elephanti in spectaculum belli procurrissent. Idem 4, 2, 47 Nec
 minus admirabilior ille exitus belli. <i>Loquitur de praelio Pharsalico.</i>

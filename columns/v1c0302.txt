@@ -28,7 +28,7 @@ cap. 20. Amnicus liquor Prudent. Peristeph. 11 fin. Amnica terga
 Auson. Mosell. v. 205.
 <hw>AMNIGENVS</hw>, a, um. <i>In amne genitus.</i> Auson. Mosell. v. 116.
 <i>Et</i> Valer. Flacc. 5, 584.
-<hw>AMO</hw>, āre. [<gr>φιλέω, ἐράω, ἀγαπῶ, στέργω</gr>] Amare <i>dicuntur (quic-</i>
+<hw>AMO</hw>, āre. [<gr>φιλέω, ἐράω, ἀγαπῶ, στέργω</gr>] Amare <i>dicuntur (q<supplied source="ONB">uid-</supplied></i>
 <i>quid sit de origine vocis, forte simplicis et primitiuae) qui alterius</i>
 <i>bonis gaudent, cum illo esse cupiunt, etc.</i> Non. 5, 3 Inter amare et
 diligere hoc interest, quod amare vim habet maiorem, diligere autem

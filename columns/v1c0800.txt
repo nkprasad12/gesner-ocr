@@ -28,7 +28,7 @@ piendo Catinum nominauerunt, nisi quod Siculi dicunt <gr>κάτινον</gr>, vb
 assa ponebant. <i>Haec</i> Varro de L. L. 4, 25. Cato R. R. 84 Sauillum
 <i>vbi facere docet</i>, Catinum fictile oleo vnguito. Vbi omnia bene com-
 miscueris, in catinum indito. Catinum testo operito <i>Recte ergo</i>
-Isid. 20, 6 Catinus vas fictile, quod melius neutro genere dicitur
+Isid. 20, 6 Catinus vas fictile, quod melius neutro genere dicitu<supplied source="ONB">r,</supplied>
 quam masculino, sicut et salinum <i>etc. Sed</i> Catinos <i>masculino genere</i>
 Varronis <i>aliquot locis probat</i> Non. 19, 26. <i>In his</i> de R. R. 1, 63, 1 In
 Sole ponere oportet aquae Catinos, quod eo conueniunt, vt ipsi se

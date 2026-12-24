@@ -6,8 +6,8 @@
 {"column": "v1c0131", "line_num": 76, "text": "<i>gitur;</i> vt, Valde constans, Disserit acute, Bene mane. <i>vid.</i> Quinct. 1, 4 <i>passim.</i>", "status": "low_confidence"}
 {"column": "v1c0188", "line_num": 104, "text": "<i>Sed</i> Off. 1, 154 Si ei — subito sit allatum Periculum discrimenque pa-", "status": "low_confidence"}
 {"column": "v1c0264", "line_num": 60, "text": "quentiae possit. Virg. Aen. 5, 231 Hos successus alit. <i>i. Horum ani-</i>", "status": "low_confidence"}
-{"column": "v1c0264", "line_num": 93, "text": "eum non sat aleret, ludimagister fuit. Cic. de Nat. Deor. 1, 73 <i>de</i>", "status": "low_confidence"}
-{"column": "v1c0306", "line_num": 33, "text": "mali foliis simile, nec rugosis, colore rufo. Secunda bonitas pallidi.", "status": "low_confidence"}
+{"column": "v1c0264", "line_num": 93, "text": "eum non sa<supplied source=\"ONB\">tis</supplied> aleret, ludimagister fuit. Cic. de Nat. Deor. 1, 73 <i>de</i>", "status": "low_confidence"}
+{"column": "v1c0306", "line_num": 33, "text": "mali foliis simile, nec rugosis, colore rufo. Secunda bonitas pa<supplied source=\"ONB\">llido.</supplied>", "status": "low_confidence"}
 {"column": "v1c0347", "line_num": 57, "text": "re siet, teneo Plaut. Amphit. Prol. 58. Rectum animi seruare Hor.", "status": "low_confidence"}
 {"column": "v1c0371", "line_num": 57, "text": "antestabor. Gell. 15, 13 <i>viri docti legendum censent</i>, Qui se sierit", "status": "low_confidence"}
 {"column": "v1c0371", "line_num": 58, "text": "antestarier, <i>vel</i> qui se am sirit testarier, <i>pro vulgato</i>, Qui se sierit", "status": "low_confidence"}

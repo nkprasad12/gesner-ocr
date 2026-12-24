@@ -97,7 +97,7 @@ sedecula, quam habes sub imagine Aristotelis, sedere, quam in istorum sel-
 la curuli. <i>Valla</i> 1, 5 <i>mauult</i> Sedicula.
 <hw>SEDICVLVM</hw>, i. n. Sedile. Festus. <i>Sed</i> Varro de L. L. 7, 30 p. 94,
 38 Cum debuerit esse (<i>per analogiam</i>) vt a cubatione cubiculum, sic a
-sessione Sediculum non est.
+sessione Sediculum<supplied source="ONB">:</supplied> non est.
 <hw>SEDĪLE</hw>, is. n. [<gr>ἕδρανον</gr>] <i>Super quod sedemus.</i> Plin. Epist. 5, 6. Sunt
 locis pluribus disposita sedilia e marmore. Sedile auium Varr. de
 R. R. 3, 5. Sedilia viuo saxo Virg. Aen. 1, 167. Complere sedilia
